@@ -87,6 +87,12 @@ Write one test case per line. Expected answers can be `text`, `number` or `set`:
 {"id": "1", "tool": "list_issues", "question": "Who opened issue 12?", "response_file": "issues.json", "expect": {"type": "text", "value": "ada"}}
 ```
 
+Install the command:
+
+```bash
+uv tool install git+https://github.com/ilia1309/toolshake
+```
+
 Then search with a local [Ollama](https://ollama.com) model, or any OpenAI-compatible server
 through `--base-url` (the key is read from `OPENAI_API_KEY`):
 
