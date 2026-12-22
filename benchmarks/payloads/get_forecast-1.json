@@ -1,0 +1,202 @@
+{
+ "location": {
+  "name": "Bergen",
+  "tz_id": "Europe/Berlin",
+  "lat": 50.1,
+  "lon": 7.2,
+  "localtime_epoch": 1793491200
+ },
+ "units": "metric",
+ "generation_ms": 0.4959,
+ "daily": [
+  {
+   "date": "2026-11-04",
+   "date_epoch": 1793836800,
+   "temp_min_c": 8,
+   "temp_max_c": 13,
+   "temp_min_f": 46.4,
+   "feels_like_c": 11,
+   "condition": {
+    "text": "light rain",
+    "code": 1005,
+    "icon": "//cdn.example.com/weather/64x64/351.png"
+   },
+   "precipitation_mm": 14,
+   "precipitation_in": 0.55,
+   "humidity": 76,
+   "pressure_mb": 999,
+   "wind_gust_kph": 84,
+   "wind_degree": 107,
+   "uv_index": 6,
+   "visibility_km": 8,
+   "astro": {
+    "sunrise": "07:31",
+    "sunset": "16:16",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": 51
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "date_epoch": 1793923200,
+   "temp_min_c": 3,
+   "temp_max_c": 13,
+   "temp_min_f": 37.4,
+   "feels_like_c": 3,
+   "condition": {
+    "text": "thick fog",
+    "code": 1118,
+    "icon": "//cdn.example.com/weather/64x64/196.png"
+   },
+   "precipitation_mm": 24,
+   "precipitation_in": 0.94,
+   "humidity": 50,
+   "pressure_mb": 1036,
+   "wind_gust_kph": 58,
+   "wind_degree": 192,
+   "uv_index": 0,
+   "visibility_km": 20,
+   "astro": {
+    "sunrise": "07:20",
+    "sunset": "16:15",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": 36
+   }
+  },
+  {
+   "date": "2026-11-06",
+   "date_epoch": 1794009600,
+   "temp_min_c": 14,
+   "temp_max_c": 19,
+   "temp_min_f": 57.2,
+   "feels_like_c": 15,
+   "condition": {
+    "text": "heavy snow",
+    "code": 1152,
+    "icon": "//cdn.example.com/weather/64x64/312.png"
+   },
+   "precipitation_mm": 37,
+   "precipitation_in": 1.46,
+   "humidity": 56,
+   "pressure_mb": 988,
+   "wind_gust_kph": 75,
+   "wind_degree": 143,
+   "uv_index": 3,
+   "visibility_km": 3,
+   "astro": {
+    "sunrise": "07:43",
+    "sunset": "16:21",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": 80
+   }
+  },
+  {
+   "date": "2026-11-07",
+   "date_epoch": 1794096000,
+   "temp_min_c": 12,
+   "temp_max_c": 16,
+   "temp_min_f": 53.6,
+   "feels_like_c": 13,
+   "condition": {
+    "text": "clear sky",
+    "code": 1185,
+    "icon": "//cdn.example.com/weather/64x64/294.png"
+   },
+   "precipitation_mm": 11,
+   "precipitation_in": 0.43,
+   "humidity": 98,
+   "pressure_mb": 998,
+   "wind_gust_kph": 83,
+   "wind_degree": 32,
+   "uv_index": 7,
+   "visibility_km": 8,
+   "astro": {
+    "sunrise": "07:49",
+    "sunset": "16:47",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": 72
+   }
+  },
+  {
+   "date": "2026-11-08",
+   "date_epoch": 1794182400,
+   "temp_min_c": 3,
+   "temp_max_c": 9,
+   "temp_min_f": 37.4,
+   "feels_like_c": 2,
+   "condition": {
+    "text": "overcast",
+    "code": 1056,
+    "icon": "//cdn.example.com/weather/64x64/212.png"
+   },
+   "precipitation_mm": 8,
+   "precipitation_in": 0.31,
+   "humidity": 64,
+   "pressure_mb": 992,
+   "wind_gust_kph": 87,
+   "wind_degree": 145,
+   "uv_index": 3,
+   "visibility_km": 19,
+   "astro": {
+    "sunrise": "07:40",
+    "sunset": "16:56",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": 85
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "date_epoch": 1794268800,
+   "temp_min_c": 1,
+   "temp_max_c": 5,
+   "temp_min_f": 33.8,
+   "feels_like_c": 3,
+   "condition": {
+    "text": "drizzle",
+    "code": 1106,
+    "icon": "//cdn.example.com/weather/64x64/277.png"
+   },
+   "precipitation_mm": 54,
+   "precipitation_in": 2.13,
+   "humidity": 52,
+   "pressure_mb": 983,
+   "wind_gust_kph": 66,
+   "wind_degree": 290,
+   "uv_index": 3,
+   "visibility_km": 9,
+   "astro": {
+    "sunrise": "07:47",
+    "sunset": "16:14",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": 49
+   }
+  },
+  {
+   "date": "2026-11-10",
+   "date_epoch": 1794355200,
+   "temp_min_c": 7,
+   "temp_max_c": 12,
+   "temp_min_f": 44.6,
+   "feels_like_c": 4,
+   "condition": {
+    "text": "thunderstorm",
+    "code": 1213,
+    "icon": "//cdn.example.com/weather/64x64/118.png"
+   },
+   "precipitation_mm": 9,
+   "precipitation_in": 0.35,
+   "humidity": 41,
+   "pressure_mb": 1018,
+   "wind_gust_kph": 23,
+   "wind_degree": 324,
+   "uv_index": 3,
+   "visibility_km": 6,
+   "astro": {
+    "sunrise": "07:25",
+    "sunset": "16:13",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": 58
+   }
+  }
+ ]
+}

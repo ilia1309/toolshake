@@ -1,0 +1,260 @@
+{
+ "orders": [
+  {
+   "id": 2387161571,
+   "admin_graphql_api_id": "gid://shop/Order/e0ef2909431c5726",
+   "order_number": 5656,
+   "token": "604a3c7786324f23226433cb3df67072",
+   "currency": "EUR",
+   "customer": {
+    "id": 8522315,
+    "name": "Farah Novak",
+    "email": "farah-novak@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 4316172996,
+     "variant_id": 5780406462,
+     "sku": "SKU-188",
+     "title": "tea kettle",
+     "quantity": 9,
+     "price": "57.50",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 1061
+    },
+    {
+     "id": 4771808816,
+     "variant_id": 5440945711,
+     "sku": "SKU-496",
+     "title": "wool blanket",
+     "quantity": 7,
+     "price": "89.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 2101
+    }
+   ],
+   "subtotal_price": "1140.50",
+   "shipping_price": "4.90",
+   "total_price": "1145.40",
+   "financial_status": "paid",
+   "fulfillment_status": "shipped",
+   "shipping_address": {
+    "address1": "77 Sample Street",
+    "city": "Ghent",
+    "zip": "52292",
+    "latitude": 47.1345,
+    "longitude": 14.771
+   },
+   "discount_codes": [
+    {
+     "code": "SUN5",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=d299539a",
+   "browser_ip": "192.0.2.230",
+   "test": false
+  },
+  {
+   "id": 9158885208,
+   "admin_graphql_api_id": "gid://shop/Order/cde24809fbc9b7ce",
+   "order_number": 8712,
+   "token": "140a794adc60c22980d8b02b89248b0b",
+   "currency": "EUR",
+   "customer": {
+    "id": 4159473,
+    "name": "Odile Falk",
+    "email": "odile-falk@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 8356724228,
+     "variant_id": 7846121365,
+     "sku": "SKU-274",
+     "title": "desk lamp",
+     "quantity": 7,
+     "price": "60.50",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 2833
+    },
+    {
+     "id": 8492158573,
+     "variant_id": 9937548354,
+     "sku": "SKU-698",
+     "title": "plant pot",
+     "quantity": 5,
+     "price": "44.90",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 3009
+    }
+   ],
+   "subtotal_price": "648.00",
+   "shipping_price": "4.90",
+   "total_price": "652.90",
+   "financial_status": "refunded",
+   "fulfillment_status": "unshipped",
+   "shipping_address": {
+    "address1": "2 Sample Street",
+    "city": "Lisbon",
+    "zip": "84375",
+    "latitude": 39.2926,
+    "longitude": 5.4195
+   },
+   "discount_codes": [
+    {
+     "code": "SUN29",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=34931f9e",
+   "browser_ip": "192.0.2.149",
+   "test": false
+  },
+  {
+   "id": 2828908907,
+   "admin_graphql_api_id": "gid://shop/Order/d6487e3b5cc91430",
+   "order_number": 9042,
+   "token": "7cf550bc84a6b4ed751c05ad582ceb53",
+   "currency": "EUR",
+   "customer": {
+    "id": 4121383,
+    "name": "Sanna Lindt",
+    "email": "sanna-lindt@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 2130550266,
+     "variant_id": 5509745383,
+     "sku": "SKU-300",
+     "title": "plant pot",
+     "quantity": 3,
+     "price": "18.90",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 3037
+    },
+    {
+     "id": 6266154163,
+     "variant_id": 5776593097,
+     "sku": "SKU-603",
+     "title": "wool blanket",
+     "quantity": 6,
+     "price": "26.90",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 3111
+    }
+   ],
+   "subtotal_price": "218.10",
+   "shipping_price": "4.90",
+   "total_price": "223.00",
+   "financial_status": "paid",
+   "fulfillment_status": "shipped",
+   "shipping_address": {
+    "address1": "66 Sample Street",
+    "city": "Ghent",
+    "zip": "77935",
+    "latitude": 51.2771,
+    "longitude": -0.483
+   },
+   "discount_codes": [
+    {
+     "code": "SUN17",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=6b19ea99",
+   "browser_ip": "192.0.2.246",
+   "test": false
+  },
+  {
+   "id": 3568825597,
+   "admin_graphql_api_id": "gid://shop/Order/2abba2d85e51fcb0",
+   "order_number": 5813,
+   "token": "751826df95de8809eb6fc3d4da5e6d06",
+   "currency": "EUR",
+   "customer": {
+    "id": 4421170,
+    "name": "Mira Silva",
+    "email": "mira-silva@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 6630297802,
+     "variant_id": 6428190780,
+     "sku": "SKU-954",
+     "title": "tea kettle",
+     "quantity": 4,
+     "price": "76.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 2199
+    },
+    {
+     "id": 8660687408,
+     "variant_id": 5239860553,
+     "sku": "SKU-732",
+     "title": "wool blanket",
+     "quantity": 2,
+     "price": "62.50",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 3504
+    }
+   ],
+   "subtotal_price": "429.00",
+   "shipping_price": "4.90",
+   "total_price": "433.90",
+   "financial_status": "pending",
+   "fulfillment_status": "unshipped",
+   "shipping_address": {
+    "address1": "36 Sample Street",
+    "city": "Graz",
+    "zip": "10794",
+    "latitude": 40.3479,
+    "longitude": 2.3032
+   },
+   "discount_codes": [
+    {
+     "code": "SUN14",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=c6c43642",
+   "browser_ip": "192.0.2.235",
+   "test": false
+  }
+ ],
+ "page_info": {
+  "has_next_page": false,
+  "cursor": "5e118c2b4de194ec7879d029"
+ }
+}

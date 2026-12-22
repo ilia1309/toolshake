@@ -1,0 +1,208 @@
+{
+ "meta": {
+  "request_id": "6c48788451c5cea4dc21d659b1a2d582",
+  "took_ms": 193
+ },
+ "offers": [
+  {
+   "type": "flight-offer",
+   "id": "56c10ebb8c9ee5daa7e7",
+   "source": "GDS",
+   "instant_ticketing_required": false,
+   "last_ticketing_date": "2026-11-30",
+   "flight_number": "OR934",
+   "carrier": {
+    "iata": "OR",
+    "name": "Orbit Jet",
+    "logo": "https://img.example.com/logos/OR.svg"
+   },
+   "departure": {
+    "iata": "CGN",
+    "terminal": "2",
+    "time": "13:26"
+   },
+   "arrival": {
+    "iata": "LIS",
+    "terminal": "2",
+    "time": "16:37"
+   },
+   "stops": 1,
+   "duration": "PT3H28M",
+   "aircraft": "Boeing 737-800",
+   "price": {
+    "amount": 420,
+    "currency": "EUR",
+    "base": 390,
+    "taxes": 30,
+    "fare_basis": "AFAA70C1"
+   },
+   "baggage": {
+    "cabin_kg": 8,
+    "checked_kg": 0
+   },
+   "seats_left": 3,
+   "co2_kg": 140,
+   "booking_token": "6521244589caaba45f775aa64ba7cb2ecb30524e"
+  },
+  {
+   "type": "flight-offer",
+   "id": "516b81e9f546416d03e7",
+   "source": "GDS",
+   "instant_ticketing_required": false,
+   "last_ticketing_date": "2026-11-30",
+   "flight_number": "BL231",
+   "carrier": {
+    "iata": "BL",
+    "name": "Blue Lantern",
+    "logo": "https://img.example.com/logos/BL.svg"
+   },
+   "departure": {
+    "iata": "CGN",
+    "terminal": "1",
+    "time": "10:48"
+   },
+   "arrival": {
+    "iata": "LIS",
+    "terminal": "2",
+    "time": "13:36"
+   },
+   "stops": 2,
+   "duration": "PT3H29M",
+   "aircraft": "Airbus A220-300",
+   "price": {
+    "amount": 268,
+    "currency": "EUR",
+    "base": 238,
+    "taxes": 30,
+    "fare_basis": "5340E019"
+   },
+   "baggage": {
+    "cabin_kg": 8,
+    "checked_kg": 20
+   },
+   "seats_left": 4,
+   "co2_kg": 304,
+   "booking_token": "9779e6ed27e25b4b0df519ac0a8eed11c81ecbc3"
+  },
+  {
+   "type": "flight-offer",
+   "id": "5db106c22a219906adfc",
+   "source": "GDS",
+   "instant_ticketing_required": false,
+   "last_ticketing_date": "2026-11-30",
+   "flight_number": "NA608",
+   "carrier": {
+    "iata": "NA",
+    "name": "Nordic Arrow",
+    "logo": "https://img.example.com/logos/NA.svg"
+   },
+   "departure": {
+    "iata": "CGN",
+    "terminal": "1",
+    "time": "09:27"
+   },
+   "arrival": {
+    "iata": "LIS",
+    "terminal": "1",
+    "time": "12:20"
+   },
+   "stops": 2,
+   "duration": "PT6H19M",
+   "aircraft": "Airbus A220-300",
+   "price": {
+    "amount": 474,
+    "currency": "EUR",
+    "base": 444,
+    "taxes": 30,
+    "fare_basis": "82F0CC6B"
+   },
+   "baggage": {
+    "cabin_kg": 8,
+    "checked_kg": 23
+   },
+   "seats_left": 7,
+   "co2_kg": 225,
+   "booking_token": "b9101df06e20a7634e40c6e95351696d642f4c52"
+  },
+  {
+   "type": "flight-offer",
+   "id": "bdc12279bf13a8e86d25",
+   "source": "GDS",
+   "instant_ticketing_required": false,
+   "last_ticketing_date": "2026-11-30",
+   "flight_number": "VT585",
+   "carrier": {
+    "iata": "VT",
+    "name": "Vento",
+    "logo": "https://img.example.com/logos/VT.svg"
+   },
+   "departure": {
+    "iata": "CGN",
+    "terminal": "2",
+    "time": "12:55"
+   },
+   "arrival": {
+    "iata": "LIS",
+    "terminal": "2",
+    "time": "15:39"
+   },
+   "stops": 1,
+   "duration": "PT3H7M",
+   "aircraft": "Airbus A320neo",
+   "price": {
+    "amount": 190,
+    "currency": "EUR",
+    "base": 160,
+    "taxes": 30,
+    "fare_basis": "8169C834"
+   },
+   "baggage": {
+    "cabin_kg": 8,
+    "checked_kg": 15
+   },
+   "seats_left": 1,
+   "co2_kg": 247,
+   "booking_token": "c844721a54f246f7948cac4e550780d96b118eea"
+  },
+  {
+   "type": "flight-offer",
+   "id": "d0df42e9f827ef3c967b",
+   "source": "GDS",
+   "instant_ticketing_required": false,
+   "last_ticketing_date": "2026-11-30",
+   "flight_number": "SK110",
+   "carrier": {
+    "iata": "SK",
+    "name": "Skylark Air",
+    "logo": "https://img.example.com/logos/SK.svg"
+   },
+   "departure": {
+    "iata": "CGN",
+    "terminal": "2",
+    "time": "14:54"
+   },
+   "arrival": {
+    "iata": "LIS",
+    "terminal": "2",
+    "time": "17:26"
+   },
+   "stops": 1,
+   "duration": "PT7H8M",
+   "aircraft": "Airbus A320neo",
+   "price": {
+    "amount": 177,
+    "currency": "EUR",
+    "base": 147,
+    "taxes": 30,
+    "fare_basis": "249B90CB"
+   },
+   "baggage": {
+    "cabin_kg": 8,
+    "checked_kg": 0
+   },
+   "seats_left": 6,
+   "co2_kg": 191,
+   "booking_token": "2ff7b1ed6a9f3a51b9012de0cb2b470a9e9cab99"
+  }
+ ]
+}

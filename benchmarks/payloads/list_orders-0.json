@@ -1,0 +1,260 @@
+{
+ "orders": [
+  {
+   "id": 3763046269,
+   "admin_graphql_api_id": "gid://shop/Order/ec4313c7cedce25a",
+   "order_number": 2145,
+   "token": "7ae644ef8e254f9d0f519462a55ffa82",
+   "currency": "EUR",
+   "customer": {
+    "id": 6075095,
+    "name": "Nils Brandt",
+    "email": "nils-brandt@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 6771060980,
+     "variant_id": 9974287072,
+     "sku": "SKU-730",
+     "title": "tea kettle",
+     "quantity": 1,
+     "price": "90.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 1187
+    },
+    {
+     "id": 6398116287,
+     "variant_id": 2234053861,
+     "sku": "SKU-140",
+     "title": "bike pump",
+     "quantity": 7,
+     "price": "22.90",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 2241
+    }
+   ],
+   "subtotal_price": "250.30",
+   "shipping_price": "4.90",
+   "total_price": "255.20",
+   "financial_status": "refunded",
+   "fulfillment_status": "unshipped",
+   "shipping_address": {
+    "address1": "71 Sample Street",
+    "city": "Graz",
+    "zip": "80152",
+    "latitude": 39.7089,
+    "longitude": -3.0577
+   },
+   "discount_codes": [
+    {
+     "code": "SUN26",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=6dfa12c7",
+   "browser_ip": "192.0.2.1",
+   "test": false
+  },
+  {
+   "id": 2040950550,
+   "admin_graphql_api_id": "gid://shop/Order/699aed481aea2fab",
+   "order_number": 7225,
+   "token": "89c9241e639d9e50e7e49caeb581af4f",
+   "currency": "EUR",
+   "customer": {
+    "id": 8707050,
+    "name": "Farah Falk",
+    "email": "farah-falk@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 1902421745,
+     "variant_id": 6573867015,
+     "sku": "SKU-366",
+     "title": "plant pot",
+     "quantity": 1,
+     "price": "62.90",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 3263
+    },
+    {
+     "id": 9516131058,
+     "variant_id": 7561444698,
+     "sku": "SKU-766",
+     "title": "notebook set",
+     "quantity": 1,
+     "price": "37.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 175
+    }
+   ],
+   "subtotal_price": "99.90",
+   "shipping_price": "4.90",
+   "total_price": "104.80",
+   "financial_status": "refunded",
+   "fulfillment_status": "unshipped",
+   "shipping_address": {
+    "address1": "67 Sample Street",
+    "city": "Lisbon",
+    "zip": "19098",
+    "latitude": 44.7593,
+    "longitude": 5.4152
+   },
+   "discount_codes": [
+    {
+     "code": "SUN19",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=07e8f123",
+   "browser_ip": "192.0.2.171",
+   "test": false
+  },
+  {
+   "id": 2481914779,
+   "admin_graphql_api_id": "gid://shop/Order/df21e66a45424f37",
+   "order_number": 7557,
+   "token": "e72b42f174eb9f6e5437a7203e0a6824",
+   "currency": "EUR",
+   "customer": {
+    "id": 9814119,
+    "name": "Ravi Marsh",
+    "email": "ravi-marsh@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 6010378185,
+     "variant_id": 9569859010,
+     "sku": "SKU-961",
+     "title": "notebook set",
+     "quantity": 8,
+     "price": "40.50",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 1473
+    },
+    {
+     "id": 9415982756,
+     "variant_id": 7093921011,
+     "sku": "SKU-294",
+     "title": "plant pot",
+     "quantity": 6,
+     "price": "27.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 2382
+    }
+   ],
+   "subtotal_price": "486.00",
+   "shipping_price": "4.90",
+   "total_price": "490.90",
+   "financial_status": "pending",
+   "fulfillment_status": "shipped",
+   "shipping_address": {
+    "address1": "11 Sample Street",
+    "city": "Graz",
+    "zip": "31926",
+    "latitude": 52.9167,
+    "longitude": 3.5485
+   },
+   "discount_codes": [
+    {
+     "code": "FRIEND13",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=3622b128",
+   "browser_ip": "192.0.2.250",
+   "test": false
+  },
+  {
+   "id": 1242820069,
+   "admin_graphql_api_id": "gid://shop/Order/0632caf3501c36e6",
+   "order_number": 3195,
+   "token": "deaa390ea479354362c45cbfac1c245d",
+   "currency": "EUR",
+   "customer": {
+    "id": 8441929,
+    "name": "Bruno Lindt",
+    "email": "bruno-lindt@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 3327695379,
+     "variant_id": 1407950381,
+     "sku": "SKU-921",
+     "title": "notebook set",
+     "quantity": 5,
+     "price": "33.90",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 3003
+    },
+    {
+     "id": 8772531509,
+     "variant_id": 7413794540,
+     "sku": "SKU-445",
+     "title": "wool blanket",
+     "quantity": 6,
+     "price": "74.50",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 520
+    }
+   ],
+   "subtotal_price": "616.50",
+   "shipping_price": "4.90",
+   "total_price": "621.40",
+   "financial_status": "paid",
+   "fulfillment_status": "shipped",
+   "shipping_address": {
+    "address1": "16 Sample Street",
+    "city": "Bergen",
+    "zip": "31855",
+    "latitude": 55.1438,
+    "longitude": -0.5084
+   },
+   "discount_codes": [
+    {
+     "code": "FRIEND9",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=c11ccc16",
+   "browser_ip": "192.0.2.21",
+   "test": false
+  }
+ ],
+ "page_info": {
+  "has_next_page": false,
+  "cursor": "c7f802e97c87f60d1d51ae17"
+ }
+}

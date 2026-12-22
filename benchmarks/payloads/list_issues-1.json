@@ -1,0 +1,257 @@
+{
+ "total_count": 4,
+ "incomplete_results": false,
+ "items": [
+  {
+   "url": "https://api.example.com/repos/acme/shop/issues/556",
+   "html_url": "https://example.com/acme/shop/issues/556",
+   "comments_url": "https://api.example.com/repos/acme/shop/issues/556/comments",
+   "events_url": "https://api.example.com/repos/acme/shop/issues/556/events",
+   "id": 354722350,
+   "node_id": "I_92ea5339ded6f593",
+   "number": 556,
+   "title": "Crash when logging in twice",
+   "user": {
+    "login": "mira-brandt",
+    "id": 8284148,
+    "node_id": "U_0195c9fc0b4a8883",
+    "avatar_url": "https://avatars.example.com/u/231308?v=4",
+    "url": "https://api.example.com/users/mira-brandt",
+    "followers_url": "https://api.example.com/users/mira-brandt/followers",
+    "repos_url": "https://api.example.com/users/mira-brandt/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "labels": [
+    {
+     "id": 480178,
+     "node_id": "LA_25d1695ec31b9c49",
+     "name": "security",
+     "color": "6138c2",
+     "default": false
+    },
+    {
+     "id": 810155,
+     "node_id": "LA_d7cad718dc485584",
+     "name": "ui",
+     "color": "a51d02",
+     "default": false
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": {
+    "login": "tomas-novak",
+    "id": 1395692,
+    "node_id": "U_5d07d05943aa84ae",
+    "avatar_url": "https://avatars.example.com/u/498954?v=4",
+    "url": "https://api.example.com/users/tomas-novak",
+    "followers_url": "https://api.example.com/users/tomas-novak/followers",
+    "repos_url": "https://api.example.com/users/tomas-novak/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "milestone": {
+    "id": 417309,
+    "number": 9,
+    "title": "Spring cleanup",
+    "state": "open",
+    "due_on": "2026-05-14"
+   },
+   "comments": 30,
+   "created_at": "2026-05-16T09:12:00Z",
+   "updated_at": "2026-07-13T17:40:00Z",
+   "author_association": "CONTRIBUTOR",
+   "active_lock_reason": null,
+   "reactions": {
+    "url": "https://api.example.com/repos/acme/shop/issues/556/reactions",
+    "total_count": 23,
+    "+1": 1,
+    "heart": 1
+   }
+  },
+  {
+   "url": "https://api.example.com/repos/acme/shop/issues/617",
+   "html_url": "https://example.com/acme/shop/issues/617",
+   "comments_url": "https://api.example.com/repos/acme/shop/issues/617/comments",
+   "events_url": "https://api.example.com/repos/acme/shop/issues/617/events",
+   "id": 877038767,
+   "node_id": "I_4752544f0af7c10c",
+   "number": 617,
+   "title": "Wrong total when logging in twice",
+   "user": {
+    "login": "jonas-okafor",
+    "id": 6019643,
+    "node_id": "U_a069ad5624ec6c36",
+    "avatar_url": "https://avatars.example.com/u/437629?v=4",
+    "url": "https://api.example.com/users/jonas-okafor",
+    "followers_url": "https://api.example.com/users/jonas-okafor/followers",
+    "repos_url": "https://api.example.com/users/jonas-okafor/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "labels": [
+    {
+     "id": 95939,
+     "node_id": "LA_085fb343c7890b0e",
+     "name": "ui",
+     "color": "8187e5",
+     "default": false
+    }
+   ],
+   "state": "open",
+   "locked": false,
+   "assignee": {
+    "login": "yuki-marsh",
+    "id": 8133673,
+    "node_id": "U_3da3555ba32f9112",
+    "avatar_url": "https://avatars.example.com/u/918694?v=4",
+    "url": "https://api.example.com/users/yuki-marsh",
+    "followers_url": "https://api.example.com/users/yuki-marsh/followers",
+    "repos_url": "https://api.example.com/users/yuki-marsh/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "milestone": {
+    "id": 334561,
+    "number": 1,
+    "title": "Mobile beta",
+    "state": "open",
+    "due_on": "2026-06-21"
+   },
+   "comments": 28,
+   "created_at": "2026-05-08T09:12:00Z",
+   "updated_at": "2026-10-23T17:40:00Z",
+   "author_association": "CONTRIBUTOR",
+   "active_lock_reason": null,
+   "reactions": {
+    "url": "https://api.example.com/repos/acme/shop/issues/617/reactions",
+    "total_count": 16,
+    "+1": 3,
+    "heart": 2
+   }
+  },
+  {
+   "url": "https://api.example.com/repos/acme/shop/issues/730",
+   "html_url": "https://example.com/acme/shop/issues/730",
+   "comments_url": "https://api.example.com/repos/acme/shop/issues/730/comments",
+   "events_url": "https://api.example.com/repos/acme/shop/issues/730/events",
+   "id": 418351336,
+   "node_id": "I_5b8a5d93bba1c7d5",
+   "number": 730,
+   "title": "Wrong total when rotating the phone",
+   "user": {
+    "login": "jonas-lindt",
+    "id": 6729978,
+    "node_id": "U_419b306133e5bdce",
+    "avatar_url": "https://avatars.example.com/u/555188?v=4",
+    "url": "https://api.example.com/users/jonas-lindt",
+    "followers_url": "https://api.example.com/users/jonas-lindt/followers",
+    "repos_url": "https://api.example.com/users/jonas-lindt/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "labels": [
+    {
+     "id": 599905,
+     "node_id": "LA_39c16c7f1271da08",
+     "name": "security",
+     "color": "35c038",
+     "default": false
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": {
+    "login": "nils-ortega",
+    "id": 1040300,
+    "node_id": "U_8c41feb7e907aa4f",
+    "avatar_url": "https://avatars.example.com/u/697053?v=4",
+    "url": "https://api.example.com/users/nils-ortega",
+    "followers_url": "https://api.example.com/users/nils-ortega/followers",
+    "repos_url": "https://api.example.com/users/nils-ortega/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "milestone": {
+    "id": 485677,
+    "number": 5,
+    "title": "Autumn polish",
+    "state": "open",
+    "due_on": "2026-02-10"
+   },
+   "comments": 14,
+   "created_at": "2026-04-12T09:12:00Z",
+   "updated_at": "2026-09-12T17:40:00Z",
+   "author_association": "CONTRIBUTOR",
+   "active_lock_reason": null,
+   "reactions": {
+    "url": "https://api.example.com/repos/acme/shop/issues/730/reactions",
+    "total_count": 20,
+    "+1": 9,
+    "heart": 2
+   }
+  },
+  {
+   "url": "https://api.example.com/repos/acme/shop/issues/479",
+   "html_url": "https://example.com/acme/shop/issues/479",
+   "comments_url": "https://api.example.com/repos/acme/shop/issues/479/comments",
+   "events_url": "https://api.example.com/repos/acme/shop/issues/479/events",
+   "id": 898263696,
+   "node_id": "I_bc333400390ec055",
+   "number": 479,
+   "title": "Typo shown when exporting to CSV",
+   "user": {
+    "login": "jonas-falk",
+    "id": 6088032,
+    "node_id": "U_c0d804be2bc9b424",
+    "avatar_url": "https://avatars.example.com/u/839946?v=4",
+    "url": "https://api.example.com/users/jonas-falk",
+    "followers_url": "https://api.example.com/users/jonas-falk/followers",
+    "repos_url": "https://api.example.com/users/jonas-falk/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "labels": [
+    {
+     "id": 628265,
+     "node_id": "LA_345b2ca5ccf3b18c",
+     "name": "performance",
+     "color": "4b0788",
+     "default": false
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": {
+    "login": "yuki-ueda",
+    "id": 9575405,
+    "node_id": "U_719e0bcf635bfae0",
+    "avatar_url": "https://avatars.example.com/u/967314?v=4",
+    "url": "https://api.example.com/users/yuki-ueda",
+    "followers_url": "https://api.example.com/users/yuki-ueda/followers",
+    "repos_url": "https://api.example.com/users/yuki-ueda/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "milestone": {
+    "id": 281897,
+    "number": 4,
+    "title": "Autumn polish",
+    "state": "open",
+    "due_on": "2026-11-09"
+   },
+   "comments": 33,
+   "created_at": "2026-01-27T09:12:00Z",
+   "updated_at": "2026-12-10T17:40:00Z",
+   "author_association": "CONTRIBUTOR",
+   "active_lock_reason": null,
+   "reactions": {
+    "url": "https://api.example.com/repos/acme/shop/issues/479/reactions",
+    "total_count": 19,
+    "+1": 1,
+    "heart": 0
+   }
+  }
+ ]
+}

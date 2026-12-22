@@ -1,0 +1,202 @@
+{
+ "location": {
+  "name": "Lisbon",
+  "tz_id": "Europe/Berlin",
+  "lat": 50.1,
+  "lon": 7.2,
+  "localtime_epoch": 1793491200
+ },
+ "units": "metric",
+ "generation_ms": 0.4802,
+ "daily": [
+  {
+   "date": "2026-11-16",
+   "date_epoch": 1794873600,
+   "temp_min_c": 6,
+   "temp_max_c": 13,
+   "temp_min_f": 42.8,
+   "feels_like_c": 7,
+   "condition": {
+    "text": "drizzle",
+    "code": 1180,
+    "icon": "//cdn.example.com/weather/64x64/381.png"
+   },
+   "precipitation_mm": 16,
+   "precipitation_in": 0.63,
+   "humidity": 47,
+   "pressure_mb": 1032,
+   "wind_gust_kph": 28,
+   "wind_degree": 126,
+   "uv_index": 2,
+   "visibility_km": 16,
+   "astro": {
+    "sunrise": "07:36",
+    "sunset": "16:23",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": 19
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "date_epoch": 1794960000,
+   "temp_min_c": 13,
+   "temp_max_c": 24,
+   "temp_min_f": 55.4,
+   "feels_like_c": 15,
+   "condition": {
+    "text": "heavy snow",
+    "code": 1124,
+    "icon": "//cdn.example.com/weather/64x64/322.png"
+   },
+   "precipitation_mm": 17,
+   "precipitation_in": 0.67,
+   "humidity": 43,
+   "pressure_mb": 1035,
+   "wind_gust_kph": 50,
+   "wind_degree": 80,
+   "uv_index": 1,
+   "visibility_km": 17,
+   "astro": {
+    "sunrise": "07:16",
+    "sunset": "16:52",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": 42
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "date_epoch": 1795046400,
+   "temp_min_c": 11,
+   "temp_max_c": 16,
+   "temp_min_f": 51.8,
+   "feels_like_c": 9,
+   "condition": {
+    "text": "thunderstorm",
+    "code": 1219,
+    "icon": "//cdn.example.com/weather/64x64/182.png"
+   },
+   "precipitation_mm": 31,
+   "precipitation_in": 1.22,
+   "humidity": 53,
+   "pressure_mb": 994,
+   "wind_gust_kph": 24,
+   "wind_degree": 319,
+   "uv_index": 7,
+   "visibility_km": 4,
+   "astro": {
+    "sunrise": "07:30",
+    "sunset": "16:39",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": 82
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "date_epoch": 1795132800,
+   "temp_min_c": 3,
+   "temp_max_c": 11,
+   "temp_min_f": 37.4,
+   "feels_like_c": 5,
+   "condition": {
+    "text": "overcast",
+    "code": 1011,
+    "icon": "//cdn.example.com/weather/64x64/400.png"
+   },
+   "precipitation_mm": 34,
+   "precipitation_in": 1.34,
+   "humidity": 76,
+   "pressure_mb": 1014,
+   "wind_gust_kph": 31,
+   "wind_degree": 204,
+   "uv_index": 5,
+   "visibility_km": 12,
+   "astro": {
+    "sunrise": "07:58",
+    "sunset": "16:50",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": 93
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "date_epoch": 1795219200,
+   "temp_min_c": 8,
+   "temp_max_c": 12,
+   "temp_min_f": 46.4,
+   "feels_like_c": 6,
+   "condition": {
+    "text": "thick fog",
+    "code": 1022,
+    "icon": "//cdn.example.com/weather/64x64/148.png"
+   },
+   "precipitation_mm": 22,
+   "precipitation_in": 0.87,
+   "humidity": 65,
+   "pressure_mb": 1016,
+   "wind_gust_kph": 74,
+   "wind_degree": 310,
+   "uv_index": 2,
+   "visibility_km": 7,
+   "astro": {
+    "sunrise": "07:21",
+    "sunset": "16:33",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": 8
+   }
+  },
+  {
+   "date": "2026-11-21",
+   "date_epoch": 1795305600,
+   "temp_min_c": -5,
+   "temp_max_c": 6,
+   "temp_min_f": 23.0,
+   "feels_like_c": -3,
+   "condition": {
+    "text": "light rain",
+    "code": 1042,
+    "icon": "//cdn.example.com/weather/64x64/283.png"
+   },
+   "precipitation_mm": 25,
+   "precipitation_in": 0.98,
+   "humidity": 64,
+   "pressure_mb": 1024,
+   "wind_gust_kph": 37,
+   "wind_degree": 304,
+   "uv_index": 4,
+   "visibility_km": 9,
+   "astro": {
+    "sunrise": "07:46",
+    "sunset": "16:50",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": 86
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "date_epoch": 1795392000,
+   "temp_min_c": 8,
+   "temp_max_c": 19,
+   "temp_min_f": 46.4,
+   "feels_like_c": 6,
+   "condition": {
+    "text": "clear sky",
+    "code": 1037,
+    "icon": "//cdn.example.com/weather/64x64/319.png"
+   },
+   "precipitation_mm": 48,
+   "precipitation_in": 1.89,
+   "humidity": 71,
+   "pressure_mb": 982,
+   "wind_gust_kph": 39,
+   "wind_degree": 58,
+   "uv_index": 3,
+   "visibility_km": 20,
+   "astro": {
+    "sunrise": "07:38",
+    "sunset": "16:27",
+    "moon_phase": "Waxing Crescent",
+    "moon_illumination": 15
+   }
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "orders": [
+  {
+   "id": 1657044197,
+   "admin_graphql_api_id": "gid://shop/Order/48e06558edc7add6",
+   "order_number": 7200,
+   "token": "3f5f9d9f6e3c4403eae8bd409a408fb0",
+   "currency": "EUR",
+   "customer": {
+    "id": 3600062,
+    "name": "Farah Ortega",
+    "email": "farah-ortega@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 8648484543,
+     "variant_id": 8186358385,
+     "sku": "SKU-896",
+     "title": "notebook set",
+     "quantity": 4,
+     "price": "74.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 828
+    },
+    {
+     "id": 1400193309,
+     "variant_id": 9913603762,
+     "sku": "SKU-761",
+     "title": "bike pump",
+     "quantity": 6,
+     "price": "23.50",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 3491
+    }
+   ],
+   "subtotal_price": "437.00",
+   "shipping_price": "4.90",
+   "total_price": "441.90",
+   "financial_status": "paid",
+   "fulfillment_status": "shipped",
+   "shipping_address": {
+    "address1": "67 Sample Street",
+    "city": "Ghent",
+    "zip": "91078",
+    "latitude": 43.8294,
+    "longitude": 7.0928
+   },
+   "discount_codes": [
+    {
+     "code": "FRIEND26",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=110931cf",
+   "browser_ip": "192.0.2.66",
+   "test": false
+  },
+  {
+   "id": 4812204669,
+   "admin_graphql_api_id": "gid://shop/Order/443edf1aecb14143",
+   "order_number": 6383,
+   "token": "d9fda1dd5945edf076d511794c1eb408",
+   "currency": "EUR",
+   "customer": {
+    "id": 3196974,
+    "name": "Ines Novak",
+    "email": "ines-novak@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 6688007931,
+     "variant_id": 8806626268,
+     "sku": "SKU-718",
+     "title": "bike pump",
+     "quantity": 1,
+     "price": "19.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 1463
+    },
+    {
+     "id": 2512662756,
+     "variant_id": 6800630045,
+     "sku": "SKU-108",
+     "title": "notebook set",
+     "quantity": 5,
+     "price": "5.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 3544
+    }
+   ],
+   "subtotal_price": "44.00",
+   "shipping_price": "4.90",
+   "total_price": "48.90",
+   "financial_status": "refunded",
+   "fulfillment_status": "unshipped",
+   "shipping_address": {
+    "address1": "85 Sample Street",
+    "city": "Porto",
+    "zip": "96155",
+    "latitude": 49.5724,
+    "longitude": 1.669
+   },
+   "discount_codes": [
+    {
+     "code": "FRIEND12",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=2a037040",
+   "browser_ip": "192.0.2.19",
+   "test": false
+  },
+  {
+   "id": 1740151522,
+   "admin_graphql_api_id": "gid://shop/Order/797bc3c838ea1cf5",
+   "order_number": 4584,
+   "token": "99ad262d8b203eb63c926ba5aca025a4",
+   "currency": "EUR",
+   "customer": {
+    "id": 2346292,
+    "name": "Sanna Marsh",
+    "email": "sanna-marsh@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 3288933916,
+     "variant_id": 3957987429,
+     "sku": "SKU-761",
+     "title": "wall clock",
+     "quantity": 7,
+     "price": "10.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 2296
+    },
+    {
+     "id": 3575091044,
+     "variant_id": 3998253398,
+     "sku": "SKU-481",
+     "title": "wool blanket",
+     "quantity": 6,
+     "price": "61.90",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 3100
+    }
+   ],
+   "subtotal_price": "441.40",
+   "shipping_price": "4.90",
+   "total_price": "446.30",
+   "financial_status": "paid",
+   "fulfillment_status": "unshipped",
+   "shipping_address": {
+    "address1": "76 Sample Street",
+    "city": "Turin",
+    "zip": "30367",
+    "latitude": 54.0065,
+    "longitude": -1.4121
+   },
+   "discount_codes": [
+    {
+     "code": "FRIEND30",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=c037a223",
+   "browser_ip": "192.0.2.12",
+   "test": false
+  },
+  {
+   "id": 4888078289,
+   "admin_graphql_api_id": "gid://shop/Order/7eaf9c23a9766810",
+   "order_number": 2264,
+   "token": "aec175ffb15259ce227546e6d998ce4a",
+   "currency": "EUR",
+   "customer": {
+    "id": 5922813,
+    "name": "Nils Winters",
+    "email": "nils-winters@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 1706949911,
+     "variant_id": 6246803663,
+     "sku": "SKU-930",
+     "title": "tea kettle",
+     "quantity": 7,
+     "price": "88.50",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 3221
+    },
+    {
+     "id": 1821378468,
+     "variant_id": 3527585746,
+     "sku": "SKU-163",
+     "title": "notebook set",
+     "quantity": 6,
+     "price": "58.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 319
+    }
+   ],
+   "subtotal_price": "967.50",
+   "shipping_price": "4.90",
+   "total_price": "972.40",
+   "financial_status": "pending",
+   "fulfillment_status": "shipped",
+   "shipping_address": {
+    "address1": "88 Sample Street",
+    "city": "Bergen",
+    "zip": "82844",
+    "latitude": 54.0519,
+    "longitude": 13.4913
+   },
+   "discount_codes": [
+    {
+     "code": "HELLO25",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=ba4b211b",
+   "browser_ip": "192.0.2.36",
+   "test": false
+  }
+ ],
+ "page_info": {
+  "has_next_page": false,
+  "cursor": "4c0c3b6a6654fae2ceaf9255"
+ }
+}
