@@ -249,18 +249,21 @@ TOOLS = {
     "get_forecast": (weather, weather_questions, {"days": 7}),
     "search_flights": (flights, flight_questions, {"from": "CGN", "to": "LIS"}),
 }
-TRAIN_PAYLOADS, TEST_PAYLOADS = 2, 3
+# Payloads 2 to 4 were the test set of round 1. Its results led to a new omission note, tuned on
+# "dev" only, so the final test set uses payloads that nobody had looked at.
+TRAIN_PAYLOADS, TEST_PAYLOADS = (0, 1), (5, 6, 7)
 
 
 def build():
     payloads, cases = {}, []
     for tool, (make, ask, args) in TOOLS.items():
-        for n in range(TRAIN_PAYLOADS + TEST_PAYLOADS):
+        for n in TRAIN_PAYLOADS + TEST_PAYLOADS:
             rng = random.Random(f"{tool}-{n}")
             data, name = make(rng), f"payloads/{tool}-{n}.json"
             payloads[name] = data
             old, new = ask(rng, data)
-            splits = [("train", old)] if n < TRAIN_PAYLOADS else [("seen_kind", old), ("new_kind", new)]
+            names = ("train", "dev") if n in TRAIN_PAYLOADS else ("seen_kind", "new_kind")
+            splits = zip(names, (old, new), strict=True)
             for split, questions in splits:
                 for kind, (question, check, value) in questions.items():
                     cases.append({"id": f"{tool}-{n}-{kind}", "split": split, "tool": tool, "args": args,

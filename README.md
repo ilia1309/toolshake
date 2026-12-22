@@ -57,7 +57,7 @@ uv sync
 See which fields cost the most:
 
 ```bash
-uv run toolshake inspect benchmarks/payloads/list_issues-2.json
+uv run toolshake inspect benchmarks/payloads/list_issues-5.json
 ```
 
 Run a demo MCP server directly and through the proxy:

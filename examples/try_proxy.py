@@ -1,6 +1,7 @@
 """Call the demo server directly and through the proxy, and show the difference."""
 
 import asyncio
+import re
 import sys
 from pathlib import Path
 
@@ -17,7 +18,7 @@ async def call(command, tool, arguments):
         first = await client.call_tool(tool, arguments)
         texts = [block.text for block in first.content]
         if len(texts) > 1:  # the proxy added an omission note
-            ref = texts[1].split('ref "')[1].split('"')[0]
+            ref = re.search(r"result (r\d+)", texts[1])[1]
             more = {"ref": ref, "fields": ["/items/*/assignee/login"]}
             expanded = await client.call_tool("toolshake_expand", more)
             texts.append(expanded.content[0].text)

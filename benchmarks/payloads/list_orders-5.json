@@ -1,0 +1,260 @@
+{
+ "orders": [
+  {
+   "id": 2264264123,
+   "admin_graphql_api_id": "gid://shop/Order/31a9183ec5c47fde",
+   "order_number": 6680,
+   "token": "a9b07eb459128296f089e793c989d9b5",
+   "currency": "EUR",
+   "customer": {
+    "id": 8918789,
+    "name": "Sanna Lindt",
+    "email": "sanna-lindt@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 5121870488,
+     "variant_id": 4830922112,
+     "sku": "SKU-595",
+     "title": "wool blanket",
+     "quantity": 6,
+     "price": "16.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 244
+    },
+    {
+     "id": 2967477211,
+     "variant_id": 1065640518,
+     "sku": "SKU-896",
+     "title": "notebook set",
+     "quantity": 9,
+     "price": "64.90",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 2400
+    }
+   ],
+   "subtotal_price": "680.10",
+   "shipping_price": "4.90",
+   "total_price": "685.00",
+   "financial_status": "refunded",
+   "fulfillment_status": "shipped",
+   "shipping_address": {
+    "address1": "16 Sample Street",
+    "city": "Lisbon",
+    "zip": "48584",
+    "latitude": 53.7618,
+    "longitude": -7.4295
+   },
+   "discount_codes": [
+    {
+     "code": "SUN18",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=7eac605b",
+   "browser_ip": "192.0.2.224",
+   "test": false
+  },
+  {
+   "id": 4995045506,
+   "admin_graphql_api_id": "gid://shop/Order/98298aa366edb22d",
+   "order_number": 6241,
+   "token": "5e18c5b9bc83f211b1029a4402d41682",
+   "currency": "EUR",
+   "customer": {
+    "id": 9850084,
+    "name": "Sanna Falk",
+    "email": "sanna-falk@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 5594821686,
+     "variant_id": 2602889578,
+     "sku": "SKU-952",
+     "title": "tea kettle",
+     "quantity": 6,
+     "price": "35.50",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 3543
+    },
+    {
+     "id": 6966393231,
+     "variant_id": 4362343811,
+     "sku": "SKU-926",
+     "title": "bike pump",
+     "quantity": 1,
+     "price": "84.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 1456
+    }
+   ],
+   "subtotal_price": "297.00",
+   "shipping_price": "4.90",
+   "total_price": "301.90",
+   "financial_status": "refunded",
+   "fulfillment_status": "unshipped",
+   "shipping_address": {
+    "address1": "82 Sample Street",
+    "city": "Bergen",
+    "zip": "50698",
+    "latitude": 51.3061,
+    "longitude": 6.1072
+   },
+   "discount_codes": [
+    {
+     "code": "FRIEND13",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=9ab01860",
+   "browser_ip": "192.0.2.176",
+   "test": false
+  },
+  {
+   "id": 1215285067,
+   "admin_graphql_api_id": "gid://shop/Order/0d555cbfe41fb5b7",
+   "order_number": 8731,
+   "token": "b0485c7d5cf997f7efcd63aa0ab8423e",
+   "currency": "EUR",
+   "customer": {
+    "id": 2194687,
+    "name": "Farah Novak",
+    "email": "farah-novak@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 6656009223,
+     "variant_id": 3729094344,
+     "sku": "SKU-613",
+     "title": "bike pump",
+     "quantity": 8,
+     "price": "43.90",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 868
+    },
+    {
+     "id": 5443958301,
+     "variant_id": 2950409938,
+     "sku": "SKU-207",
+     "title": "plant pot",
+     "quantity": 2,
+     "price": "6.90",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 2817
+    }
+   ],
+   "subtotal_price": "365.00",
+   "shipping_price": "4.90",
+   "total_price": "369.90",
+   "financial_status": "pending",
+   "fulfillment_status": "shipped",
+   "shipping_address": {
+    "address1": "98 Sample Street",
+    "city": "Lisbon",
+    "zip": "68658",
+    "latitude": 59.689,
+    "longitude": -8.1924
+   },
+   "discount_codes": [
+    {
+     "code": "SUN11",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=238e8f98",
+   "browser_ip": "192.0.2.198",
+   "test": false
+  },
+  {
+   "id": 1271327033,
+   "admin_graphql_api_id": "gid://shop/Order/060c2ec363f8eb81",
+   "order_number": 5898,
+   "token": "233e9cdf68424fd29ccca308637dc3ce",
+   "currency": "EUR",
+   "customer": {
+    "id": 8967382,
+    "name": "Odile Lindt",
+    "email": "odile-lindt@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 3557516131,
+     "variant_id": 9819533802,
+     "sku": "SKU-259",
+     "title": "tea kettle",
+     "quantity": 1,
+     "price": "21.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 3963
+    },
+    {
+     "id": 1795516192,
+     "variant_id": 2494515387,
+     "sku": "SKU-546",
+     "title": "bike pump",
+     "quantity": 3,
+     "price": "50.50",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 180
+    }
+   ],
+   "subtotal_price": "172.50",
+   "shipping_price": "4.90",
+   "total_price": "177.40",
+   "financial_status": "refunded",
+   "fulfillment_status": "unshipped",
+   "shipping_address": {
+    "address1": "5 Sample Street",
+    "city": "Bergen",
+    "zip": "63007",
+    "latitude": 43.2952,
+    "longitude": 0.2195
+   },
+   "discount_codes": [
+    {
+     "code": "HELLO18",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=f1d9d79a",
+   "browser_ip": "192.0.2.161",
+   "test": false
+  }
+ ],
+ "page_info": {
+  "has_next_page": false,
+  "cursor": "21e35f386de868f188242b9e"
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "total_count": 4,
+ "incomplete_results": false,
+ "items": [
+  {
+   "url": "https://api.example.com/repos/acme/shop/issues/441",
+   "html_url": "https://example.com/acme/shop/issues/441",
+   "comments_url": "https://api.example.com/repos/acme/shop/issues/441/comments",
+   "events_url": "https://api.example.com/repos/acme/shop/issues/441/events",
+   "id": 515948364,
+   "node_id": "I_01699fb389333e17",
+   "number": 441,
+   "title": "Wrong total when pasting an image",
+   "user": {
+    "login": "petra-ueda",
+    "id": 5262182,
+    "node_id": "U_bcc045c77c47199f",
+    "avatar_url": "https://avatars.example.com/u/541536?v=4",
+    "url": "https://api.example.com/users/petra-ueda",
+    "followers_url": "https://api.example.com/users/petra-ueda/followers",
+    "repos_url": "https://api.example.com/users/petra-ueda/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "labels": [
+    {
+     "id": 751906,
+     "node_id": "LA_2cb3996b0367da30",
+     "name": "bug",
+     "color": "67f009",
+     "default": true
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": {
+    "login": "ines-ueda",
+    "id": 6268900,
+    "node_id": "U_f7a1d62c7e19c87d",
+    "avatar_url": "https://avatars.example.com/u/401663?v=4",
+    "url": "https://api.example.com/users/ines-ueda",
+    "followers_url": "https://api.example.com/users/ines-ueda/followers",
+    "repos_url": "https://api.example.com/users/ines-ueda/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "milestone": {
+    "id": 982204,
+    "number": 2,
+    "title": "Spring cleanup",
+    "state": "open",
+    "due_on": "2026-11-06"
+   },
+   "comments": 17,
+   "created_at": "2026-05-12T09:12:00Z",
+   "updated_at": "2026-08-10T17:40:00Z",
+   "author_association": "CONTRIBUTOR",
+   "active_lock_reason": null,
+   "reactions": {
+    "url": "https://api.example.com/repos/acme/shop/issues/441/reactions",
+    "total_count": 14,
+    "+1": 6,
+    "heart": 3
+   }
+  },
+  {
+   "url": "https://api.example.com/repos/acme/shop/issues/290",
+   "html_url": "https://example.com/acme/shop/issues/290",
+   "comments_url": "https://api.example.com/repos/acme/shop/issues/290/comments",
+   "events_url": "https://api.example.com/repos/acme/shop/issues/290/events",
+   "id": 733295138,
+   "node_id": "I_43d8744c6f712133",
+   "number": 290,
+   "title": "Slow response when opening settings",
+   "user": {
+    "login": "ines-winters",
+    "id": 6370365,
+    "node_id": "U_e5fe120d26a999b8",
+    "avatar_url": "https://avatars.example.com/u/828055?v=4",
+    "url": "https://api.example.com/users/ines-winters",
+    "followers_url": "https://api.example.com/users/ines-winters/followers",
+    "repos_url": "https://api.example.com/users/ines-winters/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "labels": [
+    {
+     "id": 781618,
+     "node_id": "LA_f810df70351b4dff",
+     "name": "docs",
+     "color": "5bc791",
+     "default": false
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": {
+    "login": "sanna-silva",
+    "id": 5601478,
+    "node_id": "U_2789273fbb896c8a",
+    "avatar_url": "https://avatars.example.com/u/410339?v=4",
+    "url": "https://api.example.com/users/sanna-silva",
+    "followers_url": "https://api.example.com/users/sanna-silva/followers",
+    "repos_url": "https://api.example.com/users/sanna-silva/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "milestone": {
+    "id": 755747,
+    "number": 1,
+    "title": "Spring cleanup",
+    "state": "open",
+    "due_on": "2026-05-27"
+   },
+   "comments": 28,
+   "created_at": "2026-01-26T09:12:00Z",
+   "updated_at": "2026-08-06T17:40:00Z",
+   "author_association": "CONTRIBUTOR",
+   "active_lock_reason": null,
+   "reactions": {
+    "url": "https://api.example.com/repos/acme/shop/issues/290/reactions",
+    "total_count": 5,
+    "+1": 4,
+    "heart": 1
+   }
+  },
+  {
+   "url": "https://api.example.com/repos/acme/shop/issues/423",
+   "html_url": "https://example.com/acme/shop/issues/423",
+   "comments_url": "https://api.example.com/repos/acme/shop/issues/423/comments",
+   "events_url": "https://api.example.com/repos/acme/shop/issues/423/events",
+   "id": 518971677,
+   "node_id": "I_a2a780d501ba2bee",
+   "number": 423,
+   "title": "Crash when pasting an image",
+   "user": {
+    "login": "ravi-ortega",
+    "id": 2261833,
+    "node_id": "U_fe6c266a37c0cfd4",
+    "avatar_url": "https://avatars.example.com/u/307973?v=4",
+    "url": "https://api.example.com/users/ravi-ortega",
+    "followers_url": "https://api.example.com/users/ravi-ortega/followers",
+    "repos_url": "https://api.example.com/users/ravi-ortega/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "labels": [
+    {
+     "id": 638304,
+     "node_id": "LA_99599671219cd5e5",
+     "name": "docs",
+     "color": "9e9aa1",
+     "default": false
+    }
+   ],
+   "state": "open",
+   "locked": false,
+   "assignee": {
+    "login": "mira-ortega",
+    "id": 7348212,
+    "node_id": "U_00a067aac775c539",
+    "avatar_url": "https://avatars.example.com/u/465122?v=4",
+    "url": "https://api.example.com/users/mira-ortega",
+    "followers_url": "https://api.example.com/users/mira-ortega/followers",
+    "repos_url": "https://api.example.com/users/mira-ortega/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "milestone": {
+    "id": 555993,
+    "number": 5,
+    "title": "Spring cleanup",
+    "state": "open",
+    "due_on": "2026-01-20"
+   },
+   "comments": 14,
+   "created_at": "2026-01-19T09:12:00Z",
+   "updated_at": "2026-11-28T17:40:00Z",
+   "author_association": "CONTRIBUTOR",
+   "active_lock_reason": null,
+   "reactions": {
+    "url": "https://api.example.com/repos/acme/shop/issues/423/reactions",
+    "total_count": 29,
+    "+1": 5,
+    "heart": 1
+   }
+  },
+  {
+   "url": "https://api.example.com/repos/acme/shop/issues/677",
+   "html_url": "https://example.com/acme/shop/issues/677",
+   "comments_url": "https://api.example.com/repos/acme/shop/issues/677/comments",
+   "events_url": "https://api.example.com/repos/acme/shop/issues/677/events",
+   "id": 474132945,
+   "node_id": "I_573c02997604be61",
+   "number": 677,
+   "title": "Blank page when pasting an image",
+   "user": {
+    "login": "odile-ueda",
+    "id": 4183804,
+    "node_id": "U_ac7778e36b31cc9d",
+    "avatar_url": "https://avatars.example.com/u/415121?v=4",
+    "url": "https://api.example.com/users/odile-ueda",
+    "followers_url": "https://api.example.com/users/odile-ueda/followers",
+    "repos_url": "https://api.example.com/users/odile-ueda/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "labels": [
+    {
+     "id": 65619,
+     "node_id": "LA_fe601cfb91d35357",
+     "name": "ui",
+     "color": "2f478f",
+     "default": false
+    }
+   ],
+   "state": "open",
+   "locked": false,
+   "assignee": {
+    "login": "mira-novak",
+    "id": 650746,
+    "node_id": "U_40273d6ba608b7eb",
+    "avatar_url": "https://avatars.example.com/u/754685?v=4",
+    "url": "https://api.example.com/users/mira-novak",
+    "followers_url": "https://api.example.com/users/mira-novak/followers",
+    "repos_url": "https://api.example.com/users/mira-novak/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "milestone": {
+    "id": 147411,
+    "number": 8,
+    "title": "Spring cleanup",
+    "state": "open",
+    "due_on": "2026-01-26"
+   },
+   "comments": 12,
+   "created_at": "2026-05-17T09:12:00Z",
+   "updated_at": "2026-07-13T17:40:00Z",
+   "author_association": "CONTRIBUTOR",
+   "active_lock_reason": null,
+   "reactions": {
+    "url": "https://api.example.com/repos/acme/shop/issues/677/reactions",
+    "total_count": 15,
+    "+1": 5,
+    "heart": 9
+   }
+  }
+ ]
+}

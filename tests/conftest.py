@@ -24,7 +24,7 @@ class FakeModel:
             return Reply(answer, prompt_tokens=len(content))
         if tools:
             note = content.split("[toolshake]")[-1]
-            ref = note.split('ref "')[1].split('"')[0]
+            ref = re.search(r"result (r\d+)", note)[1]
             fields = re.findall(r"[\w-]+(?=[,}])", note)
             call = {
                 "name": tools[0]["function"]["name"],

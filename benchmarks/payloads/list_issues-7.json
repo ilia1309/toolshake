@@ -1,0 +1,264 @@
+{
+ "total_count": 4,
+ "incomplete_results": false,
+ "items": [
+  {
+   "url": "https://api.example.com/repos/acme/shop/issues/973",
+   "html_url": "https://example.com/acme/shop/issues/973",
+   "comments_url": "https://api.example.com/repos/acme/shop/issues/973/comments",
+   "events_url": "https://api.example.com/repos/acme/shop/issues/973/events",
+   "id": 485370931,
+   "node_id": "I_f5345bf9fbafc24f",
+   "number": 973,
+   "title": "Typo shown when opening settings",
+   "user": {
+    "login": "farah-okafor",
+    "id": 6704270,
+    "node_id": "U_01d0010702e419c2",
+    "avatar_url": "https://avatars.example.com/u/794270?v=4",
+    "url": "https://api.example.com/users/farah-okafor",
+    "followers_url": "https://api.example.com/users/farah-okafor/followers",
+    "repos_url": "https://api.example.com/users/farah-okafor/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "labels": [
+    {
+     "id": 416325,
+     "node_id": "LA_d7f3d5bdfbfd3cb1",
+     "name": "performance",
+     "color": "a935b1",
+     "default": false
+    },
+    {
+     "id": 823599,
+     "node_id": "LA_fd259fd40ef40e21",
+     "name": "docs",
+     "color": "fcde77",
+     "default": false
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": {
+    "login": "sanna-silva",
+    "id": 2545238,
+    "node_id": "U_e06aa84e0e7c4ca0",
+    "avatar_url": "https://avatars.example.com/u/225087?v=4",
+    "url": "https://api.example.com/users/sanna-silva",
+    "followers_url": "https://api.example.com/users/sanna-silva/followers",
+    "repos_url": "https://api.example.com/users/sanna-silva/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "milestone": {
+    "id": 413803,
+    "number": 4,
+    "title": "Mobile beta",
+    "state": "open",
+    "due_on": "2026-11-14"
+   },
+   "comments": 28,
+   "created_at": "2026-04-19T09:12:00Z",
+   "updated_at": "2026-11-27T17:40:00Z",
+   "author_association": "CONTRIBUTOR",
+   "active_lock_reason": null,
+   "reactions": {
+    "url": "https://api.example.com/repos/acme/shop/issues/973/reactions",
+    "total_count": 5,
+    "+1": 1,
+    "heart": 3
+   }
+  },
+  {
+   "url": "https://api.example.com/repos/acme/shop/issues/796",
+   "html_url": "https://example.com/acme/shop/issues/796",
+   "comments_url": "https://api.example.com/repos/acme/shop/issues/796/comments",
+   "events_url": "https://api.example.com/repos/acme/shop/issues/796/events",
+   "id": 942330135,
+   "node_id": "I_1f453c6397d16833",
+   "number": 796,
+   "title": "Slow response when saving a draft",
+   "user": {
+    "login": "bruno-falk",
+    "id": 9850295,
+    "node_id": "U_a9d00a665df4997e",
+    "avatar_url": "https://avatars.example.com/u/877284?v=4",
+    "url": "https://api.example.com/users/bruno-falk",
+    "followers_url": "https://api.example.com/users/bruno-falk/followers",
+    "repos_url": "https://api.example.com/users/bruno-falk/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "labels": [
+    {
+     "id": 859949,
+     "node_id": "LA_1fb38af1c11ec201",
+     "name": "bug",
+     "color": "fb192c",
+     "default": true
+    },
+    {
+     "id": 531956,
+     "node_id": "LA_762cda5141effc14",
+     "name": "security",
+     "color": "880cd3",
+     "default": false
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": {
+    "login": "mira-ortega",
+    "id": 558763,
+    "node_id": "U_fc508c54ec064705",
+    "avatar_url": "https://avatars.example.com/u/210928?v=4",
+    "url": "https://api.example.com/users/mira-ortega",
+    "followers_url": "https://api.example.com/users/mira-ortega/followers",
+    "repos_url": "https://api.example.com/users/mira-ortega/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "milestone": {
+    "id": 535541,
+    "number": 1,
+    "title": "Mobile beta",
+    "state": "open",
+    "due_on": "2026-04-11"
+   },
+   "comments": 5,
+   "created_at": "2026-04-24T09:12:00Z",
+   "updated_at": "2026-09-21T17:40:00Z",
+   "author_association": "CONTRIBUTOR",
+   "active_lock_reason": null,
+   "reactions": {
+    "url": "https://api.example.com/repos/acme/shop/issues/796/reactions",
+    "total_count": 11,
+    "+1": 8,
+    "heart": 2
+   }
+  },
+  {
+   "url": "https://api.example.com/repos/acme/shop/issues/711",
+   "html_url": "https://example.com/acme/shop/issues/711",
+   "comments_url": "https://api.example.com/repos/acme/shop/issues/711/comments",
+   "events_url": "https://api.example.com/repos/acme/shop/issues/711/events",
+   "id": 539035232,
+   "node_id": "I_ce9b825d6bb3337f",
+   "number": 711,
+   "title": "Slow response when searching with umlauts",
+   "user": {
+    "login": "ravi-ortega",
+    "id": 9124812,
+    "node_id": "U_0a7cde6224f5d6b5",
+    "avatar_url": "https://avatars.example.com/u/749549?v=4",
+    "url": "https://api.example.com/users/ravi-ortega",
+    "followers_url": "https://api.example.com/users/ravi-ortega/followers",
+    "repos_url": "https://api.example.com/users/ravi-ortega/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "labels": [
+    {
+     "id": 234195,
+     "node_id": "LA_d5f4319abe87b868",
+     "name": "docs",
+     "color": "162c1b",
+     "default": false
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": {
+    "login": "ravi-marsh",
+    "id": 7165797,
+    "node_id": "U_0539900d31b5e90a",
+    "avatar_url": "https://avatars.example.com/u/330697?v=4",
+    "url": "https://api.example.com/users/ravi-marsh",
+    "followers_url": "https://api.example.com/users/ravi-marsh/followers",
+    "repos_url": "https://api.example.com/users/ravi-marsh/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "milestone": {
+    "id": 841242,
+    "number": 7,
+    "title": "Public launch",
+    "state": "open",
+    "due_on": "2026-11-26"
+   },
+   "comments": 17,
+   "created_at": "2026-01-05T09:12:00Z",
+   "updated_at": "2026-08-14T17:40:00Z",
+   "author_association": "CONTRIBUTOR",
+   "active_lock_reason": null,
+   "reactions": {
+    "url": "https://api.example.com/repos/acme/shop/issues/711/reactions",
+    "total_count": 9,
+    "+1": 5,
+    "heart": 6
+   }
+  },
+  {
+   "url": "https://api.example.com/repos/acme/shop/issues/630",
+   "html_url": "https://example.com/acme/shop/issues/630",
+   "comments_url": "https://api.example.com/repos/acme/shop/issues/630/comments",
+   "events_url": "https://api.example.com/repos/acme/shop/issues/630/events",
+   "id": 735151818,
+   "node_id": "I_2e03140814c139f8",
+   "number": 630,
+   "title": "Blank page when opening settings",
+   "user": {
+    "login": "ravi-okafor",
+    "id": 2440024,
+    "node_id": "U_508305e81afbbdfe",
+    "avatar_url": "https://avatars.example.com/u/344196?v=4",
+    "url": "https://api.example.com/users/ravi-okafor",
+    "followers_url": "https://api.example.com/users/ravi-okafor/followers",
+    "repos_url": "https://api.example.com/users/ravi-okafor/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "labels": [
+    {
+     "id": 817598,
+     "node_id": "LA_f9b34c68f13dbefd",
+     "name": "bug",
+     "color": "846900",
+     "default": true
+    }
+   ],
+   "state": "closed",
+   "locked": false,
+   "assignee": {
+    "login": "petra-marsh",
+    "id": 2897943,
+    "node_id": "U_b5fa6cd718030505",
+    "avatar_url": "https://avatars.example.com/u/669021?v=4",
+    "url": "https://api.example.com/users/petra-marsh",
+    "followers_url": "https://api.example.com/users/petra-marsh/followers",
+    "repos_url": "https://api.example.com/users/petra-marsh/repos",
+    "type": "User",
+    "site_admin": false
+   },
+   "milestone": {
+    "id": 509987,
+    "number": 5,
+    "title": "Autumn polish",
+    "state": "open",
+    "due_on": "2026-07-27"
+   },
+   "comments": 20,
+   "created_at": "2026-03-16T09:12:00Z",
+   "updated_at": "2026-09-02T17:40:00Z",
+   "author_association": "CONTRIBUTOR",
+   "active_lock_reason": null,
+   "reactions": {
+    "url": "https://api.example.com/repos/acme/shop/issues/630/reactions",
+    "total_count": 25,
+    "+1": 0,
+    "heart": 1
+   }
+  }
+ ]
+}

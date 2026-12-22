@@ -1,0 +1,260 @@
+{
+ "orders": [
+  {
+   "id": 7270833760,
+   "admin_graphql_api_id": "gid://shop/Order/12beade08ee3662a",
+   "order_number": 5293,
+   "token": "4282275818f14ae4cc913750a2cd2c28",
+   "currency": "EUR",
+   "customer": {
+    "id": 1876954,
+    "name": "Sanna Winters",
+    "email": "sanna-winters@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 8441481841,
+     "variant_id": 7379143004,
+     "sku": "SKU-633",
+     "title": "tea kettle",
+     "quantity": 6,
+     "price": "79.90",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 2610
+    },
+    {
+     "id": 4425656722,
+     "variant_id": 3127850221,
+     "sku": "SKU-691",
+     "title": "bike pump",
+     "quantity": 5,
+     "price": "37.50",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 2169
+    }
+   ],
+   "subtotal_price": "666.90",
+   "shipping_price": "4.90",
+   "total_price": "671.80",
+   "financial_status": "refunded",
+   "fulfillment_status": "unshipped",
+   "shipping_address": {
+    "address1": "71 Sample Street",
+    "city": "Bergen",
+    "zip": "72492",
+    "latitude": 56.0231,
+    "longitude": 7.2631
+   },
+   "discount_codes": [
+    {
+     "code": "FRIEND18",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=26b16bff",
+   "browser_ip": "192.0.2.200",
+   "test": false
+  },
+  {
+   "id": 8078524275,
+   "admin_graphql_api_id": "gid://shop/Order/ac0e4b3bc374e298",
+   "order_number": 8045,
+   "token": "b5fd93b5963f47dcfafd07d26a4299e5",
+   "currency": "EUR",
+   "customer": {
+    "id": 7047765,
+    "name": "Jonas Brandt",
+    "email": "jonas-brandt@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 2093358805,
+     "variant_id": 6714297386,
+     "sku": "SKU-451",
+     "title": "wall clock",
+     "quantity": 8,
+     "price": "46.90",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 840
+    },
+    {
+     "id": 5821665555,
+     "variant_id": 3321021620,
+     "sku": "SKU-971",
+     "title": "plant pot",
+     "quantity": 3,
+     "price": "22.90",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 3065
+    }
+   ],
+   "subtotal_price": "443.90",
+   "shipping_price": "4.90",
+   "total_price": "448.80",
+   "financial_status": "refunded",
+   "fulfillment_status": "unshipped",
+   "shipping_address": {
+    "address1": "51 Sample Street",
+    "city": "Aarhus",
+    "zip": "32429",
+    "latitude": 41.29,
+    "longitude": 2.6276
+   },
+   "discount_codes": [
+    {
+     "code": "SUN29",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=065cceaa",
+   "browser_ip": "192.0.2.78",
+   "test": false
+  },
+  {
+   "id": 2367273371,
+   "admin_graphql_api_id": "gid://shop/Order/26b45311a7a3ada9",
+   "order_number": 4618,
+   "token": "8b4dba3737f67cb4a102b75ed173036a",
+   "currency": "EUR",
+   "customer": {
+    "id": 9816837,
+    "name": "Ines Silva",
+    "email": "ines-silva@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 9380440762,
+     "variant_id": 2941806794,
+     "sku": "SKU-194",
+     "title": "wall clock",
+     "quantity": 4,
+     "price": "62.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 2999
+    },
+    {
+     "id": 8445406303,
+     "variant_id": 5127060799,
+     "sku": "SKU-552",
+     "title": "notebook set",
+     "quantity": 4,
+     "price": "29.90",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 1949
+    }
+   ],
+   "subtotal_price": "367.60",
+   "shipping_price": "4.90",
+   "total_price": "372.50",
+   "financial_status": "pending",
+   "fulfillment_status": "unshipped",
+   "shipping_address": {
+    "address1": "40 Sample Street",
+    "city": "Graz",
+    "zip": "87157",
+    "latitude": 56.1692,
+    "longitude": -7.9389
+   },
+   "discount_codes": [
+    {
+     "code": "FRIEND30",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=5072118e",
+   "browser_ip": "192.0.2.139",
+   "test": false
+  },
+  {
+   "id": 6995457576,
+   "admin_graphql_api_id": "gid://shop/Order/be038c1bfefdc294",
+   "order_number": 3541,
+   "token": "01eb74519b873523a7b818071fc5bfc3",
+   "currency": "EUR",
+   "customer": {
+    "id": 8420939,
+    "name": "Ines Ortega",
+    "email": "ines-ortega@example.com",
+    "verified_email": true,
+    "tags": ""
+   },
+   "line_items": [
+    {
+     "id": 6411229090,
+     "variant_id": 8881157707,
+     "sku": "SKU-304",
+     "title": "bike pump",
+     "quantity": 9,
+     "price": "82.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 106
+    },
+    {
+     "id": 1669431612,
+     "variant_id": 4312069449,
+     "sku": "SKU-527",
+     "title": "plant pot",
+     "quantity": 9,
+     "price": "83.00",
+     "taxable": true,
+     "gift_card": false,
+     "vendor": "acme",
+     "grams": 696
+    }
+   ],
+   "subtotal_price": "1485.00",
+   "shipping_price": "4.90",
+   "total_price": "1489.90",
+   "financial_status": "refunded",
+   "fulfillment_status": "shipped",
+   "shipping_address": {
+    "address1": "88 Sample Street",
+    "city": "Ghent",
+    "zip": "29708",
+    "latitude": 50.1451,
+    "longitude": 14.44
+   },
+   "discount_codes": [
+    {
+     "code": "HELLO12",
+     "type": "percentage"
+    }
+   ],
+   "note": null,
+   "source_name": "web",
+   "landing_site": "/?ref=2688b4c8",
+   "browser_ip": "192.0.2.157",
+   "test": false
+  }
+ ],
+ "page_info": {
+  "has_next_page": false,
+  "cursor": "6b3401bf3263c3bfbc3f72ce"
+ }
+}

@@ -12,7 +12,7 @@ server = MCPServer("demo")
 @server.tool()
 def list_issues(repo: str) -> dict:
     """List issues of a repository."""
-    return json.loads((PAYLOADS / "list_issues-2.json").read_text("utf-8"))
+    return json.loads((PAYLOADS / "list_issues-5.json").read_text("utf-8"))
 
 
 @server.tool()

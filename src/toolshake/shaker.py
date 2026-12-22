@@ -45,8 +45,8 @@ class Shaken:
         if not self.omitted:
             return ""
         return (
-            f"[toolshake] Omitted: {group_paths(self.omitted)}. If the answer needs one "
-            f'of them, call {EXPAND_TOOL} with ref "{self.ref}".'
+            f"[toolshake] Hidden fields in result {self.ref}: {group_paths(self.omitted)}. "
+            f"Use the {EXPAND_TOOL} tool to read them."
         )
 
 

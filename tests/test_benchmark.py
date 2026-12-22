@@ -27,8 +27,8 @@ def test_expected_answers_pass_their_own_grader():
         assert grade(answer, case.expect), case.id
 
 
-def test_splits_do_not_share_payloads():
+def test_held_out_payloads_are_not_used_for_search_or_tuning():
     cases = load_suite(BENCH / "suite.jsonl")
-    train = {json.dumps(c.response) for c in cases if c.split == "train"}
-    held_out = {json.dumps(c.response) for c in cases if c.split != "train"}
-    assert not train & held_out
+    train = {json.dumps(c.response) for c in cases if c.split in ("train", "dev")}
+    held_out = {json.dumps(c.response) for c in cases if c.split in ("seen_kind", "new_kind")}
+    assert train and held_out and not train & held_out

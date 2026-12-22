@@ -2,6 +2,7 @@
 
 import asyncio
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -13,7 +14,7 @@ from toolshake.proxy import Rewriter
 from toolshake.shaker import EXPAND_TOOL, Shaker
 
 ROOT = Path(__file__).parent.parent
-PAYLOAD = json.loads((ROOT / "benchmarks/payloads/list_issues-2.json").read_text("utf-8"))
+PAYLOAD = json.loads((ROOT / "benchmarks/payloads/list_issues-5.json").read_text("utf-8"))
 
 
 def make_lock(path):
@@ -44,7 +45,7 @@ def test_real_client_through_proxy(tmp_path):
             note = result.content[1].text
             assert "assignee" in note and "/items/*/assignee/" not in note
 
-            ref = note.split('ref "')[1].split('"')[0]
+            ref = re.search(r"result (r\d+)", note)[1]
             arguments = {"ref": ref, "fields": ["/items/*/assignee/login"]}
             more = json.loads((await client.call_tool(EXPAND_TOOL, arguments)).content[0].text)
             assert more["items"][0]["assignee"] == {
