@@ -1,4 +1,5 @@
 import json
+import re
 
 import pytest
 
@@ -24,7 +25,7 @@ class FakeModel:
         if tools:
             note = content.split("[toolshake]")[-1]
             ref = note.split('ref "')[1].split('"')[0]
-            fields = note.split("fields: ")[1].split(". If")[0].split(", ")
+            fields = re.findall(r"[\w-]+(?=[,}])", note)
             call = {
                 "name": tools[0]["function"]["name"],
                 "arguments": {"ref": ref, "fields": fields},

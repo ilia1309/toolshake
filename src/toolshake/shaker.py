@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import re
 from collections import OrderedDict
 from dataclasses import dataclass
 from typing import Any
@@ -44,9 +45,29 @@ class Shaken:
         if not self.omitted:
             return ""
         return (
-            f"[toolshake] Omitted fields: {', '.join(self.omitted)}. If the answer needs one "
+            f"[toolshake] Omitted: {group_paths(self.omitted)}. If the answer needs one "
             f'of them, call {EXPAND_TOOL} with ref "{self.ref}".'
         )
+
+
+def group_paths(paths: list[str]) -> str:
+    """Name each parent once: ``/items/*/{id, url} /items/*/user/{id}``."""
+    groups: dict[str, list[str]] = {}
+    for path in paths:
+        parent, _, name = path.rpartition("/")
+        groups.setdefault(parent, []).append(name)
+    return " ".join(f"{parent}/{{{', '.join(names)}}}" for parent, names in groups.items())
+
+
+def matches(dropped: str, field: str) -> bool:
+    """Whether a field named by the model means this path.
+
+    Models write ``/items/*/user``, ``/items/0/user`` or just ``user``. All are accepted.
+    """
+    field = re.sub(r"/\d+(?=/|$)", "/*", re.sub(r"[{}]", "", field.strip())).rstrip("/")
+    if field.startswith("/"):
+        return is_under(dropped, field)
+    return bool(field) and f"/{field}/" in f"{dropped}/"
 
 
 class Shaker:
@@ -79,11 +100,9 @@ class Shaker:
             raise KeyError(f"unknown or expired ref {ref!r}; call the original tool again")
         tool, value = self._full[ref]
         rule = self.lock.tools[tool]
-        wanted = [f for f in fields if f.startswith("/")]
-        known = [f for f in wanted if any(is_under(d, f) for d in rule.drop)]
-        if not known:
+        back = {d for d in rule.drop if any(matches(d, f) for f in fields)}
+        if not back:
             raise KeyError(f"none of these fields were omitted: {fields}")
-        back = {d for d in rule.drop if any(is_under(d, f) for f in known)}
         drop = rule.drop_set - back
         return project(
             value, drop, {p for p in rule.prune if not any(is_under(b, p) for b in back)}

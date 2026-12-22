@@ -6,7 +6,7 @@ from toolshake.evaluate import generic_trim, run_mode, static_lock, summarise, w
 from toolshake.lock import Lock
 from toolshake.model import CachedModel, CacheMiss, OpenAIModel, Reply
 from toolshake.search import shake_tool
-from toolshake.shaker import Shaker
+from toolshake.shaker import Shaker, group_paths, matches
 
 
 def test_search_keeps_exactly_the_needed_fields(fake, cases):
@@ -85,6 +85,29 @@ def test_expand_errors_and_eviction(fake, cases, payload):
         shaker.expand(second.ref, ["/items/*/id"])
     assert shaker.expand(second.ref, ["/total"])["total"] == 2
     assert shaker.shake("unknown tool", payload).value is payload
+
+
+@pytest.mark.parametrize(
+    ("field", "ok"),
+    [
+        ("/items/*/user", True),
+        ("/items/0/user/login", True),
+        ("user", True),
+        ("user/login", True),
+        ("/items/*/{user}", True),
+        ("use", False),
+        ("/items/*/use", False),
+        ("", False),
+        ("/", False),
+    ],
+)
+def test_field_names_models_write(field, ok):
+    assert matches("/items/*/user/login", field) is ok
+
+
+def test_note_names_each_parent_once():
+    paths = ["/items/*/id", "/items/*/url", "/total"]
+    assert group_paths(paths) == "/items/*/{id, url} /{total}"
 
 
 def test_static_lock_keeps_matching_values_only(cases):

@@ -42,7 +42,7 @@ def test_real_client_through_proxy(tmp_path):
             }
             assert result.structured_content is None
             note = result.content[1].text
-            assert "/items/*/assignee" in note and "/items/*/assignee/login" not in note
+            assert "assignee" in note and "/items/*/assignee/" not in note
 
             ref = note.split('ref "')[1].split('"')[0]
             arguments = {"ref": ref, "fields": ["/items/*/assignee/login"]}
