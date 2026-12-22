@@ -2,3 +2,572 @@
 {"key": "391b406d3d2deda93af11c9f", "text": "7", "calls": [], "prompt_tokens": 1790, "output_tokens": 2, "seconds": 58.63}
 {"key": "4dee4693d8da0dbf54d6cea0", "text": "9", "calls": [], "prompt_tokens": 1451, "output_tokens": 2, "seconds": 52.979}
 {"key": "dc0515f074cd92710327fdc8", "text": "07:17", "calls": [], "prompt_tokens": 1445, "output_tokens": 6, "seconds": 55.194}
+{"key": "c3d8e40399389dd5362d1b06", "text": "petra-lindt", "calls": [], "prompt_tokens": 2459, "output_tokens": 6, "seconds": 61.616}
+{"key": "678d27cd44302d0ba7f99628", "text": "2", "calls": [], "prompt_tokens": 2455, "output_tokens": 2, "seconds": 62.65}
+{"key": "de7fdcb0dec17a1ec890a2ac", "text": "513,248,158", "calls": [], "prompt_tokens": 2453, "output_tokens": 12, "seconds": 88.217}
+{"key": "f9045bec8fba54f39c2b59f7", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 2374, "output_tokens": 7, "seconds": 25.704}
+{"key": "0dd4a0a1039092c088f6abff", "text": "jonas-lindt", "calls": [], "prompt_tokens": 2378, "output_tokens": 6, "seconds": 50.803}
+{"key": "90f100fb52d480513a26d7b2", "text": "14", "calls": [], "prompt_tokens": 2374, "output_tokens": 3, "seconds": 41.922}
+{"key": "b2dad4b0e0a9949a660ccfcb", "text": "556,730", "calls": [], "prompt_tokens": 2372, "output_tokens": 8, "seconds": 68.239}
+{"key": "250f45dc38bd4742a8405a58", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 103, "output_tokens": 3, "seconds": 85.426}
+{"key": "eb84bff4b6af1ff0a6b61646", "text": "Public launch", "calls": [], "prompt_tokens": 1177, "output_tokens": 3, "seconds": 62.474}
+{"key": "29b3842864b0df75335e3563", "text": "Issue 158 is titled \"Fix login redirect issue\".", "calls": [], "prompt_tokens": 1898, "output_tokens": 14, "seconds": 71.83}
+{"key": "8ee37971f8f3fbdfb360f025", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 2160, "output_tokens": 7, "seconds": 68.421}
+{"key": "af48c431e99cd13ed3f86a90", "text": "petra-lindt", "calls": [], "prompt_tokens": 2164, "output_tokens": 6, "seconds": 91.948}
+{"key": "112d0e7edab189d86b0765ec", "text": "2", "calls": [], "prompt_tokens": 2160, "output_tokens": 2, "seconds": 78.085}
+{"key": "12586fb0af8c1029ce2732a8", "text": "513,248,158", "calls": [], "prompt_tokens": 2158, "output_tokens": 12, "seconds": 76.102}
+{"key": "d7e06c2439b791453885e256", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 2079, "output_tokens": 7, "seconds": 50.49}
+{"key": "ebeac54aef4fa6ac203d5378", "text": "jonas-lindt", "calls": [], "prompt_tokens": 2083, "output_tokens": 6, "seconds": 103.133}
+{"key": "c7e2a2bcf26e5c9de24606a4", "text": "14", "calls": [], "prompt_tokens": 2079, "output_tokens": 3, "seconds": 51.363}
+{"key": "3049a640d48b1d2b1ee0dbb4", "text": "556,730", "calls": [], "prompt_tokens": 2077, "output_tokens": 8, "seconds": 106.615}
+{"key": "bb5c9afe26f6ffbfb11dcf6d", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 2009, "output_tokens": 7, "seconds": 51.079}
+{"key": "9926b8cf688138ea16510a12", "text": "petra-lindt", "calls": [], "prompt_tokens": 2013, "output_tokens": 6, "seconds": 75.677}
+{"key": "ba5c8cbe07b12232c036fc68", "text": "16", "calls": [], "prompt_tokens": 2009, "output_tokens": 3, "seconds": 69.216}
+{"key": "e5107345ff1567db98279698", "text": "2", "calls": [], "prompt_tokens": 2112, "output_tokens": 2, "seconds": 71.902}
+{"key": "d7341fa21676187406c5be80", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 2112, "output_tokens": 7, "seconds": 60.743}
+{"key": "b230e339801f16963713c7e2", "text": "petra-lindt", "calls": [], "prompt_tokens": 2116, "output_tokens": 6, "seconds": 31.033}
+{"key": "f5f23400b18db4f7da0311f9", "text": "513,248,158", "calls": [], "prompt_tokens": 2110, "output_tokens": 12, "seconds": 61.456}
+{"key": "9ec665379778f1b395bc3bb3", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 2031, "output_tokens": 7, "seconds": 35.063}
+{"key": "051e0d27f28285d5807f0b85", "text": "jonas-lindt", "calls": [], "prompt_tokens": 2035, "output_tokens": 6, "seconds": 80.899}
+{"key": "3bae276e8e3c82d8ca9a1fc8", "text": "14", "calls": [], "prompt_tokens": 2031, "output_tokens": 3, "seconds": 43.5}
+{"key": "b26af3a5d493924e46c2438a", "text": "556,730", "calls": [], "prompt_tokens": 2029, "output_tokens": 8, "seconds": 102.467}
+{"key": "0f096a24a2112978900f1e55", "text": "2", "calls": [], "prompt_tokens": 2033, "output_tokens": 2, "seconds": 98.189}
+{"key": "8008114634024ce20d5fc14e", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 2033, "output_tokens": 7, "seconds": 90.374}
+{"key": "00c52c0c9a0db11e24b18277", "text": "petra-lindt", "calls": [], "prompt_tokens": 2037, "output_tokens": 6, "seconds": 86.861}
+{"key": "2236aa433b05515e95d3ace7", "text": "513,248,158", "calls": [], "prompt_tokens": 2031, "output_tokens": 12, "seconds": 40.571}
+{"key": "1ba4d7c0730655382afc0bdb", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 1951, "output_tokens": 7, "seconds": 63.465}
+{"key": "0458f6cc0cdedfece955476f", "text": "jonas-lindt", "calls": [], "prompt_tokens": 1955, "output_tokens": 6, "seconds": 88.884}
+{"key": "abf492cb383edd1b93095517", "text": "14", "calls": [], "prompt_tokens": 1951, "output_tokens": 3, "seconds": 93.545}
+{"key": "9dce2f4f0f497e9147d698be", "text": "556,730", "calls": [], "prompt_tokens": 1949, "output_tokens": 8, "seconds": 53.998}
+{"key": "e16704703fd32a89da75fc1d", "text": "2", "calls": [], "prompt_tokens": 1922, "output_tokens": 2, "seconds": 53.919}
+{"key": "5016c685674d4b3a41173898", "text": "Fix login issue in user profile", "calls": [], "prompt_tokens": 1922, "output_tokens": 7, "seconds": 32.329}
+{"key": "49cf83c66acfd285b8e65167", "text": "Fix login bug in user profile", "calls": [], "prompt_tokens": 1992, "output_tokens": 7, "seconds": 66.259}
+{"key": "c208f6787fba8a2076c10b48", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1963, "output_tokens": 7, "seconds": 77.545}
+{"key": "b9b62960fe3b68c6034c1907", "text": "2", "calls": [], "prompt_tokens": 1963, "output_tokens": 2, "seconds": 14.974}
+{"key": "e908ecba561f23ed3573b63b", "text": "petra-lindt", "calls": [], "prompt_tokens": 1967, "output_tokens": 6, "seconds": 55.306}
+{"key": "f10529f23049b632284e6bf9", "text": "513,248,158", "calls": [], "prompt_tokens": 1961, "output_tokens": 12, "seconds": 15.807}
+{"key": "49f08967774560af34f1285d", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 1881, "output_tokens": 7, "seconds": 37.748}
+{"key": "e380f9048003cc0f3c8b18d4", "text": "jonas-lindt", "calls": [], "prompt_tokens": 1885, "output_tokens": 6, "seconds": 40.307}
+{"key": "b3d8a94438450327f32b2fbf", "text": "14", "calls": [], "prompt_tokens": 1881, "output_tokens": 3, "seconds": 38.448}
+{"key": "e1e63fe6065cbe6df9c7b680", "text": "556,730", "calls": [], "prompt_tokens": 1879, "output_tokens": 8, "seconds": 11.473}
+{"key": "118f1779f5154c12724475d4", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1242, "output_tokens": 7, "seconds": 36.129}
+{"key": "9ffbbfe407267d68b40a1693", "text": "2", "calls": [], "prompt_tokens": 1242, "output_tokens": 2, "seconds": 9.336}
+{"key": "d0383806c3d120bb1c30c61e", "text": "petra-winters", "calls": [], "prompt_tokens": 1246, "output_tokens": 5, "seconds": 35.513}
+{"key": "8a6e7500ec946c230d4f39ae", "text": "petra-winters", "calls": [], "prompt_tokens": 1600, "output_tokens": 5, "seconds": 36.344}
+{"key": "11bc30759abf82ad2f2f80e8", "text": "petra-lindt", "calls": [], "prompt_tokens": 1752, "output_tokens": 6, "seconds": 36.465}
+{"key": "75a0d6908daf41d852ae62ba", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1748, "output_tokens": 7, "seconds": 10.471}
+{"key": "85f28e1aec5d0d374a0f5bea", "text": "2", "calls": [], "prompt_tokens": 1748, "output_tokens": 2, "seconds": 33.668}
+{"key": "09bd8ee92462ce6bde5f3c68", "text": "513,248,158", "calls": [], "prompt_tokens": 1746, "output_tokens": 12, "seconds": 10.836}
+{"key": "0793f9d5737e9d7722e701e7", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 1668, "output_tokens": 7, "seconds": 55.978}
+{"key": "b4ed3333fc622fc76d053f56", "text": "jonas-lindt", "calls": [], "prompt_tokens": 1672, "output_tokens": 6, "seconds": 52.774}
+{"key": "ed96ed334af76534c3c52994", "text": "14", "calls": [], "prompt_tokens": 1668, "output_tokens": 3, "seconds": 15.464}
+{"key": "09d8a3bc32cebbc4e73eedc7", "text": "556,730", "calls": [], "prompt_tokens": 1666, "output_tokens": 8, "seconds": 36.309}
+{"key": "d8df41498d5d06559df482d1", "text": "petra-lindt", "calls": [], "prompt_tokens": 1680, "output_tokens": 6, "seconds": 36.202}
+{"key": "183dd8d3e255d54221cd6b94", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1676, "output_tokens": 7, "seconds": 53.942}
+{"key": "55b61a068465a38e01e6f98f", "text": "2", "calls": [], "prompt_tokens": 1676, "output_tokens": 2, "seconds": 48.071}
+{"key": "392ae8095625025c64703267", "text": "513,248,158", "calls": [], "prompt_tokens": 1674, "output_tokens": 12, "seconds": 45.651}
+{"key": "3afa6046389d6684dbe3775c", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 1598, "output_tokens": 7, "seconds": 46.026}
+{"key": "0386ef43d08604b2ec6279aa", "text": "jonas-lindt", "calls": [], "prompt_tokens": 1602, "output_tokens": 6, "seconds": 39.789}
+{"key": "89e6a28545b8452476839022", "text": "14", "calls": [], "prompt_tokens": 1598, "output_tokens": 3, "seconds": 29.469}
+{"key": "ed61433799880fd04598d153", "text": "556,730", "calls": [], "prompt_tokens": 1596, "output_tokens": 8, "seconds": 44.905}
+{"key": "cd0eb3511fd6b6030c9ba7de", "text": "petra-winters", "calls": [], "prompt_tokens": 1616, "output_tokens": 5, "seconds": 31.492}
+{"key": "4e095aab51b61e332acd9edc", "text": "petra-lindt", "calls": [], "prompt_tokens": 1664, "output_tokens": 6, "seconds": 31.599}
+{"key": "a1df8284d5b304c1e18e7481", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1660, "output_tokens": 7, "seconds": 95.413}
+{"key": "93cc89f15aba8cabb4f4beec", "text": "2", "calls": [], "prompt_tokens": 1660, "output_tokens": 2, "seconds": 63.724}
+{"key": "e5bcff1333b122e05dde092e", "text": "513,248,158", "calls": [], "prompt_tokens": 1658, "output_tokens": 12, "seconds": 39.93}
+{"key": "0985271aae277d5e9bb07be5", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 1582, "output_tokens": 7, "seconds": 13.159}
+{"key": "b8a5f6f473180e2a7eda16ad", "text": "jonas-lindt", "calls": [], "prompt_tokens": 1586, "output_tokens": 6, "seconds": 36.157}
+{"key": "036560442fbd9226c167b860", "text": "14", "calls": [], "prompt_tokens": 1582, "output_tokens": 3, "seconds": 10.877}
+{"key": "6b2839aa633ef8909ce0ecc1", "text": "556,730", "calls": [], "prompt_tokens": 1580, "output_tokens": 8, "seconds": 33.748}
+{"key": "b796e13b6e032d5ba969fb6b", "text": "petra-lindt", "calls": [], "prompt_tokens": 1318, "output_tokens": 6, "seconds": 9.42}
+{"key": "3685e0bbe2d80051d9d4ceb9", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1314, "output_tokens": 7, "seconds": 35.677}
+{"key": "dc182e9762c217fb23b3f1fa", "text": "2", "calls": [], "prompt_tokens": 1314, "output_tokens": 2, "seconds": 33.514}
+{"key": "563551b9412567ea83c5aa44", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 1312, "output_tokens": 3, "seconds": 18.336}
+{"key": "cf2c9e1dbfc31a30cd41c3b6", "text": "513,248,158", "calls": [], "prompt_tokens": 1436, "output_tokens": 12, "seconds": 37.949}
+{"key": "dea001b29111603d3674fe7f", "text": "petra-lindt", "calls": [], "prompt_tokens": 1442, "output_tokens": 6, "seconds": 37.062}
+{"key": "a033f37dece878dbd069c8a8", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1438, "output_tokens": 7, "seconds": 40.877}
+{"key": "b85b83a4761f8e8b9395f66c", "text": "2", "calls": [], "prompt_tokens": 1438, "output_tokens": 2, "seconds": 30.588}
+{"key": "7071c12008dde414b9500ab5", "text": "Fix login bug in production", "calls": [], "prompt_tokens": 809, "output_tokens": 6, "seconds": 98.86}
+{"key": "71382405314b129b11f30269", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1611, "output_tokens": 7, "seconds": 43.372}
+{"key": "90386d7fd27c7529d9f0f4ed", "text": "petra-lindt", "calls": [], "prompt_tokens": 1615, "output_tokens": 6, "seconds": 18.19}
+{"key": "a99c09d0e6ec95afe0468f49", "text": "2", "calls": [], "prompt_tokens": 1611, "output_tokens": 2, "seconds": 55.423}
+{"key": "f9f7799e34783650758a3c1d", "text": "513,248,158", "calls": [], "prompt_tokens": 1609, "output_tokens": 12, "seconds": 42.84}
+{"key": "b88f0d2bba2ced71b009e1d8", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 1532, "output_tokens": 7, "seconds": 11.658}
+{"key": "3e0a001321f3922ab87f0293", "text": "jonas-lindt", "calls": [], "prompt_tokens": 1536, "output_tokens": 6, "seconds": 28.5}
+{"key": "5134c502e1239dfa3243f5ff", "text": "14", "calls": [], "prompt_tokens": 1532, "output_tokens": 3, "seconds": 10.723}
+{"key": "44988d3b94afad591988c26e", "text": "556,730", "calls": [], "prompt_tokens": 1530, "output_tokens": 8, "seconds": 79.263}
+{"key": "aa56828e6d91a83ea90b97a1", "text": "Public launch", "calls": [], "prompt_tokens": 1148, "output_tokens": 3, "seconds": 176.615}
+{"key": "b143deb7ba53affcf4f1edd6", "text": "bug fix for login page", "calls": [], "prompt_tokens": 1376, "output_tokens": 6, "seconds": 27.991}
+{"key": "9b330f97278547801fdc8c68", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1556, "output_tokens": 7, "seconds": 13.604}
+{"key": "b1f725cc981cfa9cfe45b374", "text": "petra-lindt", "calls": [], "prompt_tokens": 1560, "output_tokens": 6, "seconds": 39.516}
+{"key": "cc2a70114c0dfc75fd08eca0", "text": "2", "calls": [], "prompt_tokens": 1556, "output_tokens": 2, "seconds": 14.504}
+{"key": "ae7fe64076ec5866eabca98f", "text": "513,248,158", "calls": [], "prompt_tokens": 1554, "output_tokens": 12, "seconds": 54.172}
+{"key": "d5ed68f943b366e3a5052464", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 1476, "output_tokens": 7, "seconds": 43.396}
+{"key": "88b385dfeeee0238b9862ac8", "text": "jonas-lindt", "calls": [], "prompt_tokens": 1480, "output_tokens": 6, "seconds": 189.668}
+{"key": "3acd4cab12c87b10b3c5c4fb", "text": "14", "calls": [], "prompt_tokens": 1476, "output_tokens": 3, "seconds": 197.457}
+{"key": "88852e7160b6a37302831f4c", "text": "556,730", "calls": [], "prompt_tokens": 1474, "output_tokens": 8, "seconds": 64.747}
+{"key": "89b5edde9ccee6a967e25c55", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1417, "output_tokens": 7, "seconds": 22.423}
+{"key": "4e3749a998b54b7967871c78", "text": "petra-lindt", "calls": [], "prompt_tokens": 1421, "output_tokens": 6, "seconds": 30.387}
+{"key": "cca45d90d1943066ac5cd620", "text": "2", "calls": [], "prompt_tokens": 1417, "output_tokens": 2, "seconds": 24.905}
+{"key": "e2df07a50a25461f86e7ee8c", "text": "513,248,158", "calls": [], "prompt_tokens": 1415, "output_tokens": 12, "seconds": 186.916}
+{"key": "a4c80866bf136565d55ee01a", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 1375, "output_tokens": 7, "seconds": 31.719}
+{"key": "f378c0c7c174e944fccbf704", "text": "jonas-lindt", "calls": [], "prompt_tokens": 1379, "output_tokens": 6, "seconds": 22.907}
+{"key": "fb46affc833808e6debd4fa3", "text": "14", "calls": [], "prompt_tokens": 1375, "output_tokens": 3, "seconds": 2.851}
+{"key": "236d61d447e34ea01755489c", "text": "556,730", "calls": [], "prompt_tokens": 1373, "output_tokens": 8, "seconds": 3.151}
+{"key": "8fa008a433ba735c64206dfa", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1189, "output_tokens": 7, "seconds": 2.516}
+{"key": "d1123d262b4c5caa466c94cb", "text": "petra-lindt", "calls": [], "prompt_tokens": 1193, "output_tokens": 6, "seconds": 40.999}
+{"key": "a0edbdf90f8ac541d8460846", "text": "2", "calls": [], "prompt_tokens": 1189, "output_tokens": 2, "seconds": 11.059}
+{"key": "7e215ba46016e728d26db6ae", "text": "513,248,158", "calls": [], "prompt_tokens": 1187, "output_tokens": 12, "seconds": 33.807}
+{"key": "31cbf66a82d473e1bddcf25b", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 1147, "output_tokens": 7, "seconds": 11.334}
+{"key": "295262d092b778584ea3be71", "text": "jonas-lindt", "calls": [], "prompt_tokens": 1151, "output_tokens": 6, "seconds": 44.72}
+{"key": "464323fef0663e049e96ea9f", "text": "14", "calls": [], "prompt_tokens": 1147, "output_tokens": 3, "seconds": 14.134}
+{"key": "d1e455ecce34682e5e3f6d33", "text": "556,730", "calls": [], "prompt_tokens": 1145, "output_tokens": 8, "seconds": 45.851}
+{"key": "a6eb611a0f74c943516d34b9", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 850, "output_tokens": 7, "seconds": 13.18}
+{"key": "9e0b53a4eceee02b5b9626a1", "text": "petra-lindt", "calls": [], "prompt_tokens": 854, "output_tokens": 6, "seconds": 45.321}
+{"key": "21074d5ea3d6b7734d96ec6b", "text": "2", "calls": [], "prompt_tokens": 850, "output_tokens": 2, "seconds": 40.375}
+{"key": "7e93d81eff7e7fb2511b2f9f", "text": "513,248,158", "calls": [], "prompt_tokens": 848, "output_tokens": 12, "seconds": 36.422}
+{"key": "f8f7183520d88b388d3dcf2d", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 818, "output_tokens": 7, "seconds": 9.624}
+{"key": "5a4dcff8e5a006576d21f24c", "text": "jonas-lindt", "calls": [], "prompt_tokens": 822, "output_tokens": 6, "seconds": 34.525}
+{"key": "dc05b4934790b235f50e7632", "text": "14", "calls": [], "prompt_tokens": 818, "output_tokens": 3, "seconds": 8.83}
+{"key": "bea3cdecd73ebc29cfdf645e", "text": "556,730", "calls": [], "prompt_tokens": 816, "output_tokens": 8, "seconds": 48.39}
+{"key": "5b8b272f1cc49c1d03566930", "text": "Wrong total when searching with umlauts", "calls": [], "prompt_tokens": 147, "output_tokens": 10, "seconds": 9.664}
+{"key": "fa76becef204e9f1e721de84", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 461, "output_tokens": 7, "seconds": 59.256}
+{"key": "d0e6b4a10079e4b13be97213", "text": "3024923", "calls": [], "prompt_tokens": 465, "output_tokens": 8, "seconds": 14.529}
+{"key": "909496f7f79912beae853f08", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 663, "output_tokens": 3, "seconds": 45.207}
+{"key": "978ac5cc118521fc0471cca7", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 740, "output_tokens": 3, "seconds": 45.036}
+{"key": "3e25b915a950dfe2ebd3bd2f", "text": "petra-lindt", "calls": [], "prompt_tokens": 798, "output_tokens": 6, "seconds": 11.754}
+{"key": "99d376c548533cb2614e1133", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 794, "output_tokens": 7, "seconds": 21.297}
+{"key": "f1b9e17a07d2ce6eb06ce72e", "text": "2", "calls": [], "prompt_tokens": 794, "output_tokens": 2, "seconds": 44.359}
+{"key": "9426c7b11868e2007eabf74d", "text": "513,248,158", "calls": [], "prompt_tokens": 792, "output_tokens": 12, "seconds": 52.302}
+{"key": "c5e81b18d14c3cb666e67ce3", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 762, "output_tokens": 7, "seconds": 15.9}
+{"key": "c1362ab7cb4df43967428f1a", "text": "jonas-lindt", "calls": [], "prompt_tokens": 766, "output_tokens": 6, "seconds": 27.861}
+{"key": "ebd3620c561efc6e63f436f8", "text": "14", "calls": [], "prompt_tokens": 762, "output_tokens": 3, "seconds": 28.738}
+{"key": "5107d6f4ce81824afa8f0068", "text": "556,730", "calls": [], "prompt_tokens": 760, "output_tokens": 8, "seconds": 55.626}
+{"key": "265ac0258a6c52fb027d5db9", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 768, "output_tokens": 3, "seconds": 12.619}
+{"key": "e795ff8b2b3366bfba24b480", "text": "petra-lindt", "calls": [], "prompt_tokens": 770, "output_tokens": 6, "seconds": 52.429}
+{"key": "c8b41b4f9ad973a037e7add3", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 766, "output_tokens": 7, "seconds": 13.069}
+{"key": "ddd4231b809b62d1a4dc1ace", "text": "2", "calls": [], "prompt_tokens": 766, "output_tokens": 2, "seconds": 32.53}
+{"key": "13932baa4f3610b55621ce82", "text": "513,248,158", "calls": [], "prompt_tokens": 764, "output_tokens": 12, "seconds": 38.594}
+{"key": "c19b63234ff51d6e4b477fe3", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 742, "output_tokens": 7, "seconds": 37.58}
+{"key": "74cd57b85b7e544866bb398f", "text": "jonas-lindt", "calls": [], "prompt_tokens": 746, "output_tokens": 6, "seconds": 12.535}
+{"key": "0dd70b8748a1c7c1340164af", "text": "14", "calls": [], "prompt_tokens": 742, "output_tokens": 3, "seconds": 35.777}
+{"key": "d298fefdb47d138d41f09186", "text": "556,730", "calls": [], "prompt_tokens": 740, "output_tokens": 8, "seconds": 9.196}
+{"key": "5776bcf755acb5f398e842cc", "text": "petra-lindt", "calls": [], "prompt_tokens": 693, "output_tokens": 6, "seconds": 35.427}
+{"key": "43d7c1f64aae096a15cb6cd4", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 689, "output_tokens": 7, "seconds": 35.894}
+{"key": "b7e993738bda479dbc7e1e83", "text": "2", "calls": [], "prompt_tokens": 689, "output_tokens": 2, "seconds": 32.573}
+{"key": "231e1253db82ea089f913ae6", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 687, "output_tokens": 3, "seconds": 12.54}
+{"key": "2c63ba45064e14da054ed337", "text": "513,248,158", "calls": [], "prompt_tokens": 735, "output_tokens": 12, "seconds": 34.692}
+{"key": "928698de8da71d1dbb84e341", "text": "petra-lindt", "calls": [], "prompt_tokens": 741, "output_tokens": 6, "seconds": 8.901}
+{"key": "ec9d1047ca2dbda694069de6", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 737, "output_tokens": 7, "seconds": 56.018}
+{"key": "2b3394ddffc52a3e3e9c66b3", "text": "2", "calls": [], "prompt_tokens": 737, "output_tokens": 2, "seconds": 52.495}
+{"key": "a64b533eaf194956fd4e54c9", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 711, "output_tokens": 7, "seconds": 34.896}
+{"key": "f5d4809c82eaeda13355ab46", "text": "jonas-lindt", "calls": [], "prompt_tokens": 715, "output_tokens": 6, "seconds": 35.351}
+{"key": "412c77568595f01913c201ea", "text": "14", "calls": [], "prompt_tokens": 711, "output_tokens": 3, "seconds": 52.631}
+{"key": "d03ea1ce1ab210da368276f2", "text": "556,730", "calls": [], "prompt_tokens": 709, "output_tokens": 8, "seconds": 46.807}
+{"key": "6f8ac822440df6f0fba48077", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 707, "output_tokens": 3, "seconds": 44.552}
+{"key": "4d516e5c2f333cb03210ed61", "text": "513,248,158", "calls": [], "prompt_tokens": 715, "output_tokens": 12, "seconds": 45.872}
+{"key": "8e589829f840c3ea8d0217b9", "text": "petra-lindt", "calls": [], "prompt_tokens": 721, "output_tokens": 6, "seconds": 1.69}
+{"key": "f300b46f0c205e8cbc75aadc", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 717, "output_tokens": 7, "seconds": 1.653}
+{"key": "122db3548cb31e57c1cf32b1", "text": "2", "calls": [], "prompt_tokens": 717, "output_tokens": 2, "seconds": 1.527}
+{"key": "0d9d0116738f59df463478c5", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 691, "output_tokens": 7, "seconds": 1.574}
+{"key": "8fdd3cfdfefd37f71127c306", "text": "jonas-lindt", "calls": [], "prompt_tokens": 695, "output_tokens": 6, "seconds": 1.483}
+{"key": "a9c931c8b15ecd413730c4d7", "text": "14", "calls": [], "prompt_tokens": 691, "output_tokens": 3, "seconds": 26.909}
+{"key": "58d9d8ad8b9f7a929fcf08ff", "text": "556,730", "calls": [], "prompt_tokens": 689, "output_tokens": 8, "seconds": 19.07}
+{"key": "fcbd57333ae768972741be13", "text": "513,248,158", "calls": [], "prompt_tokens": 529, "output_tokens": 12, "seconds": 11.309}
+{"key": "ac7c5612b8fd3b469cd4da69", "text": "petra-lindt", "calls": [], "prompt_tokens": 535, "output_tokens": 6, "seconds": 20.778}
+{"key": "b1abd2feb24d70cb3cd1a89f", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 531, "output_tokens": 7, "seconds": 14.804}
+{"key": "827880fcdeb9d8ab00e32694", "text": "2", "calls": [], "prompt_tokens": 531, "output_tokens": 2, "seconds": 8.313}
+{"key": "6d7249b7fcf309413a235871", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 523, "output_tokens": 7, "seconds": 100.729}
+{"key": "d58dbfd73aee8f6660ce6fd0", "text": "jonas-lindt", "calls": [], "prompt_tokens": 527, "output_tokens": 6, "seconds": 7.854}
+{"key": "4de8d91d738654c49a04baf7", "text": "14", "calls": [], "prompt_tokens": 523, "output_tokens": 3, "seconds": 7.779}
+{"key": "f0dc3d18f02edbb697b28e31", "text": "556,730", "calls": [], "prompt_tokens": 521, "output_tokens": 8, "seconds": 7.192}
+{"key": "585708744f650ffcf3c58bef", "text": "1,3,4", "calls": [], "prompt_tokens": 226, "output_tokens": 6, "seconds": 9.289}
+{"key": "969740a9a52785e8bb8f1e05", "text": "7,8,7", "calls": [], "prompt_tokens": 399, "output_tokens": 6, "seconds": 16.163}
+{"key": "6ec59a15e1de27b389df8324", "text": "513,248,158", "calls": [], "prompt_tokens": 481, "output_tokens": 12, "seconds": 14.315}
+{"key": "08e4345c95909d462c26a488", "text": "petra-lindt", "calls": [], "prompt_tokens": 487, "output_tokens": 6, "seconds": 9.025}
+{"key": "98066fb516227935179a5489", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 483, "output_tokens": 7, "seconds": 16.406}
+{"key": "5133ae8824afde62526e8d6c", "text": "2", "calls": [], "prompt_tokens": 483, "output_tokens": 2, "seconds": 18.438}
+{"key": "eb135154b749e1c5628a31c3", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 475, "output_tokens": 7, "seconds": 15.624}
+{"key": "d8927c5181c4f755e3d67580", "text": "jonas-lindt", "calls": [], "prompt_tokens": 479, "output_tokens": 6, "seconds": 9.528}
+{"key": "c01f61d93216c5210e2f882d", "text": "14", "calls": [], "prompt_tokens": 475, "output_tokens": 3, "seconds": 15.294}
+{"key": "cd45d3802ba9323861d312ad", "text": "556,730", "calls": [], "prompt_tokens": 473, "output_tokens": 8, "seconds": 12.393}
+{"key": "7d8d87971d89cd60c32f735f", "text": "513,248,158", "calls": [], "prompt_tokens": 463, "output_tokens": 12, "seconds": 8.045}
+{"key": "e793f39802af6a402ad8b33f", "text": "petra-lindt", "calls": [], "prompt_tokens": 469, "output_tokens": 6, "seconds": 8.432}
+{"key": "4c78c888af0ebee6ce81cf35", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 465, "output_tokens": 7, "seconds": 8.014}
+{"key": "19fb380e0df2d86b9a668210", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 465, "output_tokens": 3, "seconds": 24.378}
+{"key": "95d9e9fe9439bf6f59a01126", "text": "12", "calls": [], "prompt_tokens": 419, "output_tokens": 3, "seconds": 16.92}
+{"key": "0d95fe094afb12cd1707bdbe", "text": "12", "calls": [], "prompt_tokens": 459, "output_tokens": 3, "seconds": 11.482}
+{"key": "139b284a9c67874f1ea0893e", "text": "2", "calls": [], "prompt_tokens": 443, "output_tokens": 2, "seconds": 10.723}
+{"key": "a13e1e23a7e1a52e42ca8e5c", "text": "513,248,158", "calls": [], "prompt_tokens": 441, "output_tokens": 12, "seconds": 18.224}
+{"key": "f388f08654057c235793d8cc", "text": "petra-lindt", "calls": [], "prompt_tokens": 447, "output_tokens": 6, "seconds": 14.041}
+{"key": "d4612498562567a8709ac0a7", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 443, "output_tokens": 7, "seconds": 12.712}
+{"key": "417d5e6910825bb91babd4f7", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 435, "output_tokens": 7, "seconds": 9.366}
+{"key": "9745066f54e1e2ba18171d16", "text": "jonas-lindt", "calls": [], "prompt_tokens": 439, "output_tokens": 6, "seconds": 13.106}
+{"key": "e88b1885cad96b391080af97", "text": "14", "calls": [], "prompt_tokens": 435, "output_tokens": 3, "seconds": 18.375}
+{"key": "21cd7c1157b21dfa143b156a", "text": "556,730", "calls": [], "prompt_tokens": 433, "output_tokens": 8, "seconds": 15.761}
+{"key": "af412f76df71b27a95b88f65", "text": "2", "calls": [], "prompt_tokens": 267, "output_tokens": 2, "seconds": 10.382}
+{"key": "b470ae4ca539db4229999d27", "text": "513,248,158", "calls": [], "prompt_tokens": 265, "output_tokens": 12, "seconds": 21.042}
+{"key": "77bb2ece0f6a307aceace5e2", "text": "petra-lindt", "calls": [], "prompt_tokens": 271, "output_tokens": 6, "seconds": 0.615}
+{"key": "30a9bda8ff209c0c2f6d680f", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 267, "output_tokens": 7, "seconds": 0.642}
+{"key": "92bf8fa356b643aab5b372e5", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 257, "output_tokens": 7, "seconds": 0.633}
+{"key": "aaa324ab8cd7aad71704c788", "text": "jonas-lindt", "calls": [], "prompt_tokens": 261, "output_tokens": 6, "seconds": 0.595}
+{"key": "a92ff35b7b8625e007e4c346", "text": "14", "calls": [], "prompt_tokens": 257, "output_tokens": 3, "seconds": 0.473}
+{"key": "2caaff6b01fdb042f726ca9b", "text": "556,730", "calls": [], "prompt_tokens": 255, "output_tokens": 8, "seconds": 0.694}
+{"key": "057375ffcf0753aecc8cd6c1", "text": "255.20", "calls": [], "prompt_tokens": 1789, "output_tokens": 7, "seconds": 3.414}
+{"key": "50fdb3d5f0dc375a9a4aa7b7", "text": "refunded", "calls": [], "prompt_tokens": 1786, "output_tokens": 3, "seconds": 46.262}
+{"key": "8701a356aaedb49c0201c48f", "text": "2145,7225", "calls": [], "prompt_tokens": 1782, "output_tokens": 10, "seconds": 42.05}
+{"key": "6d3cdd418f5c5979e5adfc48", "text": "433.90", "calls": [], "prompt_tokens": 1799, "output_tokens": 7, "seconds": 57.542}
+{"key": "01ffb8377a325fa297f688f5", "text": "pending", "calls": [], "prompt_tokens": 1796, "output_tokens": 2, "seconds": 13.548}
+{"key": "adc5fc2411466909dbdd33a0", "text": "2", "calls": [], "prompt_tokens": 1801, "output_tokens": 2, "seconds": 52.383}
+{"key": "cbb05f0d3426ae2b2a504c4a", "text": "8712,5813", "calls": [], "prompt_tokens": 1792, "output_tokens": 10, "seconds": 14.203}
+{"key": "b0248d42cbc2e40b7df3ac27", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 106, "output_tokens": 3, "seconds": 34.885}
+{"key": "fc0dc62aa6feb00e6a222536", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 705, "output_tokens": 3, "seconds": 9.254}
+{"key": "bc05491e3cdd7f9bac05791e", "text": "255.20", "calls": [], "prompt_tokens": 1207, "output_tokens": 7, "seconds": 38.938}
+{"key": "d3351964df8a08a10aeb7239", "text": "refunded", "calls": [], "prompt_tokens": 1204, "output_tokens": 3, "seconds": 10.342}
+{"key": "28245dbde3e171d6d222c490", "text": "1", "calls": [], "prompt_tokens": 1208, "output_tokens": 2, "seconds": 46.903}
+{"key": "58e9fbc14f594a96bcc756be", "text": "1", "calls": [], "prompt_tokens": 1406, "output_tokens": 2, "seconds": 45.686}
+{"key": "8a98745dff4ae51daae8b1f3", "text": "7", "calls": [], "prompt_tokens": 1576, "output_tokens": 2, "seconds": 35.624}
+{"key": "928932c5daea859fa5878b99", "text": "255.20", "calls": [], "prompt_tokens": 1575, "output_tokens": 7, "seconds": 32.164}
+{"key": "14c7a36a661e44657a133011", "text": "refunded", "calls": [], "prompt_tokens": 1572, "output_tokens": 3, "seconds": 34.511}
+{"key": "f468f766eaf540b8b7c0feb4", "text": "2145,7225", "calls": [], "prompt_tokens": 1568, "output_tokens": 10, "seconds": 10.858}
+{"key": "07d2c5f79d55f2f4548d58c4", "text": "433.90", "calls": [], "prompt_tokens": 1582, "output_tokens": 7, "seconds": 34.659}
+{"key": "963cb475e7056865500cb037", "text": "pending", "calls": [], "prompt_tokens": 1579, "output_tokens": 2, "seconds": 9.631}
+{"key": "d84e6da6b445e41fe31ac130", "text": "2", "calls": [], "prompt_tokens": 1584, "output_tokens": 2, "seconds": 47.658}
+{"key": "81bcf628ec88dceeedb92aab", "text": "8712,5813", "calls": [], "prompt_tokens": 1575, "output_tokens": 10, "seconds": 11.944}
+{"key": "4d9016c107c2ae3a5ee726b7", "text": "7", "calls": [], "prompt_tokens": 1450, "output_tokens": 2, "seconds": 59.095}
+{"key": "c0522dcf028e56260201dac3", "text": "255.20", "calls": [], "prompt_tokens": 1449, "output_tokens": 7, "seconds": 16.168}
+{"key": "9c0e1e549c9f619014e8bcdc", "text": "refunded", "calls": [], "prompt_tokens": 1446, "output_tokens": 3, "seconds": 45.179}
+{"key": "f30dc976116b22d3a8311920", "text": "2145,7225", "calls": [], "prompt_tokens": 1442, "output_tokens": 10, "seconds": 44.303}
+{"key": "4547cdafb2c40e17313fa723", "text": "433.90", "calls": [], "prompt_tokens": 1457, "output_tokens": 7, "seconds": 12.631}
+{"key": "7798d160ac5f605aba202a79", "text": "pending", "calls": [], "prompt_tokens": 1454, "output_tokens": 2, "seconds": 28.625}
+{"key": "c88f6e7aa8c36b582b29baa2", "text": "2", "calls": [], "prompt_tokens": 1459, "output_tokens": 2, "seconds": 50.818}
+{"key": "c387e2597996a5f447e01c62", "text": "8712,5813", "calls": [], "prompt_tokens": 1450, "output_tokens": 10, "seconds": 48.373}
+{"key": "af7a088f98bf8cbcdea45476", "text": "7", "calls": [], "prompt_tokens": 1252, "output_tokens": 2, "seconds": 16.481}
+{"key": "966114a482dbb696aa15bb2d", "text": "255.20", "calls": [], "prompt_tokens": 1251, "output_tokens": 7, "seconds": 28.112}
+{"key": "ef0eadace848f8cc33891003", "text": "refunded", "calls": [], "prompt_tokens": 1248, "output_tokens": 3, "seconds": 28.778}
+{"key": "9e2ef547ac5b764a77e3f64b", "text": "7557", "calls": [], "prompt_tokens": 1244, "output_tokens": 5, "seconds": 55.93}
+{"key": "d4629d43b45cbb9a88ca28dc", "text": "2145,7225", "calls": [], "prompt_tokens": 1365, "output_tokens": 10, "seconds": 13.026}
+{"key": "fda72bc8e52382047f4ee3ec", "text": "7", "calls": [], "prompt_tokens": 1373, "output_tokens": 2, "seconds": 51.72}
+{"key": "25057d3fbf3a3c2645997651", "text": "255.20", "calls": [], "prompt_tokens": 1372, "output_tokens": 7, "seconds": 13.348}
+{"key": "7c3683c0f3dd457a893cf7d8", "text": "refunded", "calls": [], "prompt_tokens": 1369, "output_tokens": 3, "seconds": 30.007}
+{"key": "143b9054e3d471ae734ec319", "text": "433.90", "calls": [], "prompt_tokens": 1378, "output_tokens": 7, "seconds": 38.175}
+{"key": "3c24c68da3cb4bc1f6db9048", "text": "pending", "calls": [], "prompt_tokens": 1375, "output_tokens": 2, "seconds": 36.25}
+{"key": "4af851c3c3e1e7ae74fa310d", "text": "2", "calls": [], "prompt_tokens": 1380, "output_tokens": 2, "seconds": 13.098}
+{"key": "b9ceefcf53cb455af473b504", "text": "8712,5813", "calls": [], "prompt_tokens": 1371, "output_tokens": 10, "seconds": 35.815}
+{"key": "29db3370298ab94b511a900e", "text": "2145,7225,7557", "calls": [], "prompt_tokens": 1331, "output_tokens": 15, "seconds": 10.426}
+{"key": "a42466b1979d7d7039323e02", "text": "2145,7225", "calls": [], "prompt_tokens": 1278, "output_tokens": 10, "seconds": 35.543}
+{"key": "b0142c8927fc1c1378ccf176", "text": "7", "calls": [], "prompt_tokens": 1286, "output_tokens": 2, "seconds": 36.016}
+{"key": "4d3c3517b0b15a631e6d2e5d", "text": "255.20", "calls": [], "prompt_tokens": 1285, "output_tokens": 7, "seconds": 34.684}
+{"key": "29f140725b52a1efc79a79c3", "text": "refunded", "calls": [], "prompt_tokens": 1282, "output_tokens": 3, "seconds": 12.15}
+{"key": "2bdb35dfaab2151fd35f654f", "text": "433.90", "calls": [], "prompt_tokens": 1290, "output_tokens": 7, "seconds": 33.299}
+{"key": "956638c28fc1389982436395", "text": "pending", "calls": [], "prompt_tokens": 1287, "output_tokens": 2, "seconds": 9.713}
+{"key": "72df796065e6a80aed2fa429", "text": "2", "calls": [], "prompt_tokens": 1292, "output_tokens": 2, "seconds": 54.877}
+{"key": "0fedbf2732b76aeb3bc120c0", "text": "8712,5813", "calls": [], "prompt_tokens": 1283, "output_tokens": 10, "seconds": 52.116}
+{"key": "e7caef7c77fa148816aa936a", "text": "2145,7225", "calls": [], "prompt_tokens": 776, "output_tokens": 10, "seconds": 34.609}
+{"key": "515ba575b4d471df16c323b9", "text": "7", "calls": [], "prompt_tokens": 784, "output_tokens": 2, "seconds": 34.322}
+{"key": "837bdc0d757c12a9ef25e8f3", "text": "129.99", "calls": [], "prompt_tokens": 783, "output_tokens": 7, "seconds": 51.493}
+{"key": "7059a7e8473102a1922fd779", "text": "255.20", "calls": [], "prompt_tokens": 991, "output_tokens": 7, "seconds": 46.395}
+{"key": "1eb0ac6b90e2a4265e0b1d16", "text": "2145,7225", "calls": [], "prompt_tokens": 984, "output_tokens": 10, "seconds": 39.674}
+{"key": "e3b6dfd896e65cc47f4a76c8", "text": "7", "calls": [], "prompt_tokens": 992, "output_tokens": 2, "seconds": 44.507}
+{"key": "61e11eb3f39bb0e86501e504", "text": "unshipped", "calls": [], "prompt_tokens": 988, "output_tokens": 4, "seconds": 1.917}
+{"key": "5739d6298d92dfc8bcf8fcc9", "text": "unshipped", "calls": [], "prompt_tokens": 1156, "output_tokens": 4, "seconds": 1.96}
+{"key": "bab5fc75d06c0eaa73262799", "text": "unshipped", "calls": [], "prompt_tokens": 1260, "output_tokens": 4, "seconds": 2.171}
+{"key": "d5cef7a070d697ab1cbd1d99", "text": "refunded", "calls": [], "prompt_tokens": 1178, "output_tokens": 3, "seconds": 43.937}
+{"key": "9ae8ae550f6985db2188e925", "text": "255.20", "calls": [], "prompt_tokens": 1181, "output_tokens": 7, "seconds": 34.441}
+{"key": "9b5f6f04c4ee5f7e5ea9b835", "text": "2145,7225", "calls": [], "prompt_tokens": 1174, "output_tokens": 10, "seconds": 36.066}
+{"key": "002325b14cdcd91f69337cc9", "text": "7", "calls": [], "prompt_tokens": 1182, "output_tokens": 2, "seconds": 19.953}
+{"key": "7f8d97b296d8e7a030b1eb47", "text": "433.90", "calls": [], "prompt_tokens": 1186, "output_tokens": 7, "seconds": 10.389}
+{"key": "0c0c2823c6805ef7cc02ff69", "text": "pending", "calls": [], "prompt_tokens": 1183, "output_tokens": 2, "seconds": 9.074}
+{"key": "08ceebdd6d6f18e8732307af", "text": "2", "calls": [], "prompt_tokens": 1188, "output_tokens": 2, "seconds": 43.072}
+{"key": "bc00a01e08cacf4b731175dc", "text": "8712,5813", "calls": [], "prompt_tokens": 1179, "output_tokens": 10, "seconds": 15.058}
+{"key": "0d1c5dbaeaab4759e83262ac", "text": "refunded", "calls": [], "prompt_tokens": 1010, "output_tokens": 3, "seconds": 43.09}
+{"key": "d96c9856ad7a1addd55b601c", "text": "255.20", "calls": [], "prompt_tokens": 1013, "output_tokens": 7, "seconds": 15.943}
+{"key": "4e1f3524624aaba50e8d0550", "text": "2145,7225", "calls": [], "prompt_tokens": 1006, "output_tokens": 10, "seconds": 38.231}
+{"key": "86e6689e6e0b6509e3bd4be0", "text": "7", "calls": [], "prompt_tokens": 1014, "output_tokens": 2, "seconds": 10.107}
+{"key": "99d44eb1488d4b9b3fd360e1", "text": "433.90", "calls": [], "prompt_tokens": 1018, "output_tokens": 7, "seconds": 26.651}
+{"key": "5ee6ed8bd675f6c4a93907ff", "text": "pending", "calls": [], "prompt_tokens": 1015, "output_tokens": 2, "seconds": 9.262}
+{"key": "898466e0758f70cd73b4e2bd", "text": "2", "calls": [], "prompt_tokens": 1020, "output_tokens": 2, "seconds": 30.381}
+{"key": "59ad4a0ef068608fedc412ac", "text": "8712,5813", "calls": [], "prompt_tokens": 1011, "output_tokens": 10, "seconds": 10.316}
+{"key": "0f8cd7e78636de0548a7ebb0", "text": "refunded", "calls": [], "prompt_tokens": 802, "output_tokens": 3, "seconds": 23.076}
+{"key": "82407f277034a29957e2cdbc", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 805, "output_tokens": 3, "seconds": 11.02}
+{"key": "34107ad24ac21b68c8f2de37", "text": "255.20", "calls": [], "prompt_tokens": 916, "output_tokens": 7, "seconds": 13.091}
+{"key": "6c0d8d66255d3b8a1ca75a9f", "text": "refunded", "calls": [], "prompt_tokens": 913, "output_tokens": 3, "seconds": 38.857}
+{"key": "ad5be44eea80b5105e791305", "text": "2145,7225", "calls": [], "prompt_tokens": 909, "output_tokens": 10, "seconds": 10.657}
+{"key": "7cb068759998309e0e23ca71", "text": "7", "calls": [], "prompt_tokens": 917, "output_tokens": 2, "seconds": 14.438}
+{"key": "691ed36f0544aa22c9dded76", "text": "433.90", "calls": [], "prompt_tokens": 918, "output_tokens": 7, "seconds": 10.892}
+{"key": "ea03b087c2c9809bfe09e322", "text": "pending", "calls": [], "prompt_tokens": 915, "output_tokens": 2, "seconds": 11.135}
+{"key": "5197a147e18eeef6257a7c8f", "text": "2", "calls": [], "prompt_tokens": 920, "output_tokens": 2, "seconds": 38.954}
+{"key": "ec091bd43a6da170cb6c614c", "text": "8712,5813", "calls": [], "prompt_tokens": 911, "output_tokens": 10, "seconds": 11.358}
+{"key": "5b43074bfc837cc7c52ae305", "text": "255.20", "calls": [], "prompt_tokens": 877, "output_tokens": 7, "seconds": 19.332}
+{"key": "836e005daa4bf779d300b826", "text": "refunded", "calls": [], "prompt_tokens": 874, "output_tokens": 3, "seconds": 12.376}
+{"key": "23d584a1b916a11a95f48c31", "text": "2145,7225", "calls": [], "prompt_tokens": 870, "output_tokens": 10, "seconds": 10.1}
+{"key": "38c884396bd6c932954f4fcb", "text": "7", "calls": [], "prompt_tokens": 878, "output_tokens": 2, "seconds": 49.598}
+{"key": "1f6188fd5b1a4fc43831c7ad", "text": "433.90", "calls": [], "prompt_tokens": 877, "output_tokens": 7, "seconds": 41.52}
+{"key": "b1b75b00012478339016e6ef", "text": "pending", "calls": [], "prompt_tokens": 874, "output_tokens": 2, "seconds": 42.184}
+{"key": "ffc666a242dbea14e975a87d", "text": "2", "calls": [], "prompt_tokens": 879, "output_tokens": 2, "seconds": 19.113}
+{"key": "8d2172e184e3f1d45dc03f05", "text": "8712,5813", "calls": [], "prompt_tokens": 870, "output_tokens": 10, "seconds": 15.754}
+{"key": "6a61907158ced206ff6db0e4", "text": "255.20", "calls": [], "prompt_tokens": 845, "output_tokens": 7, "seconds": 49.859}
+{"key": "57e600153b5960370798b92f", "text": "refunded", "calls": [], "prompt_tokens": 842, "output_tokens": 3, "seconds": 14.882}
+{"key": "ace3126a7e617165ecd6c9ae", "text": "2145,7225", "calls": [], "prompt_tokens": 838, "output_tokens": 10, "seconds": 10.998}
+{"key": "b67e76ea597e1d550092c246", "text": "7", "calls": [], "prompt_tokens": 846, "output_tokens": 2, "seconds": 10.875}
+{"key": "d585ec986ed6e24355bb95b6", "text": "433.90", "calls": [], "prompt_tokens": 845, "output_tokens": 7, "seconds": 49.791}
+{"key": "a236b019428939aedf1d8dd7", "text": "pending", "calls": [], "prompt_tokens": 842, "output_tokens": 2, "seconds": 15.5}
+{"key": "0a4870af7821f19c98ddf63c", "text": "2", "calls": [], "prompt_tokens": 847, "output_tokens": 2, "seconds": 14.57}
+{"key": "66af82e2298e8f1b93b24178", "text": "8712,5813", "calls": [], "prompt_tokens": 838, "output_tokens": 10, "seconds": 11.198}
+{"key": "9f0d9abfcdd63cd5ad5658ca", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 265, "output_tokens": 3, "seconds": 26.442}
+{"key": "0e79e5c60fd6c13fa0d48a0e", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 553, "output_tokens": 3, "seconds": 22.735}
+{"key": "7d57bec0399d31649ee1aab1", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 681, "output_tokens": 3, "seconds": 19.502}
+{"key": "146058a4e00e3a3394283f88", "text": "255.20", "calls": [], "prompt_tokens": 793, "output_tokens": 7, "seconds": 12.443}
+{"key": "56c853f83753eedff1c9e360", "text": "refunded", "calls": [], "prompt_tokens": 790, "output_tokens": 3, "seconds": 27.341}
+{"key": "496a37ee5437f32ed5c77422", "text": "2145,7225", "calls": [], "prompt_tokens": 786, "output_tokens": 10, "seconds": 10.847}
+{"key": "a62796b79dd52f619728b1a9", "text": "1", "calls": [], "prompt_tokens": 794, "output_tokens": 2, "seconds": 27.301}
+{"key": "615c9dc5f145b56dcaa536a9", "text": "7", "calls": [], "prompt_tokens": 826, "output_tokens": 2, "seconds": 12.005}
+{"key": "83f9b2d9b2ad0af13300be9b", "text": "255.20", "calls": [], "prompt_tokens": 825, "output_tokens": 7, "seconds": 1.766}
+{"key": "9956fbb540637c487aae770c", "text": "refunded", "calls": [], "prompt_tokens": 822, "output_tokens": 3, "seconds": 1.421}
+{"key": "1096c40fd3016cbceceb7987", "text": "2145,7225", "calls": [], "prompt_tokens": 818, "output_tokens": 10, "seconds": 1.704}
+{"key": "dbf7ae10e4cd482fa64f63b5", "text": "433.90", "calls": [], "prompt_tokens": 825, "output_tokens": 7, "seconds": 1.736}
+{"key": "eb570082c258b13910edbb34", "text": "pending", "calls": [], "prompt_tokens": 822, "output_tokens": 2, "seconds": 1.363}
+{"key": "c8f894714f30adff45fac244", "text": "2", "calls": [], "prompt_tokens": 827, "output_tokens": 2, "seconds": 1.509}
+{"key": "0c4137d61b9c5703ef167921", "text": "8712,5813", "calls": [], "prompt_tokens": 818, "output_tokens": 10, "seconds": 1.675}
+{"key": "2b972c0781ad16e91aa7b07d", "text": "7", "calls": [], "prompt_tokens": 714, "output_tokens": 2, "seconds": 1.287}
+{"key": "83abfc9c8647b01df7a6f521", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 713, "output_tokens": 3, "seconds": 1.352}
+{"key": "ab1406fb7f9e55b5695d88d9", "text": "255.20", "calls": [], "prompt_tokens": 771, "output_tokens": 7, "seconds": 1.495}
+{"key": "dd31ac3f9cdcbdda5bad9a54", "text": "7", "calls": [], "prompt_tokens": 772, "output_tokens": 2, "seconds": 1.342}
+{"key": "fbd0ea5879b8c016fef35ce4", "text": "refunded", "calls": [], "prompt_tokens": 768, "output_tokens": 3, "seconds": 1.371}
+{"key": "306c43e89ad5671fc9c1870c", "text": "2145,7225", "calls": [], "prompt_tokens": 764, "output_tokens": 10, "seconds": 1.674}
+{"key": "8cef3eea8c0590431285c491", "text": "433.90", "calls": [], "prompt_tokens": 769, "output_tokens": 7, "seconds": 1.59}
+{"key": "1039d7fbfb7e26ab2291cf2d", "text": "pending", "calls": [], "prompt_tokens": 766, "output_tokens": 2, "seconds": 1.35}
+{"key": "227781f5f6ed4fb49e615c18", "text": "2", "calls": [], "prompt_tokens": 771, "output_tokens": 2, "seconds": 1.344}
+{"key": "c29efcdfc423aab77cf22457", "text": "8712,5813", "calls": [], "prompt_tokens": 762, "output_tokens": 10, "seconds": 1.732}
+{"key": "31b2188c1d593978029f46c2", "text": "255.20", "calls": [], "prompt_tokens": 745, "output_tokens": 7, "seconds": 1.554}
+{"key": "18d86560c18369bccef3214d", "text": "7", "calls": [], "prompt_tokens": 746, "output_tokens": 2, "seconds": 50.498}
+{"key": "5aaf0f36bfffcc6871a9a841", "text": "refunded", "calls": [], "prompt_tokens": 742, "output_tokens": 3, "seconds": 10.142}
+{"key": "69afb2c9640db3591438c03d", "text": "2145,7225", "calls": [], "prompt_tokens": 738, "output_tokens": 10, "seconds": 15.447}
+{"key": "95214e89b24a46a9871e0fc9", "text": "433.90", "calls": [], "prompt_tokens": 743, "output_tokens": 7, "seconds": 10.346}
+{"key": "dd59a54c08a83ec54bb93d81", "text": "pending", "calls": [], "prompt_tokens": 740, "output_tokens": 2, "seconds": 13.724}
+{"key": "dbc631ea8b122ad10884086b", "text": "2", "calls": [], "prompt_tokens": 745, "output_tokens": 2, "seconds": 10.834}
+{"key": "78e9d3a51976e93baefcaf50", "text": "8712,5813", "calls": [], "prompt_tokens": 736, "output_tokens": 10, "seconds": 1.674}
+{"key": "bb1db199764a933a1ff6d74d", "text": "255.20", "calls": [], "prompt_tokens": 617, "output_tokens": 7, "seconds": 1.336}
+{"key": "ab680d6f84b38dd72bf87949", "text": "7", "calls": [], "prompt_tokens": 618, "output_tokens": 2, "seconds": 1.104}
+{"key": "5d09dffa396a74b56628fb48", "text": "refunded", "calls": [], "prompt_tokens": 614, "output_tokens": 3, "seconds": 1.169}
+{"key": "441d208381100e0b57368214", "text": "2145,7225", "calls": [], "prompt_tokens": 610, "output_tokens": 10, "seconds": 1.453}
+{"key": "36f133ff1c11e0bfb3d5b49c", "text": "433.90", "calls": [], "prompt_tokens": 616, "output_tokens": 7, "seconds": 1.32}
+{"key": "97ff82c011dd7fac6f1f1145", "text": "pending", "calls": [], "prompt_tokens": 613, "output_tokens": 2, "seconds": 1.107}
+{"key": "d27e1aab68de56e4f02b6f87", "text": "2", "calls": [], "prompt_tokens": 618, "output_tokens": 2, "seconds": 1.094}
+{"key": "b67af5259b673499b3c70db9", "text": "8712,5813", "calls": [], "prompt_tokens": 609, "output_tokens": 10, "seconds": 1.424}
+{"key": "c4f885c82a719542117c2b1b", "text": "255.20", "calls": [], "prompt_tokens": 329, "output_tokens": 7, "seconds": 0.829}
+{"key": "a4e0dad1d3be9a0d028781eb", "text": "7", "calls": [], "prompt_tokens": 330, "output_tokens": 2, "seconds": 0.618}
+{"key": "e67ea25c6920858a55438474", "text": "refunded", "calls": [], "prompt_tokens": 326, "output_tokens": 3, "seconds": 0.66}
+{"key": "65a4b4857d76cbd83378e00c", "text": "2145,7225", "calls": [], "prompt_tokens": 322, "output_tokens": 10, "seconds": 0.947}
+{"key": "7719b0c744a38f197bc55b86", "text": "433.90", "calls": [], "prompt_tokens": 328, "output_tokens": 7, "seconds": 0.825}
+{"key": "79bd5e23bdf0c39ff0042098", "text": "pending", "calls": [], "prompt_tokens": 325, "output_tokens": 2, "seconds": 0.612}
+{"key": "fefa662dab6084650f5962fe", "text": "2", "calls": [], "prompt_tokens": 330, "output_tokens": 2, "seconds": 0.618}
+{"key": "469a8f421656d79f7df11be1", "text": "8712,5813", "calls": [], "prompt_tokens": 321, "output_tokens": 10, "seconds": 0.771}
+{"key": "86e18918e1812af26ad54d4e", "text": "4", "calls": [], "prompt_tokens": 1459, "output_tokens": 2, "seconds": 2.501}
+{"key": "d1d5e77b6d8809abb6410993", "text": "drizzle", "calls": [], "prompt_tokens": 1457, "output_tokens": 3, "seconds": 2.508}
+{"key": "f8920cce746ab8209452a32e", "text": "2026-11-22", "calls": [], "prompt_tokens": 1452, "output_tokens": 11, "seconds": 2.87}
+{"key": "371efe18928fbdf1577cd5fc", "text": "-5", "calls": [], "prompt_tokens": 1459, "output_tokens": 3, "seconds": 2.552}
+{"key": "ca33eb2eef783941f18f10c6", "text": "overcast", "calls": [], "prompt_tokens": 1449, "output_tokens": 3, "seconds": 2.57}
+{"key": "9ab4a81b1b280296c3e674fe", "text": "2026-11-09", "calls": [], "prompt_tokens": 1444, "output_tokens": 11, "seconds": 2.963}
+{"key": "7e32be57d3716c66f7d46b0e", "text": "3", "calls": [], "prompt_tokens": 1451, "output_tokens": 2, "seconds": 2.487}
+{"key": "d339a18c678ab854b9fa9834", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 111, "output_tokens": 3, "seconds": 0.307}
+{"key": "f6748ede6324bfde7b95605e", "text": "18", "calls": [], "prompt_tokens": 531, "output_tokens": 3, "seconds": 0.968}
+{"key": "3fe398ff88fb7231013863a6", "text": "18", "calls": [], "prompt_tokens": 900, "output_tokens": 3, "seconds": 1.41}
+{"key": "dbedd9f89e7e485cde479666", "text": "4", "calls": [], "prompt_tokens": 1172, "output_tokens": 2, "seconds": 2.079}
+{"key": "74caa8741bd8cd9d5d5b70dc", "text": "drizzle", "calls": [], "prompt_tokens": 1170, "output_tokens": 3, "seconds": 2.112}
+{"key": "3ff52a58ae7caf6adacd183f", "text": "2026-11-22", "calls": [], "prompt_tokens": 1165, "output_tokens": 11, "seconds": 2.424}
+{"key": "66df5074e63d95c04e9ec4ba", "text": "-5", "calls": [], "prompt_tokens": 1172, "output_tokens": 3, "seconds": 2.141}
+{"key": "ae45b867aa910ee353e9590b", "text": "9", "calls": [], "prompt_tokens": 1164, "output_tokens": 2, "seconds": 2.073}
+{"key": "701f55b5a459dc97ff42dd0e", "text": "overcast", "calls": [], "prompt_tokens": 1162, "output_tokens": 3, "seconds": 39.663}
+{"key": "31fbbf4ffa3ef0cb0cd55423", "text": "2026-11-09", "calls": [], "prompt_tokens": 1157, "output_tokens": 11, "seconds": 13.176}
+{"key": "7b90ab41e35ac400cbc82a6f", "text": "3", "calls": [], "prompt_tokens": 1164, "output_tokens": 2, "seconds": 35.144}
+{"key": "23a04cff257df88eca26ec08", "text": "4", "calls": [], "prompt_tokens": 1046, "output_tokens": 2, "seconds": 9.838}
+{"key": "2d71605ac11e92cb90f22996", "text": "drizzle", "calls": [], "prompt_tokens": 1044, "output_tokens": 3, "seconds": 28.654}
+{"key": "f0ccab5d566f07aee30b1cb6", "text": "2026-11-22", "calls": [], "prompt_tokens": 1039, "output_tokens": 11, "seconds": 2.26}
+{"key": "478aa5ccf9109a5df6430858", "text": "-5", "calls": [], "prompt_tokens": 1046, "output_tokens": 3, "seconds": 1.928}
+{"key": "f28f4b57daabaa9dc4c88852", "text": "9", "calls": [], "prompt_tokens": 1038, "output_tokens": 2, "seconds": 1.85}
+{"key": "ae018b2cb90d2de1822aa762", "text": "overcast", "calls": [], "prompt_tokens": 1036, "output_tokens": 3, "seconds": 1.903}
+{"key": "63f31e9e0547c59648c706a3", "text": "2026-11-09", "calls": [], "prompt_tokens": 1031, "output_tokens": 11, "seconds": 2.243}
+{"key": "16875f4637811ba4587cd6b5", "text": "3", "calls": [], "prompt_tokens": 1038, "output_tokens": 2, "seconds": 13.231}
+{"key": "70236a0d72138e6f27a6919b", "text": "4", "calls": [], "prompt_tokens": 991, "output_tokens": 2, "seconds": 10.681}
+{"key": "626b61255b4b120940c686a5", "text": "drizzle", "calls": [], "prompt_tokens": 989, "output_tokens": 3, "seconds": 13.377}
+{"key": "c5705941fb9c422eb37ec60e", "text": "2026-11-19", "calls": [], "prompt_tokens": 984, "output_tokens": 11, "seconds": 12.371}
+{"key": "9fe2d505223289cd15022360", "text": "2024-04-25", "calls": [], "prompt_tokens": 948, "output_tokens": 11, "seconds": 1.942}
+{"key": "06b5dcc5d81190f6fbd76be2", "text": "2026-11-22", "calls": [], "prompt_tokens": 670, "output_tokens": 11, "seconds": 1.374}
+{"key": "17c2ec9859cd5ab502167e65", "text": "4", "calls": [], "prompt_tokens": 677, "output_tokens": 2, "seconds": 1.165}
+{"key": "7b64da43e2d9927bc85ec4c7", "text": "snowy, with precipitation of 32mm", "calls": [], "prompt_tokens": 675, "output_tokens": 11, "seconds": 1.537}
+{"key": "8a03009344a2bc075a752ea9", "text": "snowy, with precipitation", "calls": [], "prompt_tokens": 903, "output_tokens": 6, "seconds": 1.531}
+{"key": "e3ae16539fadd4a7cf6fd903", "text": "snowy, windy, cold", "calls": [], "prompt_tokens": 1007, "output_tokens": 7, "seconds": 1.747}
+{"key": "712bcd59015ef1afd39c84ff", "text": "drizzle", "calls": [], "prompt_tokens": 940, "output_tokens": 3, "seconds": 1.395}
+{"key": "4429a9eb5b2364606da1dec3", "text": "2026-11-22", "calls": [], "prompt_tokens": 935, "output_tokens": 11, "seconds": 1.742}
+{"key": "cca106b71588f1320e8f793a", "text": "4", "calls": [], "prompt_tokens": 942, "output_tokens": 2, "seconds": 1.395}
+{"key": "318541f8939b5063f366aff1", "text": "-5", "calls": [], "prompt_tokens": 942, "output_tokens": 3, "seconds": 1.646}
+{"key": "f635ded83803f25efd07094c", "text": "9", "calls": [], "prompt_tokens": 938, "output_tokens": 2, "seconds": 1.601}
+{"key": "9930eb349036969fbd47a2ce", "text": "overcast", "calls": [], "prompt_tokens": 936, "output_tokens": 3, "seconds": 1.636}
+{"key": "8e4dc0c060b72a578697970f", "text": "2026-11-09", "calls": [], "prompt_tokens": 931, "output_tokens": 11, "seconds": 1.949}
+{"key": "6a510671bda3be57d3740aa7", "text": "3", "calls": [], "prompt_tokens": 938, "output_tokens": 2, "seconds": 1.58}
+{"key": "b2cdbb1eef673881b5c30a4f", "text": "drizzle", "calls": [], "prompt_tokens": 712, "output_tokens": 3, "seconds": 1.072}
+{"key": "8312a2adb1705d8c27e61ce6", "text": "2026-11-22", "calls": [], "prompt_tokens": 707, "output_tokens": 11, "seconds": 1.674}
+{"key": "9e7a79c6b9013cc726d81316", "text": "4", "calls": [], "prompt_tokens": 714, "output_tokens": 2, "seconds": 42.951}
+{"key": "965f4c8adf2a06bf53d5ca32", "text": "-5", "calls": [], "prompt_tokens": 714, "output_tokens": 3, "seconds": 33.766}
+{"key": "3ee9b4f4c770183bd18298e5", "text": "9", "calls": [], "prompt_tokens": 713, "output_tokens": 2, "seconds": 35.199}
+{"key": "7b1d530fd2620caa76557e89", "text": "overcast", "calls": [], "prompt_tokens": 711, "output_tokens": 3, "seconds": 16.878}
+{"key": "3e39ef89bee1ec261016cb0e", "text": "2026-11-09", "calls": [], "prompt_tokens": 706, "output_tokens": 11, "seconds": 9.171}
+{"key": "ddd4f2de959b8be2977333a9", "text": "3", "calls": [], "prompt_tokens": 713, "output_tokens": 2, "seconds": 42.613}
+{"key": "ea2f3d9922303ce9d531f5f8", "text": "drizzle", "calls": [], "prompt_tokens": 309, "output_tokens": 3, "seconds": 14.317}
+{"key": "7185026688fa2033d334858d", "text": "2026-11-22", "calls": [], "prompt_tokens": 304, "output_tokens": 11, "seconds": 42.21}
+{"key": "93017a55d5caec468a6ab3ea", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 311, "output_tokens": 3, "seconds": 17.58}
+{"key": "7858536618970d15349826bb", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 368, "output_tokens": 3, "seconds": 36.87}
+{"key": "7cd458a37a7ae9d6ce3a8679", "text": "-5", "calls": [], "prompt_tokens": 532, "output_tokens": 3, "seconds": 12.279}
+{"key": "90f8164ff658bbe21e7975fc", "text": "4", "calls": [], "prompt_tokens": 662, "output_tokens": 2, "seconds": 33.646}
+{"key": "b87aba39885cba13996de2d4", "text": "drizzle", "calls": [], "prompt_tokens": 660, "output_tokens": 3, "seconds": 12.709}
+{"key": "4074230a488f8f0a131b250d", "text": "2026-11-22", "calls": [], "prompt_tokens": 655, "output_tokens": 11, "seconds": 38.084}
+{"key": "bfec4948f5a872c493686fbf", "text": "-5", "calls": [], "prompt_tokens": 662, "output_tokens": 3, "seconds": 11.422}
+{"key": "1c86a4f8135ca70573688890", "text": "9", "calls": [], "prompt_tokens": 661, "output_tokens": 2, "seconds": 20.836}
+{"key": "12420a9e69ccdbdccff826bc", "text": "overcast", "calls": [], "prompt_tokens": 659, "output_tokens": 3, "seconds": 12.595}
+{"key": "ce8c1affcef1b34425b4d980", "text": "2026-11-09", "calls": [], "prompt_tokens": 654, "output_tokens": 11, "seconds": 38.004}
+{"key": "105dcefb8ab3ffb27aff5cd3", "text": "3", "calls": [], "prompt_tokens": 661, "output_tokens": 2, "seconds": 13.175}
+{"key": "86106735d3a202dcf3361617", "text": "4", "calls": [], "prompt_tokens": 579, "output_tokens": 2, "seconds": 13.785}
+{"key": "88b940178118624dc1a00ebd", "text": "drizzle", "calls": [], "prompt_tokens": 577, "output_tokens": 3, "seconds": 9.67}
+{"key": "b63c33a8e27d8fb879bbf021", "text": "2026-11-22", "calls": [], "prompt_tokens": 572, "output_tokens": 11, "seconds": 8.669}
+{"key": "69a161e73ade7137c1dbf508", "text": "-5", "calls": [], "prompt_tokens": 579, "output_tokens": 3, "seconds": 37.575}
+{"key": "37ba597b745a1a4fa02a6de0", "text": "9", "calls": [], "prompt_tokens": 578, "output_tokens": 2, "seconds": 14.277}
+{"key": "220080256d5913133b6b36db", "text": "overcast", "calls": [], "prompt_tokens": 576, "output_tokens": 3, "seconds": 15.934}
+{"key": "d32f60ed3e70e5c4aade22c0", "text": "2026-11-09", "calls": [], "prompt_tokens": 571, "output_tokens": 11, "seconds": 49.328}
+{"key": "e2e7616805fc679b5523aeac", "text": "3", "calls": [], "prompt_tokens": 578, "output_tokens": 2, "seconds": 40.975}
+{"key": "73b10a2c64fb1e3b607775ad", "text": "4", "calls": [], "prompt_tokens": 415, "output_tokens": 2, "seconds": 41.592}
+{"key": "644c553060b78131a659e5f1", "text": "drizzle", "calls": [], "prompt_tokens": 413, "output_tokens": 3, "seconds": 18.505}
+{"key": "e3f3d70d8a3f397613cc8a75", "text": "2026-11-22", "calls": [], "prompt_tokens": 408, "output_tokens": 11, "seconds": 17.505}
+{"key": "caa28ce26a02257c0fbdcb71", "text": "4", "calls": [], "prompt_tokens": 415, "output_tokens": 2, "seconds": 9.172}
+{"key": "1b1422a15b9ab57ae472cce5", "text": "4", "calls": [], "prompt_tokens": 499, "output_tokens": 2, "seconds": 48.78}
+{"key": "a4cab4c58870197088e3a2e7", "text": "4", "calls": [], "prompt_tokens": 534, "output_tokens": 2, "seconds": 12.892}
+{"key": "168b11c1d2cb299bca787e7e", "text": "-5", "calls": [], "prompt_tokens": 544, "output_tokens": 3, "seconds": 11.631}
+{"key": "439adf8b2b135ae444e0e5df", "text": "4", "calls": [], "prompt_tokens": 544, "output_tokens": 2, "seconds": 48.971}
+{"key": "fa4e593acb978ed15ab6b71c", "text": "drizzle", "calls": [], "prompt_tokens": 542, "output_tokens": 3, "seconds": 17.519}
+{"key": "867c1ac1e0ff2f7866803689", "text": "2026-11-22", "calls": [], "prompt_tokens": 537, "output_tokens": 11, "seconds": 12.653}
+{"key": "670cb0c3a4bc61fcd609220c", "text": "9", "calls": [], "prompt_tokens": 543, "output_tokens": 2, "seconds": 26.846}
+{"key": "6012d4100359907b1b5d21bc", "text": "overcast", "calls": [], "prompt_tokens": 541, "output_tokens": 3, "seconds": 22.49}
+{"key": "ff4a9a5b2e2987441d3c6718", "text": "2026-11-09", "calls": [], "prompt_tokens": 536, "output_tokens": 11, "seconds": 19.716}
+{"key": "6006e650e3bb3e234e067f3c", "text": "3", "calls": [], "prompt_tokens": 543, "output_tokens": 2, "seconds": 12.197}
+{"key": "6eaf91ec76fdfb7437cb635a", "text": "-5", "calls": [], "prompt_tokens": 460, "output_tokens": 3, "seconds": 26.82}
+{"key": "c1d3be94fd9e9f075158990b", "text": "4", "calls": [], "prompt_tokens": 460, "output_tokens": 2, "seconds": 12.257}
+{"key": "82cf41f97680c372235fba0d", "text": "drizzle", "calls": [], "prompt_tokens": 458, "output_tokens": 3, "seconds": 26.774}
+{"key": "3babe425f44539c18f0f8e4d", "text": "2026-11-22", "calls": [], "prompt_tokens": 453, "output_tokens": 11, "seconds": 11.641}
+{"key": "c60d76a7f56b9cb82f8ff093", "text": "9", "calls": [], "prompt_tokens": 459, "output_tokens": 2, "seconds": 36.795}
+{"key": "4c5d80a600abe4c4d5caf0f0", "text": "overcast", "calls": [], "prompt_tokens": 457, "output_tokens": 3, "seconds": 17.023}
+{"key": "a302d66cd057c1974e1e4778", "text": "2026-11-09", "calls": [], "prompt_tokens": 452, "output_tokens": 11, "seconds": 38.535}
+{"key": "98e3b1660d348b9bfbaedfcf", "text": "3", "calls": [], "prompt_tokens": 459, "output_tokens": 2, "seconds": 11.82}
+{"key": "f46bda8cc3c6cb51520cc12f", "text": "-5", "calls": [], "prompt_tokens": 403, "output_tokens": 3, "seconds": 47.176}
+{"key": "4e3c9ea4778bafba8dee09d5", "text": "4", "calls": [], "prompt_tokens": 403, "output_tokens": 2, "seconds": 45.429}
+{"key": "cb22ca300493a2bf140321e7", "text": "drizzle", "calls": [], "prompt_tokens": 401, "output_tokens": 3, "seconds": 43.105}
+{"key": "ae968c2fe8a33260be52ee0c", "text": "2026-11-22", "calls": [], "prompt_tokens": 396, "output_tokens": 11, "seconds": 39.715}
+{"key": "68ec71aae587e2a3388f8657", "text": "9", "calls": [], "prompt_tokens": 401, "output_tokens": 2, "seconds": 32.518}
+{"key": "aea2082bdc45ffa3f4f958bc", "text": "overcast", "calls": [], "prompt_tokens": 399, "output_tokens": 3, "seconds": 10.742}
+{"key": "ab3596a5d6cc4dc1f293b4cb", "text": "2026-11-09", "calls": [], "prompt_tokens": 394, "output_tokens": 11, "seconds": 32.797}
+{"key": "9a8d2f2e75eb20d64dc039ae", "text": "3", "calls": [], "prompt_tokens": 401, "output_tokens": 2, "seconds": 11.846}
+{"key": "8e485b9fa33691f20c9a6b8e", "text": "OR805", "calls": [], "prompt_tokens": 1456, "output_tokens": 5, "seconds": 47.105}
+{"key": "f796014bcf846dbaf5e300b0", "text": "Skylark Air", "calls": [], "prompt_tokens": 1461, "output_tokens": 5, "seconds": 11.953}
+{"key": "20be3e237e7bead49f0512a8", "text": "06:19", "calls": [], "prompt_tokens": 1457, "output_tokens": 6, "seconds": 59.217}
+{"key": "027ffa9f909f7f5c7b8e613c", "text": "2", "calls": [], "prompt_tokens": 1457, "output_tokens": 2, "seconds": 13.905}
+{"key": "dc057ce5ad44cfff02e7dd7f", "text": "VT626", "calls": [], "prompt_tokens": 1444, "output_tokens": 5, "seconds": 44.812}
+{"key": "1f5d40e5b49f464195bf05e0", "text": "Vento", "calls": [], "prompt_tokens": 1449, "output_tokens": 3, "seconds": 44.059}
+{"key": "a338cfd279dbac102d566b61", "text": "1", "calls": [], "prompt_tokens": 1445, "output_tokens": 2, "seconds": 12.458}
+{"key": "40853d5ba6f7e130b72627cc", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 109, "output_tokens": 3, "seconds": 26.113}
+{"key": "21e25a209765ccef4174d3e0", "text": "OR", "calls": [], "prompt_tokens": 615, "output_tokens": 2, "seconds": 49.259}
+{"key": "2b35a97b66db21ed7d3faba1", "text": "OR0523", "calls": [], "prompt_tokens": 874, "output_tokens": 6, "seconds": 47.118}
+{"key": "3eaad8e195b3547ab0c139f8", "text": "OR805", "calls": [], "prompt_tokens": 1166, "output_tokens": 5, "seconds": 13.107}
+{"key": "ec32ecb652773af9bf305890", "text": "Skylark Air", "calls": [], "prompt_tokens": 1171, "output_tokens": 5, "seconds": 27.558}
+{"key": "a345b943f3ea413a21d60ae3", "text": "06:19", "calls": [], "prompt_tokens": 1167, "output_tokens": 6, "seconds": 28.516}
+{"key": "107e1119b8129aa687d3d8c5", "text": "2", "calls": [], "prompt_tokens": 1167, "output_tokens": 2, "seconds": 56.05}
+{"key": "ab767c76a831162ad7ec1ce9", "text": "Vento", "calls": [], "prompt_tokens": 1155, "output_tokens": 3, "seconds": 13.92}
+{"key": "9d2076fa9af34ae3f736a774", "text": "07:17", "calls": [], "prompt_tokens": 1151, "output_tokens": 6, "seconds": 51.052}
+{"key": "1cfb291b90e141dc8bb96ac1", "text": "1", "calls": [], "prompt_tokens": 1151, "output_tokens": 2, "seconds": 11.911}
+{"key": "3fd939f90b6fa999c3281417", "text": "OR805", "calls": [], "prompt_tokens": 978, "output_tokens": 5, "seconds": 28.906}
+{"key": "99065ed4d25447b16dbfd84b", "text": "Skylark Air", "calls": [], "prompt_tokens": 983, "output_tokens": 5, "seconds": 37.409}
+{"key": "507f60aab9de522bb5bf99d6", "text": "06:19", "calls": [], "prompt_tokens": 979, "output_tokens": 6, "seconds": 35.967}
+{"key": "a586a75d0da4d3f36693536d", "text": "2", "calls": [], "prompt_tokens": 979, "output_tokens": 2, "seconds": 11.872}
+{"key": "f968d6a1c0cd645a6ef1a735", "text": "Vento", "calls": [], "prompt_tokens": 974, "output_tokens": 3, "seconds": 34.721}
+{"key": "e513d0302ca7ef1c420b056a", "text": "07:17", "calls": [], "prompt_tokens": 970, "output_tokens": 6, "seconds": 12.471}
+{"key": "cf2a6d1537e09af819cda97e", "text": "1", "calls": [], "prompt_tokens": 970, "output_tokens": 2, "seconds": 34.403}
+{"key": "6d860c4cc7cbb1cb736863b9", "text": "OR805", "calls": [], "prompt_tokens": 914, "output_tokens": 5, "seconds": 35.291}
+{"key": "e92f83d7cf5a50bd62505b96", "text": "Skylark Air", "calls": [], "prompt_tokens": 919, "output_tokens": 5, "seconds": 33.914}
+{"key": "6051b9ed0fbf80b3ec94bca3", "text": "06:19", "calls": [], "prompt_tokens": 915, "output_tokens": 6, "seconds": 12.768}
+{"key": "bbd3daf5b273a21ed3e91f3a", "text": "2", "calls": [], "prompt_tokens": 915, "output_tokens": 2, "seconds": 32.233}
+{"key": "8b4657184ed4c91d461b78d1", "text": "Vento", "calls": [], "prompt_tokens": 910, "output_tokens": 3, "seconds": 11.384}
+{"key": "664bd66133093adc2fb28554", "text": "07:17", "calls": [], "prompt_tokens": 906, "output_tokens": 6, "seconds": 54.255}
+{"key": "6b61833193d1142b3b3f65a9", "text": "1", "calls": [], "prompt_tokens": 906, "output_tokens": 2, "seconds": 51.601}
+{"key": "d512e2e5887b734d6a640415", "text": "OR805", "calls": [], "prompt_tokens": 655, "output_tokens": 5, "seconds": 34.35}
+{"key": "8c32a7483a8a1226698a24ed", "text": "SK", "calls": [], "prompt_tokens": 660, "output_tokens": 2, "seconds": 34.531}
+{"key": "e9079f29d7e1f29d46254e2e", "text": "SK", "calls": [], "prompt_tokens": 758, "output_tokens": 2, "seconds": 51.012}
+{"key": "df8368c084afb7f6b7dd5ff5", "text": "Skylark Air", "calls": [], "prompt_tokens": 833, "output_tokens": 5, "seconds": 45.882}
+{"key": "7047a6971f8bd283b8669a34", "text": "OR805", "calls": [], "prompt_tokens": 828, "output_tokens": 5, "seconds": 38.786}
+{"key": "532f5d663f5ffdb3dfe29bb5", "text": "06:19", "calls": [], "prompt_tokens": 829, "output_tokens": 6, "seconds": 44.032}
+{"key": "b3957a8422baf762369fb16a", "text": "2", "calls": [], "prompt_tokens": 829, "output_tokens": 2, "seconds": 1.557}
+{"key": "711370fecf4f6e717ee68de1", "text": "Vento", "calls": [], "prompt_tokens": 827, "output_tokens": 3, "seconds": 1.583}
+{"key": "1a27c915b266b679f226cd94", "text": "07:17", "calls": [], "prompt_tokens": 823, "output_tokens": 6, "seconds": 1.745}
+{"key": "8013cc28bb6b67be53cbd000", "text": "1", "calls": [], "prompt_tokens": 823, "output_tokens": 2, "seconds": 1.527}
+{"key": "ae7f024ab4c6816e0062e39e", "text": "Skylark Air", "calls": [], "prompt_tokens": 788, "output_tokens": 5, "seconds": 1.313}
+{"key": "29de309b009d0b5af7efb8cf", "text": "OR805", "calls": [], "prompt_tokens": 783, "output_tokens": 5, "seconds": 1.273}
+{"key": "7102f7d4c6788e8239f23894", "text": "06:19", "calls": [], "prompt_tokens": 784, "output_tokens": 6, "seconds": 43.535}
+{"key": "a503d098073ecb491bacccda", "text": "2", "calls": [], "prompt_tokens": 784, "output_tokens": 2, "seconds": 28.774}
+{"key": "a53856871471fb24c566d9ca", "text": "Vento", "calls": [], "prompt_tokens": 783, "output_tokens": 3, "seconds": 38.7}
+{"key": "bbbd1756adb2e1ff9391f93e", "text": "07:17", "calls": [], "prompt_tokens": 779, "output_tokens": 6, "seconds": 32.944}
+{"key": "a8f54643667902bcb6fe5541", "text": "1", "calls": [], "prompt_tokens": 779, "output_tokens": 2, "seconds": 15.532}
+{"key": "45b91f282fdf7a8db37d507c", "text": "Skylark Air", "calls": [], "prompt_tokens": 690, "output_tokens": 5, "seconds": 17.312}
+{"key": "41bf586e8b305ac1409ed330", "text": "OR805", "calls": [], "prompt_tokens": 685, "output_tokens": 5, "seconds": 49.412}
+{"key": "bfc1189867edfcd97594fa56", "text": "06:19", "calls": [], "prompt_tokens": 686, "output_tokens": 6, "seconds": 20.201}
+{"key": "6c7a57e4be98ec7397556a4c", "text": "2", "calls": [], "prompt_tokens": 686, "output_tokens": 2, "seconds": 9.476}
+{"key": "f62fb48fabd817c939fdce8b", "text": "Vento", "calls": [], "prompt_tokens": 685, "output_tokens": 3, "seconds": 14.653}
+{"key": "65b84d792c637b75b74f2404", "text": "07:17", "calls": [], "prompt_tokens": 681, "output_tokens": 6, "seconds": 27.232}
+{"key": "b7a2d2963f51b05abdf646e8", "text": "1", "calls": [], "prompt_tokens": 681, "output_tokens": 2, "seconds": 17.054}
+{"key": "45787297bea610f9e24dfe04", "text": "Skylark Air", "calls": [], "prompt_tokens": 201, "output_tokens": 5, "seconds": 37.418}
+{"key": "90b2df601b94d7401e92f4de", "text": "NA374", "calls": [], "prompt_tokens": 196, "output_tokens": 5, "seconds": 16.366}
+{"key": "3644206163b73ad5ca43f1f3", "text": "OR805", "calls": [], "prompt_tokens": 445, "output_tokens": 5, "seconds": 34.222}
+{"key": "3bb0f0a8a8017c86f6e1d342", "text": "Skylark Air", "calls": [], "prompt_tokens": 450, "output_tokens": 5, "seconds": 17.235}
+{"key": "c1fd409d4f76fc52da4cae97", "text": "14:30", "calls": [], "prompt_tokens": 446, "output_tokens": 6, "seconds": 38.139}
+{"key": "607245ffaa2e8ad703002e17", "text": "14:30", "calls": [], "prompt_tokens": 586, "output_tokens": 6, "seconds": 57.526}
+{"key": "aabb4c33bf0503102e644e90", "text": "09:54", "calls": [], "prompt_tokens": 646, "output_tokens": 6, "seconds": 38.33}
+{"key": "1d36e8f58875dec3eb698f82", "text": "06:19", "calls": [], "prompt_tokens": 626, "output_tokens": 6, "seconds": 44.469}
+{"key": "ddcae04e49877d75fe5d5dd5", "text": "OR805", "calls": [], "prompt_tokens": 625, "output_tokens": 5, "seconds": 38.062}
+{"key": "1496cfdb7d868fff3d8391e7", "text": "Skylark Air", "calls": [], "prompt_tokens": 630, "output_tokens": 5, "seconds": 13.631}
+{"key": "bdd2563b1530d27e37acf37e", "text": "2", "calls": [], "prompt_tokens": 626, "output_tokens": 2, "seconds": 17.566}
+{"key": "d701d829f7c4e302ea3770ec", "text": "Vento", "calls": [], "prompt_tokens": 625, "output_tokens": 3, "seconds": 37.052}
+{"key": "6de227c8821d2967f8392373", "text": "07:17", "calls": [], "prompt_tokens": 621, "output_tokens": 6, "seconds": 15.43}
+{"key": "d061d4a527423eee827b6685", "text": "1", "calls": [], "prompt_tokens": 621, "output_tokens": 2, "seconds": 64.347}
+{"key": "b9c42c01816b55a76ecba4d1", "text": "06:19", "calls": [], "prompt_tokens": 496, "output_tokens": 6, "seconds": 19.502}
+{"key": "3b306b888117bd5a26ac8b4e", "text": "OR805", "calls": [], "prompt_tokens": 495, "output_tokens": 5, "seconds": 78.951}
+{"key": "36af00c8c5bfe2d7b5967a0d", "text": "Skylark Air", "calls": [], "prompt_tokens": 500, "output_tokens": 5, "seconds": 44.807}
+{"key": "7e3e6487a90c6c1495f24b34", "text": "2", "calls": [], "prompt_tokens": 496, "output_tokens": 2, "seconds": 43.274}
+{"key": "7c8929d4d07251d39915b1f3", "text": "Vento", "calls": [], "prompt_tokens": 495, "output_tokens": 3, "seconds": 69.595}
+{"key": "5cdb0ca22fab87465b25bb5a", "text": "07:17", "calls": [], "prompt_tokens": 491, "output_tokens": 6, "seconds": 33.642}
+{"key": "8536f44a1b771a2b69ab8a8d", "text": "1", "calls": [], "prompt_tokens": 491, "output_tokens": 2, "seconds": 33.439}
+{"key": "9f43f917569f17d4ce8aa89f", "text": "06:19", "calls": [], "prompt_tokens": 247, "output_tokens": 6, "seconds": 32.128}
+{"key": "37a033c35f7ccf61a9882e8d", "text": "NA374", "calls": [], "prompt_tokens": 246, "output_tokens": 5, "seconds": 19.336}
+{"key": "22348e474457dc2bb05ff087", "text": "OR805", "calls": [], "prompt_tokens": 345, "output_tokens": 5, "seconds": 45.246}
+{"key": "a571be040893053e26c4fb3f", "text": "06:19", "calls": [], "prompt_tokens": 346, "output_tokens": 6, "seconds": 57.905}
+{"key": "a4540d625e8097c16cde9cf0", "text": "Skylark Air", "calls": [], "prompt_tokens": 350, "output_tokens": 5, "seconds": 44.174}
+{"key": "bc9add3cd612335b76cbbe3f", "text": "2", "calls": [], "prompt_tokens": 346, "output_tokens": 2, "seconds": 78.506}
+{"key": "f43dd5a4529d2575b7e8447e", "text": "Vento", "calls": [], "prompt_tokens": 350, "output_tokens": 3, "seconds": 10.493}
+{"key": "d601f7720d5f263e28b68bdb", "text": "07:17", "calls": [], "prompt_tokens": 346, "output_tokens": 6, "seconds": 26.911}
+{"key": "60d38d21f32305ad7e342dcb", "text": "1", "calls": [], "prompt_tokens": 346, "output_tokens": 2, "seconds": 49.074}
+{"key": "4577ff9322dca39c2bfedf23", "text": "VT915", "calls": [], "prompt_tokens": 271, "output_tokens": 5, "seconds": 72.038}
+{"key": "bec9544494fd246861f53c73", "text": "VT915", "calls": [], "prompt_tokens": 315, "output_tokens": 5, "seconds": 12.765}
+{"key": "924e6c17c455dfe83186532c", "text": "OR805", "calls": [], "prompt_tokens": 315, "output_tokens": 5, "seconds": 25.815}
+{"key": "5c84cf2ccc0209d02d8442ab", "text": "06:19", "calls": [], "prompt_tokens": 316, "output_tokens": 6, "seconds": 27.049}
+{"key": "1b3ddbc39d00cfac67388639", "text": "Skylark Air", "calls": [], "prompt_tokens": 320, "output_tokens": 5, "seconds": 53.843}
+{"key": "ddd220ec125916690cd041dd", "text": "2", "calls": [], "prompt_tokens": 316, "output_tokens": 2, "seconds": 49.898}
+{"key": "4d34b1b8c4a897d6ab88c369", "text": "Vento", "calls": [], "prompt_tokens": 320, "output_tokens": 3, "seconds": 27.62}
+{"key": "8c83c3676e22bc5fe2502559", "text": "07:17", "calls": [], "prompt_tokens": 316, "output_tokens": 6, "seconds": 36.203}
+{"key": "bfea0e87d0afe1271283568c", "text": "1", "calls": [], "prompt_tokens": 316, "output_tokens": 2, "seconds": 34.306}
+{"key": "8a06891182df993b29040b8d", "text": "OR805", "calls": [], "prompt_tokens": 286, "output_tokens": 5, "seconds": 16.243}
+{"key": "4a642d7133bfe54402941812", "text": "06:19", "calls": [], "prompt_tokens": 287, "output_tokens": 6, "seconds": 33.502}
+{"key": "7405ebd32ac03ffb714161e4", "text": "Skylark Air", "calls": [], "prompt_tokens": 291, "output_tokens": 5, "seconds": 20.131}
+{"key": "6726c6519b9699335e51e058", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 287, "output_tokens": 3, "seconds": 34.174}
+{"key": "1424b37d349648733976ef92", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 296, "output_tokens": 3, "seconds": 34.004}
+{"key": "3ccb7208aebd25ecd34c8bc6", "text": "2", "calls": [], "prompt_tokens": 307, "output_tokens": 2, "seconds": 32.766}
+{"key": "c87d168e8539955d2fae0c56", "text": "OR805", "calls": [], "prompt_tokens": 306, "output_tokens": 5, "seconds": 10.331}
+{"key": "cdbc91f59a00224d01059c5a", "text": "06:19", "calls": [], "prompt_tokens": 307, "output_tokens": 6, "seconds": 31.256}
+{"key": "634c1ee0a79975ad1add9916", "text": "Skylark Air", "calls": [], "prompt_tokens": 311, "output_tokens": 5, "seconds": 9.643}
+{"key": "9b6d523a3424ba3bd2f29f6a", "text": "Vento", "calls": [], "prompt_tokens": 311, "output_tokens": 3, "seconds": 53.269}
+{"key": "3ee3da6f23d1a415ad06d823", "text": "07:17", "calls": [], "prompt_tokens": 307, "output_tokens": 6, "seconds": 50.302}
+{"key": "2b1150f53270473c74149750", "text": "1", "calls": [], "prompt_tokens": 307, "output_tokens": 2, "seconds": 33.517}
