@@ -4,7 +4,7 @@ import pytest
 
 from toolshake.evaluate import generic_trim, run_mode, static_lock, summarise, wilson
 from toolshake.lock import Lock
-from toolshake.model import CachedModel, CacheMiss, OpenAIModel
+from toolshake.model import CachedModel, CacheMiss, OpenAIModel, Reply
 from toolshake.search import shake_tool
 from toolshake.shaker import Shaker
 
@@ -14,6 +14,21 @@ def test_search_keeps_exactly_the_needed_fields(fake, cases):
     kept = set(rule.seen) - set(rule.drop)
     assert kept == {"/items/*/id", "/items/*/title", "/items/*/user/login"}
     assert stats.calls == fake.calls
+
+
+def test_cheapest_carrier_of_the_same_information_survives(cases):
+    """Regression: the first version kept a long URL because it contained the login."""
+    for item in cases[1].response["items"]:
+        item["user"]["url"] = f"https://api.example.com/users/{item['user']['login']}/repos"
+
+    class Reader:
+        name = "reader"
+
+        def chat(self, messages, tools):
+            return Reply("bob" if "bob" in messages[-1]["content"] else "NOT AVAILABLE")
+
+    rule, _ = shake_tool(Reader(), cases[1:])
+    assert set(rule.seen) - set(rule.drop) == {"/items/*/user/login"}
 
 
 def test_search_skips_cases_that_fail_anyway(fake, cases):

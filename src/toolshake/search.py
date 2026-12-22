@@ -1,4 +1,8 @@
-"""Find droppable fields by group testing: drop many at once, bisect when a case breaks."""
+"""Find droppable fields by group testing: drop many at once, bisect when a case breaks.
+
+Fields are tried from most to least expensive. When two fields carry the same information
+(a login, and a URL that contains the login), the expensive one goes and the cheap one stays.
+"""
 
 from __future__ import annotations
 
@@ -8,9 +12,18 @@ from dataclasses import dataclass, field
 from .agent import run_case
 from .lock import ToolRule
 from .model import Model
-from .paths import leaf_paths, project, prunable
+from .paths import leaf_paths, leaves, project, prunable
 from .shaker import compact
 from .suite import Case
+
+
+def by_cost(cases: list[Case], seen: list[str]) -> list[str]:
+    """Fields sorted by the characters they use across all payloads, largest first."""
+    cost = dict.fromkeys(seen, 0)
+    for case in cases:
+        for path, value in leaves(case.response):
+            cost[path] += len(path.rpartition("/")[2]) + len(compact(value))
+    return sorted(seen, key=lambda path: -cost[path])
 
 
 @dataclass
@@ -69,7 +82,7 @@ def shake_tool(
         attempt(group[:middle])
         attempt(group[middle:])
 
-    attempt(seen)
+    attempt(by_cost(cases, seen))
     prune = prunable(seen, dropped)
     before = sum(len(compact(c.response)) for c in cases)
     after = sum(len(compact(project(c.response, dropped, prune))) for c in cases)
