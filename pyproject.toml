@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "toolshake"
+version = "0.1.0"
+description = "Tree-shaking for LLM tool outputs: measure which JSON fields your agent needs, drop the rest."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "ilia1309" }]
+keywords = ["llm", "agents", "mcp", "evaluation", "tokens"]
+dependencies = []
+
+[project.scripts]
+toolshake = "toolshake.cli:main"
+
+[project.urls]
+Repository = "https://github.com/ilia1309/toolshake"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8", "mcp>=1.10"]
+
+[tool.ruff]
+line-length = 100
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
