@@ -8,4 +8,6 @@
    question. Baselines: full output, a generic heuristic, and a static value match.
 6. Record all model answers, so anyone can recompute the numbers without a GPU.
 
+Later change: a `dev` split was added to tune the omission note without touching the test data.
+
 Not in scope: free-text outputs, HTTP transport, choosing tools.

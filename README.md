@@ -5,7 +5,16 @@
 **Tree-shaking for LLM tool outputs.** toolshake measures which JSON fields your agent
 needs, writes them to a lock file, and removes the rest before they reach the model.
 
-@@HEADLINE@@
+On held-out data with an 8B local model:
+
+- **Questions of a kind the search has seen:** 47 of 48 correct with **82% fewer prompt tokens**
+  (full output: 48 of 48).
+- **New kinds of question:** 0 of 36 from the trimmed data alone. With the expand tool the agent
+  gets 36 of 36, but then it saves no tokens (1% more than full output).
+
+**Use it when** you can list the kinds of question your agent gets, such as a fixed workflow.
+**Do not use it when** you cannot, such as an open-ended assistant. A simple heuristic that
+strips links and ids saved 18% here without losing a single answer, and is the safer choice.
 
 ## The problem
 
@@ -57,8 +66,10 @@ uv sync
 See which fields cost the most:
 
 ```bash
-uv run toolshake inspect benchmarks/payloads/list_issues-5.json
+uv run toolshake inspect benchmarks/payloads/list_issues-5.json --top 8
 ```
+
+![Output of toolshake inspect](docs/img/inspect.svg)
 
 Run a demo MCP server directly and through the proxy:
 
@@ -98,7 +109,49 @@ Put the proxy in front of your server in the MCP client's configuration:
 | `drift` | List fields the lock has never seen |
 | `proxy` | Run an MCP server behind the lock |
 
-@@RESULTS@@
+## Results
+
+| Method | Known kinds: correct | Tokens saved | New kinds: correct | Tokens saved |
+|---|---|---|---|---|
+| Full output | 48/48 | 0% | 36/36 | 0% |
+| Simple heuristic: remove links, opaque ids, empty values | 48/48 | 18% | 36/36 | 18% |
+| Static match: keep fields whose value appears in a training question or answer | 44/48 | 80% | 0/36 | 80% |
+| **toolshake, trimmed data only** | 47/48 | 82% | 0/36 | 82% |
+| **toolshake with the expand tool** | 44/48 | 35% | 36/36 | -1% |
+
+Model: Qwen3-VL 8B Instruct (4-bit, Ollama), temperature 0. "Tokens saved" is prompt tokens
+compared with full output, including the omission note and all expand calls.
+
+**Setup.** Four tools (issues, orders, weather, flights) return synthetic data shaped like common
+APIs. The search used 32 questions on 8 payloads. The held-out test has 84 questions on 12 other
+payloads. Expected answers are computed by code, not by a model. The search needed 521 model
+calls and kept 21 of 146 fields.
+
+**What went wrong**
+
+- With trimmed data only, 13 of the 36 new kinds of question got a confident wrong answer
+  instead of "not available". Asked for the assignee, for example, the model can name the author.
+- With the expand tool, 4 of 48 known questions broke. In three of them the model gave an order
+  total that was about one shipping fee too high.
+- For flights, the search kept `price/base` and dropped the final price, because both rank the
+  offers in the same order in the training data. Review the lock file before you use it.
+
+**Two rounds.** In a first round, on other payloads, the expand tool recovered only 20 of 36 new
+kinds of question. In 12 of the 16 failures the model wrote the call as text instead of making it.
+I then compared three wordings of the note on separate tuning questions and tested the best one
+on new payloads. The new wording also has a cost: on known kinds, savings with the expand tool
+fell from 60% to 35% and correct answers from 48 to 44 of 48. The round 1 report is
+[in the git history](https://github.com/ilia1309/toolshake/blob/8583a55/benchmarks/results.json).
+
+With 48 and 36 questions the uncertainty is large: 47 of 48 has a 95% interval of 89% to 100%.
+[results.json](benchmarks/results.json) has all intervals and every wrong answer.
+
+**Check the numbers yourself.** All model answers are recorded, so this needs no model. CI runs
+it on every push:
+
+```bash
+./benchmarks/reproduce.sh
+```
 
 ## What is different from existing tools
 
@@ -116,10 +169,10 @@ failing groups comes from [delta debugging](https://arxiv.org/pdf/cs/0012009).
 
 ## Limitations
 
-- **It only protects what you test.** Fields that no case needs are dropped. `new_kind` above
-  shows what happens then.
+- **It only protects what you test.** Fields that no case needs are dropped. The "new
+  kinds" columns above show what happens then.
 - The benchmark is small and uses synthetic data shaped like common APIs. It covers one
-  8B model and one tool call per question. Longer agent runs are not measured.
+  8B model and one data tool call per question. Longer agent runs are not measured.
 - Only JSON results are shaken. Plain text passes through unchanged.
 - The search assumes a mostly stable model. Use `--repeats` if answers vary.
 - The proxy supports stdio servers, not HTTP. For tools in the lock it removes

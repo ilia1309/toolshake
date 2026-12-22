@@ -15,9 +15,9 @@
      "abstained": 0,
      "broke": 0,
      "fixed": 0,
-     "prompt_tokens": 1772,
+     "prompt_tokens": 1771,
      "tokens_saved": 0.0,
-     "seconds": 12.3,
+     "seconds": 3.29,
      "expands": 0
     },
     {
@@ -33,92 +33,107 @@
      "broke": 0,
      "fixed": 0,
      "prompt_tokens": 1447,
-     "tokens_saved": 0.184,
-     "seconds": 10.55,
+     "tokens_saved": 0.183,
+     "seconds": 2.68,
      "expands": 0
     },
     {
      "mode": "static",
      "cases": 48,
-     "correct": 42,
+     "correct": 44,
      "ci95": [
-      0.753,
-      0.941
+      0.804,
+      0.967
      ],
-     "wrong": 3,
+     "wrong": 1,
      "abstained": 3,
-     "broke": 6,
+     "broke": 4,
      "fixed": 0,
-     "prompt_tokens": 361,
-     "tokens_saved": 0.796,
-     "seconds": 5.66,
+     "prompt_tokens": 360,
+     "tokens_saved": 0.797,
+     "seconds": 0.71,
      "expands": 0
     },
     {
      "mode": "shaken",
      "cases": 48,
-     "correct": 48,
+     "correct": 47,
      "ci95": [
-      0.926,
-      1.0
+      0.891,
+      0.996
      ],
-     "wrong": 0,
+     "wrong": 1,
      "abstained": 0,
-     "broke": 0,
+     "broke": 1,
      "fixed": 0,
-     "prompt_tokens": 323,
+     "prompt_tokens": 322,
      "tokens_saved": 0.818,
-     "seconds": 0.62,
+     "seconds": 0.56,
      "expands": 0
     },
     {
      "mode": "shaken+expand",
      "cases": 48,
-     "correct": 48,
+     "correct": 44,
      "ci95": [
-      0.926,
-      1.0
+      0.804,
+      0.967
      ],
-     "wrong": 0,
+     "wrong": 4,
      "abstained": 0,
-     "broke": 0,
+     "broke": 4,
      "fixed": 0,
-     "prompt_tokens": 702,
-     "tokens_saved": 0.604,
-     "seconds": 1.17,
-     "expands": 2
+     "prompt_tokens": 1148,
+     "tokens_saved": 0.352,
+     "seconds": 2.73,
+     "expands": 20
     }
    ],
    "failures": [
     {
      "mode": "static",
-     "case": "list_orders-2-total",
+     "case": "list_orders-5-total",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "list_orders-3-total",
+     "case": "list_orders-6-total",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "list_orders-4-total",
+     "case": "list_orders-7-total",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "search_flights-2-cheapest",
-     "answer": "VT778"
+     "case": "search_flights-5-cheapest",
+     "answer": "SK722"
     },
     {
-     "mode": "static",
-     "case": "search_flights-3-cheapest",
-     "answer": "SK475"
+     "mode": "shaken",
+     "case": "search_flights-5-cheapest",
+     "answer": "OR867"
     },
     {
-     "mode": "static",
-     "case": "search_flights-4-cheapest",
-     "answer": "NA608"
+     "mode": "shaken+expand",
+     "case": "list_orders-5-total",
+     "answer": "690.00"
+    },
+    {
+     "mode": "shaken+expand",
+     "case": "list_orders-6-total",
+     "answer": "1494.80"
+    },
+    {
+     "mode": "shaken+expand",
+     "case": "list_orders-7-total",
+     "answer": "347.10"
+    },
+    {
+     "mode": "shaken+expand",
+     "case": "search_flights-5-cheapest",
+     "answer": "OR867"
     }
    ]
   },
@@ -136,9 +151,9 @@
      "abstained": 0,
      "broke": 0,
      "fixed": 0,
-     "prompt_tokens": 1774,
+     "prompt_tokens": 1773,
      "tokens_saved": 0.0,
-     "seconds": 3.23,
+     "seconds": 3.26,
      "expands": 0
     },
     {
@@ -155,7 +170,7 @@
      "fixed": 0,
      "prompt_tokens": 1448,
      "tokens_saved": 0.183,
-     "seconds": 2.64,
+     "seconds": 2.67,
      "expands": 0
     },
     {
@@ -166,12 +181,12 @@
       0.0,
       0.096
      ],
-     "wrong": 11,
-     "abstained": 25,
+     "wrong": 12,
+     "abstained": 24,
      "broke": 36,
      "fixed": 0,
-     "prompt_tokens": 363,
-     "tokens_saved": 0.795,
+     "prompt_tokens": 362,
+     "tokens_saved": 0.796,
      "seconds": 0.67,
      "expands": 0
     },
@@ -183,473 +198,393 @@
       0.0,
       0.096
      ],
-     "wrong": 12,
-     "abstained": 24,
+     "wrong": 13,
+     "abstained": 23,
      "broke": 36,
      "fixed": 0,
-     "prompt_tokens": 325,
+     "prompt_tokens": 324,
      "tokens_saved": 0.817,
-     "seconds": 0.53,
+     "seconds": 0.56,
      "expands": 0
     },
     {
      "mode": "shaken+expand",
      "cases": 36,
-     "correct": 20,
+     "correct": 36,
      "ci95": [
-      0.396,
-      0.705
+      0.904,
+      1.0
      ],
-     "wrong": 16,
+     "wrong": 0,
      "abstained": 0,
-     "broke": 16,
+     "broke": 0,
      "fixed": 0,
-     "prompt_tokens": 1230,
-     "tokens_saved": 0.307,
-     "seconds": 2.9,
-     "expands": 20
+     "prompt_tokens": 1794,
+     "tokens_saved": -0.012,
+     "seconds": 3.7,
+     "expands": 36
     }
    ],
    "failures": [
     {
      "mode": "static",
-     "case": "list_issues-2-assignee",
-     "answer": "yuki-ortega"
+     "case": "list_issues-5-assignee",
+     "answer": "petra-ueda"
     },
     {
      "mode": "static",
-     "case": "list_issues-2-milestone",
-     "answer": "Wrong total when saving a draft"
+     "case": "list_issues-5-milestone",
+     "answer": "Wrong total when pasting an image"
     },
     {
      "mode": "static",
-     "case": "list_issues-2-reactions",
+     "case": "list_issues-5-reactions",
+     "answer": "3"
+    },
+    {
+     "mode": "static",
+     "case": "list_issues-6-assignee",
+     "answer": "odile-marsh"
+    },
+    {
+     "mode": "static",
+     "case": "list_issues-6-milestone",
+     "answer": "Slow response when logging in twice"
+    },
+    {
+     "mode": "static",
+     "case": "list_issues-6-reactions",
      "answer": "0"
     },
     {
      "mode": "static",
-     "case": "list_issues-3-assignee",
-     "answer": "ravi-marsh"
+     "case": "list_issues-7-assignee",
+     "answer": "ravi-ortega"
     },
     {
      "mode": "static",
-     "case": "list_issues-3-milestone",
-     "answer": "Blank page when rotating the phone"
+     "case": "list_issues-7-milestone",
+     "answer": "Slow response when searching with umlauts"
     },
     {
      "mode": "static",
-     "case": "list_issues-3-reactions",
-     "answer": "7"
+     "case": "list_issues-7-reactions",
+     "answer": "6"
     },
     {
      "mode": "static",
-     "case": "list_issues-4-assignee",
-     "answer": "jonas-okafor"
-    },
-    {
-     "mode": "static",
-     "case": "list_issues-4-milestone",
-     "answer": "Typo shown when exporting to CSV"
-    },
-    {
-     "mode": "static",
-     "case": "list_issues-4-reactions",
-     "answer": "0"
-    },
-    {
-     "mode": "static",
-     "case": "list_orders-2-city",
+     "case": "list_orders-5-city",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "list_orders-2-discount",
+     "case": "list_orders-5-discount",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "list_orders-2-customer",
+     "case": "list_orders-5-customer",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "list_orders-3-city",
+     "case": "list_orders-6-city",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "list_orders-3-discount",
+     "case": "list_orders-6-discount",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "list_orders-3-customer",
+     "case": "list_orders-6-customer",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "list_orders-4-city",
+     "case": "list_orders-7-city",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "list_orders-4-discount",
+     "case": "list_orders-7-discount",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "list_orders-4-customer",
+     "case": "list_orders-7-customer",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "get_forecast-2-gust",
+     "case": "get_forecast-5-gust",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "get_forecast-2-sunrise",
+     "case": "get_forecast-5-sunrise",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "get_forecast-2-humidity",
+     "case": "get_forecast-5-humidity",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "get_forecast-3-gust",
+     "case": "get_forecast-6-gust",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "get_forecast-3-sunrise",
+     "case": "get_forecast-6-sunrise",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "get_forecast-3-humidity",
+     "case": "get_forecast-6-humidity",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "get_forecast-4-gust",
+     "case": "get_forecast-7-gust",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "get_forecast-4-sunrise",
+     "case": "get_forecast-7-sunrise",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "get_forecast-4-humidity",
+     "case": "get_forecast-7-humidity",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "search_flights-2-aircraft",
-     "answer": "NOT AVAILABLE"
-    },
-    {
-     "mode": "static",
-     "case": "search_flights-2-bag",
-     "answer": "NOT AVAILABLE"
-    },
-    {
-     "mode": "static",
-     "case": "search_flights-2-co2",
-     "answer": "NOT AVAILABLE"
-    },
-    {
-     "mode": "static",
-     "case": "search_flights-3-aircraft",
-     "answer": "Orbit Jet"
-    },
-    {
-     "mode": "static",
-     "case": "search_flights-3-bag",
-     "answer": "NOT AVAILABLE"
-    },
-    {
-     "mode": "static",
-     "case": "search_flights-3-co2",
-     "answer": "NOT AVAILABLE"
-    },
-    {
-     "mode": "static",
-     "case": "search_flights-4-aircraft",
+     "case": "search_flights-5-aircraft",
      "answer": "Vento"
     },
     {
      "mode": "static",
-     "case": "search_flights-4-bag",
+     "case": "search_flights-5-bag",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "static",
-     "case": "search_flights-4-co2",
+     "case": "search_flights-5-co2",
+     "answer": "NOT AVAILABLE"
+    },
+    {
+     "mode": "static",
+     "case": "search_flights-6-aircraft",
+     "answer": "Vento"
+    },
+    {
+     "mode": "static",
+     "case": "search_flights-6-bag",
+     "answer": "NOT AVAILABLE"
+    },
+    {
+     "mode": "static",
+     "case": "search_flights-6-co2",
+     "answer": "NOT AVAILABLE"
+    },
+    {
+     "mode": "static",
+     "case": "search_flights-7-aircraft",
+     "answer": "Blue Lantern"
+    },
+    {
+     "mode": "static",
+     "case": "search_flights-7-bag",
+     "answer": "NOT AVAILABLE"
+    },
+    {
+     "mode": "static",
+     "case": "search_flights-7-co2",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "list_issues-2-assignee",
-     "answer": "yuki-ortega"
+     "case": "list_issues-5-assignee",
+     "answer": "petra-ueda"
     },
     {
      "mode": "shaken",
-     "case": "list_issues-2-milestone",
-     "answer": "Wrong total when saving a draft"
+     "case": "list_issues-5-milestone",
+     "answer": "Wrong total when pasting an image"
     },
     {
      "mode": "shaken",
-     "case": "list_issues-2-reactions",
-     "answer": "22"
+     "case": "list_issues-5-reactions",
+     "answer": "17"
     },
     {
      "mode": "shaken",
-     "case": "list_issues-3-assignee",
-     "answer": "ravi-marsh"
+     "case": "list_issues-6-assignee",
+     "answer": "odile-marsh"
     },
     {
      "mode": "shaken",
-     "case": "list_issues-3-milestone",
-     "answer": "Blank page when rotating the phone"
+     "case": "list_issues-6-milestone",
+     "answer": "Slow response when logging in twice"
     },
     {
      "mode": "shaken",
-     "case": "list_issues-3-reactions",
-     "answer": "7"
+     "case": "list_issues-6-reactions",
+     "answer": "2"
     },
     {
      "mode": "shaken",
-     "case": "list_issues-4-assignee",
-     "answer": "jonas-okafor"
+     "case": "list_issues-7-assignee",
+     "answer": "ravi-ortega"
     },
     {
      "mode": "shaken",
-     "case": "list_issues-4-milestone",
-     "answer": "Typo shown when exporting to CSV"
+     "case": "list_issues-7-milestone",
+     "answer": "Slow response when searching with umlauts"
     },
     {
      "mode": "shaken",
-     "case": "list_issues-4-reactions",
-     "answer": "13"
+     "case": "list_issues-7-reactions",
+     "answer": "17"
     },
     {
      "mode": "shaken",
-     "case": "list_orders-2-city",
+     "case": "list_orders-5-city",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "list_orders-2-discount",
+     "case": "list_orders-5-discount",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "list_orders-2-customer",
+     "case": "list_orders-5-customer",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "list_orders-3-city",
+     "case": "list_orders-6-city",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "list_orders-3-discount",
+     "case": "list_orders-6-discount",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "list_orders-3-customer",
+     "case": "list_orders-6-customer",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "list_orders-4-city",
+     "case": "list_orders-7-city",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "list_orders-4-discount",
+     "case": "list_orders-7-discount",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "list_orders-4-customer",
+     "case": "list_orders-7-customer",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "get_forecast-2-gust",
+     "case": "get_forecast-5-gust",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "get_forecast-2-sunrise",
+     "case": "get_forecast-5-sunrise",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "get_forecast-2-humidity",
+     "case": "get_forecast-5-humidity",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "get_forecast-3-gust",
+     "case": "get_forecast-6-gust",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "get_forecast-3-sunrise",
+     "case": "get_forecast-6-sunrise",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "get_forecast-3-humidity",
+     "case": "get_forecast-6-humidity",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "get_forecast-4-gust",
+     "case": "get_forecast-7-gust",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "get_forecast-4-sunrise",
+     "case": "get_forecast-7-sunrise",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "get_forecast-4-humidity",
+     "case": "get_forecast-7-humidity",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "search_flights-2-aircraft",
-     "answer": "NOT AVAILABLE"
-    },
-    {
-     "mode": "shaken",
-     "case": "search_flights-2-bag",
-     "answer": "NOT AVAILABLE"
-    },
-    {
-     "mode": "shaken",
-     "case": "search_flights-2-co2",
-     "answer": "NOT AVAILABLE"
-    },
-    {
-     "mode": "shaken",
-     "case": "search_flights-3-aircraft",
-     "answer": "Orbit Jet"
-    },
-    {
-     "mode": "shaken",
-     "case": "search_flights-3-bag",
-     "answer": "NOT AVAILABLE"
-    },
-    {
-     "mode": "shaken",
-     "case": "search_flights-3-co2",
-     "answer": "NOT AVAILABLE"
-    },
-    {
-     "mode": "shaken",
-     "case": "search_flights-4-aircraft",
+     "case": "search_flights-5-aircraft",
      "answer": "Vento"
     },
     {
      "mode": "shaken",
-     "case": "search_flights-4-bag",
+     "case": "search_flights-5-bag",
      "answer": "NOT AVAILABLE"
     },
     {
      "mode": "shaken",
-     "case": "search_flights-4-co2",
-     "answer": "1.5, 2.0, 2.5, 3.0, 3.5"
+     "case": "search_flights-5-co2",
+     "answer": "NOT AVAILABLE"
     },
     {
-     "mode": "shaken+expand",
-     "case": "list_issues-2-assignee",
-     "answer": "yuki-ortega"
+     "mode": "shaken",
+     "case": "search_flights-6-aircraft",
+     "answer": "Vento"
     },
     {
-     "mode": "shaken+expand",
-     "case": "list_issues-3-assignee",
-     "answer": "ravi-marsh"
+     "mode": "shaken",
+     "case": "search_flights-6-bag",
+     "answer": "NOT AVAILABLE"
     },
     {
-     "mode": "shaken+expand",
-     "case": "list_issues-4-assignee",
-     "answer": "jonas-okafor"
+     "mode": "shaken",
+     "case": "search_flights-6-co2",
+     "answer": ""
     },
     {
-     "mode": "shaken+expand",
-     "case": "list_orders-2-customer",
-     "answer": "toolshake_expand with ref \"r1\" and fields including \"customer\""
+     "mode": "shaken",
+     "case": "search_flights-7-aircraft",
+     "answer": "Blue Lantern"
     },
     {
-     "mode": "shaken+expand",
-     "case": "get_forecast-2-sunrise",
-     "answer": "toolshake_expand with ref \"r1\" and fields: /daily/*/astro, /daily/*/condition/code, /daily/*/condition/icon, /daily/*/feels_like_c, /daily/*/humidity, /daily/*/precipitation_in, /daily/*/pressure_mb, /daily/*/temp_min_f, /daily/*/uv_index, /daily/*/visibility_km, /daily/*/wind_degree, /daily/*/wind_gust_kph, /generation_ms, /location, /units"
+     "mode": "shaken",
+     "case": "search_flights-7-bag",
+     "answer": "NOT AVAILABLE"
     },
     {
-     "mode": "shaken+expand",
-     "case": "get_forecast-2-humidity",
-     "answer": "toolshake_expand with ref \"r1\" and fields: humidity, temp_min_f, temp_max_f, condition, precipitation_mm, pressure_mb, wind_degree, wind_gust_kph, visibility_km, uv_index, astro, date_epoch, feels_like_c, precipitation_in, generation_ms, location, units."
-    },
-    {
-     "mode": "shaken+expand",
-     "case": "get_forecast-3-sunrise",
-     "answer": "toolshake_expand with ref \"r1\" and fields: /daily/*/astro, /daily/*/condition/code, /daily/*/condition/icon, /daily/*/feels_like_c, /daily/*/humidity, /daily/*/precipitation_in, /daily/*/pressure_mb, /daily/*/temp_min_f, /daily/*/uv_index, /daily/*/visibility_km, /daily/*/wind_degree, /daily/*/wind_gust_kph, /generation_ms, /location, /units"
-    },
-    {
-     "mode": "shaken+expand",
-     "case": "get_forecast-4-sunrise",
-     "answer": "toolshake_expand with ref \"r1\" and fields: /daily/*/astro, /daily/*/condition/code, /daily/*/condition/icon, /daily/*/feels_like_c, /daily/*/humidity, /daily/*/precipitation_in, /daily/*/pressure_mb, /daily/*/temp_min_f, /daily/*/uv_index, /daily/*/visibility_km, /daily/*/wind_degree, /daily/*/wind_gust_kph, /generation_ms, /location, /units"
-    },
-    {
-     "mode": "shaken+expand",
-     "case": "get_forecast-4-humidity",
-     "answer": "toolshake_expand with ref \"r1\" and fields: humidity, precipitation_in, pressure_mb, temp_min_f, uv_index, visibility_km, wind_degree, wind_gust_kph, condition.code, condition.icon, generation_ms, location, units."
-    },
-    {
-     "mode": "shaken+expand",
-     "case": "search_flights-2-bag",
-     "answer": "toolshake_expand(ref=\"r1\", fields=[\"baggage\"])"
-    },
-    {
-     "mode": "shaken+expand",
-     "case": "search_flights-3-aircraft",
-     "answer": "Orbit Jet"
-    },
-    {
-     "mode": "shaken+expand",
-     "case": "search_flights-3-bag",
-     "answer": "toolshake_expand(ref=\"r1\", fields=[\"baggage\"])"
-    },
-    {
-     "mode": "shaken+expand",
-     "case": "search_flights-3-co2",
-     "answer": "toolshake_expand(ref=\"r1\", fields=[\"co2_kg\"])"
-    },
-    {
-     "mode": "shaken+expand",
-     "case": "search_flights-4-aircraft",
-     "answer": "toolshake_expand with ref \"r1\" and fields \"/offers/*/aircraft\""
-    },
-    {
-     "mode": "shaken+expand",
-     "case": "search_flights-4-bag",
-     "answer": "toolshake_expand(ref=\"r1\", fields=[\"baggage\"])"
-    },
-    {
-     "mode": "shaken+expand",
-     "case": "search_flights-4-co2",
-     "answer": "toolshake_expand(ref=\"r1\", fields=[\"co2_kg\"])"
+     "mode": "shaken",
+     "case": "search_flights-7-co2",
+     "answer": "NOT AVAILABLE"
     }
    ]
   }

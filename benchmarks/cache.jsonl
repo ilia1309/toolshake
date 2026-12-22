@@ -10,83 +10,6 @@
 {"key": "90f100fb52d480513a26d7b2", "text": "14", "calls": [], "prompt_tokens": 2374, "output_tokens": 3, "seconds": 41.922}
 {"key": "b2dad4b0e0a9949a660ccfcb", "text": "556,730", "calls": [], "prompt_tokens": 2372, "output_tokens": 8, "seconds": 68.239}
 {"key": "250f45dc38bd4742a8405a58", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 103, "output_tokens": 3, "seconds": 85.426}
-{"key": "eb84bff4b6af1ff0a6b61646", "text": "Public launch", "calls": [], "prompt_tokens": 1177, "output_tokens": 3, "seconds": 62.474}
-{"key": "29b3842864b0df75335e3563", "text": "Issue 158 is titled \"Fix login redirect issue\".", "calls": [], "prompt_tokens": 1898, "output_tokens": 14, "seconds": 71.83}
-{"key": "8ee37971f8f3fbdfb360f025", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 2160, "output_tokens": 7, "seconds": 68.421}
-{"key": "af48c431e99cd13ed3f86a90", "text": "petra-lindt", "calls": [], "prompt_tokens": 2164, "output_tokens": 6, "seconds": 91.948}
-{"key": "112d0e7edab189d86b0765ec", "text": "2", "calls": [], "prompt_tokens": 2160, "output_tokens": 2, "seconds": 78.085}
-{"key": "12586fb0af8c1029ce2732a8", "text": "513,248,158", "calls": [], "prompt_tokens": 2158, "output_tokens": 12, "seconds": 76.102}
-{"key": "d7e06c2439b791453885e256", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 2079, "output_tokens": 7, "seconds": 50.49}
-{"key": "ebeac54aef4fa6ac203d5378", "text": "jonas-lindt", "calls": [], "prompt_tokens": 2083, "output_tokens": 6, "seconds": 103.133}
-{"key": "c7e2a2bcf26e5c9de24606a4", "text": "14", "calls": [], "prompt_tokens": 2079, "output_tokens": 3, "seconds": 51.363}
-{"key": "3049a640d48b1d2b1ee0dbb4", "text": "556,730", "calls": [], "prompt_tokens": 2077, "output_tokens": 8, "seconds": 106.615}
-{"key": "bb5c9afe26f6ffbfb11dcf6d", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 2009, "output_tokens": 7, "seconds": 51.079}
-{"key": "9926b8cf688138ea16510a12", "text": "petra-lindt", "calls": [], "prompt_tokens": 2013, "output_tokens": 6, "seconds": 75.677}
-{"key": "ba5c8cbe07b12232c036fc68", "text": "16", "calls": [], "prompt_tokens": 2009, "output_tokens": 3, "seconds": 69.216}
-{"key": "e5107345ff1567db98279698", "text": "2", "calls": [], "prompt_tokens": 2112, "output_tokens": 2, "seconds": 71.902}
-{"key": "d7341fa21676187406c5be80", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 2112, "output_tokens": 7, "seconds": 60.743}
-{"key": "b230e339801f16963713c7e2", "text": "petra-lindt", "calls": [], "prompt_tokens": 2116, "output_tokens": 6, "seconds": 31.033}
-{"key": "f5f23400b18db4f7da0311f9", "text": "513,248,158", "calls": [], "prompt_tokens": 2110, "output_tokens": 12, "seconds": 61.456}
-{"key": "9ec665379778f1b395bc3bb3", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 2031, "output_tokens": 7, "seconds": 35.063}
-{"key": "051e0d27f28285d5807f0b85", "text": "jonas-lindt", "calls": [], "prompt_tokens": 2035, "output_tokens": 6, "seconds": 80.899}
-{"key": "3bae276e8e3c82d8ca9a1fc8", "text": "14", "calls": [], "prompt_tokens": 2031, "output_tokens": 3, "seconds": 43.5}
-{"key": "b26af3a5d493924e46c2438a", "text": "556,730", "calls": [], "prompt_tokens": 2029, "output_tokens": 8, "seconds": 102.467}
-{"key": "0f096a24a2112978900f1e55", "text": "2", "calls": [], "prompt_tokens": 2033, "output_tokens": 2, "seconds": 98.189}
-{"key": "8008114634024ce20d5fc14e", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 2033, "output_tokens": 7, "seconds": 90.374}
-{"key": "00c52c0c9a0db11e24b18277", "text": "petra-lindt", "calls": [], "prompt_tokens": 2037, "output_tokens": 6, "seconds": 86.861}
-{"key": "2236aa433b05515e95d3ace7", "text": "513,248,158", "calls": [], "prompt_tokens": 2031, "output_tokens": 12, "seconds": 40.571}
-{"key": "1ba4d7c0730655382afc0bdb", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 1951, "output_tokens": 7, "seconds": 63.465}
-{"key": "0458f6cc0cdedfece955476f", "text": "jonas-lindt", "calls": [], "prompt_tokens": 1955, "output_tokens": 6, "seconds": 88.884}
-{"key": "abf492cb383edd1b93095517", "text": "14", "calls": [], "prompt_tokens": 1951, "output_tokens": 3, "seconds": 93.545}
-{"key": "9dce2f4f0f497e9147d698be", "text": "556,730", "calls": [], "prompt_tokens": 1949, "output_tokens": 8, "seconds": 53.998}
-{"key": "e16704703fd32a89da75fc1d", "text": "2", "calls": [], "prompt_tokens": 1922, "output_tokens": 2, "seconds": 53.919}
-{"key": "5016c685674d4b3a41173898", "text": "Fix login issue in user profile", "calls": [], "prompt_tokens": 1922, "output_tokens": 7, "seconds": 32.329}
-{"key": "49cf83c66acfd285b8e65167", "text": "Fix login bug in user profile", "calls": [], "prompt_tokens": 1992, "output_tokens": 7, "seconds": 66.259}
-{"key": "c208f6787fba8a2076c10b48", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1963, "output_tokens": 7, "seconds": 77.545}
-{"key": "b9b62960fe3b68c6034c1907", "text": "2", "calls": [], "prompt_tokens": 1963, "output_tokens": 2, "seconds": 14.974}
-{"key": "e908ecba561f23ed3573b63b", "text": "petra-lindt", "calls": [], "prompt_tokens": 1967, "output_tokens": 6, "seconds": 55.306}
-{"key": "f10529f23049b632284e6bf9", "text": "513,248,158", "calls": [], "prompt_tokens": 1961, "output_tokens": 12, "seconds": 15.807}
-{"key": "49f08967774560af34f1285d", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 1881, "output_tokens": 7, "seconds": 37.748}
-{"key": "e380f9048003cc0f3c8b18d4", "text": "jonas-lindt", "calls": [], "prompt_tokens": 1885, "output_tokens": 6, "seconds": 40.307}
-{"key": "b3d8a94438450327f32b2fbf", "text": "14", "calls": [], "prompt_tokens": 1881, "output_tokens": 3, "seconds": 38.448}
-{"key": "e1e63fe6065cbe6df9c7b680", "text": "556,730", "calls": [], "prompt_tokens": 1879, "output_tokens": 8, "seconds": 11.473}
-{"key": "118f1779f5154c12724475d4", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1242, "output_tokens": 7, "seconds": 36.129}
-{"key": "9ffbbfe407267d68b40a1693", "text": "2", "calls": [], "prompt_tokens": 1242, "output_tokens": 2, "seconds": 9.336}
-{"key": "d0383806c3d120bb1c30c61e", "text": "petra-winters", "calls": [], "prompt_tokens": 1246, "output_tokens": 5, "seconds": 35.513}
-{"key": "8a6e7500ec946c230d4f39ae", "text": "petra-winters", "calls": [], "prompt_tokens": 1600, "output_tokens": 5, "seconds": 36.344}
-{"key": "11bc30759abf82ad2f2f80e8", "text": "petra-lindt", "calls": [], "prompt_tokens": 1752, "output_tokens": 6, "seconds": 36.465}
-{"key": "75a0d6908daf41d852ae62ba", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1748, "output_tokens": 7, "seconds": 10.471}
-{"key": "85f28e1aec5d0d374a0f5bea", "text": "2", "calls": [], "prompt_tokens": 1748, "output_tokens": 2, "seconds": 33.668}
-{"key": "09bd8ee92462ce6bde5f3c68", "text": "513,248,158", "calls": [], "prompt_tokens": 1746, "output_tokens": 12, "seconds": 10.836}
-{"key": "0793f9d5737e9d7722e701e7", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 1668, "output_tokens": 7, "seconds": 55.978}
-{"key": "b4ed3333fc622fc76d053f56", "text": "jonas-lindt", "calls": [], "prompt_tokens": 1672, "output_tokens": 6, "seconds": 52.774}
-{"key": "ed96ed334af76534c3c52994", "text": "14", "calls": [], "prompt_tokens": 1668, "output_tokens": 3, "seconds": 15.464}
-{"key": "09d8a3bc32cebbc4e73eedc7", "text": "556,730", "calls": [], "prompt_tokens": 1666, "output_tokens": 8, "seconds": 36.309}
-{"key": "d8df41498d5d06559df482d1", "text": "petra-lindt", "calls": [], "prompt_tokens": 1680, "output_tokens": 6, "seconds": 36.202}
-{"key": "183dd8d3e255d54221cd6b94", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1676, "output_tokens": 7, "seconds": 53.942}
-{"key": "55b61a068465a38e01e6f98f", "text": "2", "calls": [], "prompt_tokens": 1676, "output_tokens": 2, "seconds": 48.071}
-{"key": "392ae8095625025c64703267", "text": "513,248,158", "calls": [], "prompt_tokens": 1674, "output_tokens": 12, "seconds": 45.651}
-{"key": "3afa6046389d6684dbe3775c", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 1598, "output_tokens": 7, "seconds": 46.026}
-{"key": "0386ef43d08604b2ec6279aa", "text": "jonas-lindt", "calls": [], "prompt_tokens": 1602, "output_tokens": 6, "seconds": 39.789}
-{"key": "89e6a28545b8452476839022", "text": "14", "calls": [], "prompt_tokens": 1598, "output_tokens": 3, "seconds": 29.469}
-{"key": "ed61433799880fd04598d153", "text": "556,730", "calls": [], "prompt_tokens": 1596, "output_tokens": 8, "seconds": 44.905}
-{"key": "cd0eb3511fd6b6030c9ba7de", "text": "petra-winters", "calls": [], "prompt_tokens": 1616, "output_tokens": 5, "seconds": 31.492}
-{"key": "4e095aab51b61e332acd9edc", "text": "petra-lindt", "calls": [], "prompt_tokens": 1664, "output_tokens": 6, "seconds": 31.599}
-{"key": "a1df8284d5b304c1e18e7481", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1660, "output_tokens": 7, "seconds": 95.413}
-{"key": "93cc89f15aba8cabb4f4beec", "text": "2", "calls": [], "prompt_tokens": 1660, "output_tokens": 2, "seconds": 63.724}
-{"key": "e5bcff1333b122e05dde092e", "text": "513,248,158", "calls": [], "prompt_tokens": 1658, "output_tokens": 12, "seconds": 39.93}
-{"key": "0985271aae277d5e9bb07be5", "text": "Wrong total when rotating the phone", "calls": [], "prompt_tokens": 1582, "output_tokens": 7, "seconds": 13.159}
-{"key": "b8a5f6f473180e2a7eda16ad", "text": "jonas-lindt", "calls": [], "prompt_tokens": 1586, "output_tokens": 6, "seconds": 36.157}
-{"key": "036560442fbd9226c167b860", "text": "14", "calls": [], "prompt_tokens": 1582, "output_tokens": 3, "seconds": 10.877}
-{"key": "6b2839aa633ef8909ce0ecc1", "text": "556,730", "calls": [], "prompt_tokens": 1580, "output_tokens": 8, "seconds": 33.748}
-{"key": "b796e13b6e032d5ba969fb6b", "text": "petra-lindt", "calls": [], "prompt_tokens": 1318, "output_tokens": 6, "seconds": 9.42}
-{"key": "3685e0bbe2d80051d9d4ceb9", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1314, "output_tokens": 7, "seconds": 35.677}
-{"key": "dc182e9762c217fb23b3f1fa", "text": "2", "calls": [], "prompt_tokens": 1314, "output_tokens": 2, "seconds": 33.514}
-{"key": "563551b9412567ea83c5aa44", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 1312, "output_tokens": 3, "seconds": 18.336}
-{"key": "cf2c9e1dbfc31a30cd41c3b6", "text": "513,248,158", "calls": [], "prompt_tokens": 1436, "output_tokens": 12, "seconds": 37.949}
-{"key": "dea001b29111603d3674fe7f", "text": "petra-lindt", "calls": [], "prompt_tokens": 1442, "output_tokens": 6, "seconds": 37.062}
-{"key": "a033f37dece878dbd069c8a8", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1438, "output_tokens": 7, "seconds": 40.877}
-{"key": "b85b83a4761f8e8b9395f66c", "text": "2", "calls": [], "prompt_tokens": 1438, "output_tokens": 2, "seconds": 30.588}
 {"key": "7071c12008dde414b9500ab5", "text": "Fix login bug in production", "calls": [], "prompt_tokens": 809, "output_tokens": 6, "seconds": 98.86}
 {"key": "71382405314b129b11f30269", "text": "Blank page when logging in twice", "calls": [], "prompt_tokens": 1611, "output_tokens": 7, "seconds": 43.372}
 {"key": "90386d7fd27c7529d9f0f4ed", "text": "petra-lindt", "calls": [], "prompt_tokens": 1615, "output_tokens": 6, "seconds": 18.19}
@@ -571,403 +494,437 @@
 {"key": "9b6d523a3424ba3bd2f29f6a", "text": "Vento", "calls": [], "prompt_tokens": 311, "output_tokens": 3, "seconds": 53.269}
 {"key": "3ee3da6f23d1a415ad06d823", "text": "07:17", "calls": [], "prompt_tokens": 307, "output_tokens": 6, "seconds": 50.302}
 {"key": "2b1150f53270473c74149750", "text": "1", "calls": [], "prompt_tokens": 307, "output_tokens": 2, "seconds": 33.517}
-{"key": "2c5001bfa55fc281a70d394b", "text": "Wrong total when saving a draft", "calls": [], "prompt_tokens": 2354, "output_tokens": 7, "seconds": 44.83}
-{"key": "f095d1ed4d98f46a15cd9c17", "text": "yuki-ortega", "calls": [], "prompt_tokens": 2358, "output_tokens": 6, "seconds": 48.875}
-{"key": "da74486938165a10c8d10848", "text": "22", "calls": [], "prompt_tokens": 2354, "output_tokens": 3, "seconds": 41.804}
-{"key": "ac69a47b62e236d2873b0682", "text": "577,713", "calls": [], "prompt_tokens": 2352, "output_tokens": 8, "seconds": 47.14}
-{"key": "4e844ee535d47f3e056a10f9", "text": "Blank page when rotating the phone", "calls": [], "prompt_tokens": 2416, "output_tokens": 7, "seconds": 37.925}
-{"key": "5a62a085695f6e8137c53018", "text": "ravi-marsh", "calls": [], "prompt_tokens": 2420, "output_tokens": 5, "seconds": 14.547}
-{"key": "a80e8a3b02e4d6f01b683cd6", "text": "7", "calls": [], "prompt_tokens": 2416, "output_tokens": 2, "seconds": 40.792}
-{"key": "4027b0796be8dd2ae58c06f1", "text": "678,260", "calls": [], "prompt_tokens": 2414, "output_tokens": 8, "seconds": 15.103}
-{"key": "e7f847a4ea524de7d7e59f3f", "text": "Typo shown when exporting to CSV", "calls": [], "prompt_tokens": 2414, "output_tokens": 8, "seconds": 23.986}
-{"key": "325ae5085aa3fb1ac4e8c63f", "text": "jonas-okafor", "calls": [], "prompt_tokens": 2418, "output_tokens": 6, "seconds": 15.694}
-{"key": "77aedcfd40d9a0727bf64b24", "text": "13", "calls": [], "prompt_tokens": 2414, "output_tokens": 3, "seconds": 49.388}
-{"key": "e5e8ae711786b66310281ecd", "text": "874,271", "calls": [], "prompt_tokens": 2412, "output_tokens": 8, "seconds": 14.196}
-{"key": "f24463cbbdaea8402a0652ca", "text": "788.90", "calls": [], "prompt_tokens": 1788, "output_tokens": 7, "seconds": 17.737}
-{"key": "03cf35648dcc97b1d46d8648", "text": "pending", "calls": [], "prompt_tokens": 1785, "output_tokens": 2, "seconds": 12.751}
-{"key": "1471ca2c5e43ca4218db2cd6", "text": "8", "calls": [], "prompt_tokens": 1789, "output_tokens": 2, "seconds": 10.792}
-{"key": "08e85574c4ec6aaa57c7d9cf", "text": "9450,3844", "calls": [], "prompt_tokens": 1781, "output_tokens": 10, "seconds": 3.544}
-{"key": "0f10776171bd8a80f87d0354", "text": "48.90", "calls": [], "prompt_tokens": 1787, "output_tokens": 6, "seconds": 3.384}
-{"key": "2d9726cd0ff02f796de4ec8c", "text": "refunded", "calls": [], "prompt_tokens": 1784, "output_tokens": 3, "seconds": 3.226}
-{"key": "68579f7ff95a3e219f108723", "text": "1", "calls": [], "prompt_tokens": 1788, "output_tokens": 2, "seconds": 3.279}
-{"key": "973721d3d57e73a2b0d8041d", "text": "6383,4584", "calls": [], "prompt_tokens": 1780, "output_tokens": 10, "seconds": 3.627}
-{"key": "2bca083bbdd227add1b34995", "text": "100.20", "calls": [], "prompt_tokens": 1802, "output_tokens": 7, "seconds": 3.447}
-{"key": "24965ac903560385614cd411", "text": "refunded", "calls": [], "prompt_tokens": 1799, "output_tokens": 3, "seconds": 3.284}
-{"key": "248d1122685cb483c59528bb", "text": "7", "calls": [], "prompt_tokens": 1803, "output_tokens": 2, "seconds": 3.197}
-{"key": "804c2cae9b625b7311c6fa2b", "text": "3872,3525", "calls": [], "prompt_tokens": 1795, "output_tokens": 10, "seconds": 3.586}
-{"key": "97c29ea6d61031efad5483ff", "text": "24", "calls": [], "prompt_tokens": 1455, "output_tokens": 3, "seconds": 2.566}
-{"key": "8f75c7982ec76e853c99e2b0", "text": "heavy snow", "calls": [], "prompt_tokens": 1453, "output_tokens": 3, "seconds": 2.547}
-{"key": "22142856d6902de5fc8b029d", "text": "2026-11-22", "calls": [], "prompt_tokens": 1448, "output_tokens": 11, "seconds": 2.897}
-{"key": "55709b6b5effc823062c17f4", "text": "13", "calls": [], "prompt_tokens": 1455, "output_tokens": 3, "seconds": 2.551}
-{"key": "b7b08e82ff6e123f88f4591d", "text": "7", "calls": [], "prompt_tokens": 1448, "output_tokens": 2, "seconds": 2.494}
-{"key": "921cb2788b9c07072fc1b257", "text": "heavy snow", "calls": [], "prompt_tokens": 1446, "output_tokens": 3, "seconds": 2.606}
-{"key": "8c11bf3a0e8b4e20d3e23a56", "text": "2026-11-19", "calls": [], "prompt_tokens": 1441, "output_tokens": 11, "seconds": 2.951}
-{"key": "2179465dde693e2547f282f2", "text": "4", "calls": [], "prompt_tokens": 1448, "output_tokens": 2, "seconds": 2.584}
-{"key": "573abe28f8a2831d6062868d", "text": "7", "calls": [], "prompt_tokens": 1453, "output_tokens": 2, "seconds": 2.553}
-{"key": "d8cc6533f3a110266875adc5", "text": "overcast", "calls": [], "prompt_tokens": 1451, "output_tokens": 3, "seconds": 2.61}
-{"key": "c60eee1508a2da4f1f1b2a77", "text": "2026-11-18", "calls": [], "prompt_tokens": 1446, "output_tokens": 11, "seconds": 2.905}
-{"key": "c1885916512eb4da1bce4e34", "text": "-1", "calls": [], "prompt_tokens": 1453, "output_tokens": 3, "seconds": 2.591}
-{"key": "0927adab9972ba71e37661df", "text": "SK626", "calls": [], "prompt_tokens": 1445, "output_tokens": 5, "seconds": 2.694}
-{"key": "5709fdd6aac96f8fd54309bb", "text": "Skylark Air", "calls": [], "prompt_tokens": 1450, "output_tokens": 5, "seconds": 2.703}
-{"key": "756295808ef97a172d33efec", "text": "16:32", "calls": [], "prompt_tokens": 1446, "output_tokens": 6, "seconds": 2.759}
-{"key": "22fae4bd885817593c2fb924", "text": "0", "calls": [], "prompt_tokens": 1446, "output_tokens": 2, "seconds": 2.556}
-{"key": "f74739b09f5585b51d50f78e", "text": "OR483", "calls": [], "prompt_tokens": 1454, "output_tokens": 5, "seconds": 2.654}
-{"key": "3a734e01a88682e775a48504", "text": "Orbit Jet", "calls": [], "prompt_tokens": 1459, "output_tokens": 4, "seconds": 2.634}
-{"key": "5035524e1775013784de2980", "text": "19:15", "calls": [], "prompt_tokens": 1455, "output_tokens": 6, "seconds": 2.702}
-{"key": "f72eec106f7dd674e225d1af", "text": "1", "calls": [], "prompt_tokens": 1455, "output_tokens": 2, "seconds": 2.533}
-{"key": "e2e997b69096f2a504236df9", "text": "SK110", "calls": [], "prompt_tokens": 1454, "output_tokens": 5, "seconds": 2.699}
-{"key": "abecef6e03e7b7daf7576968", "text": "Vento", "calls": [], "prompt_tokens": 1459, "output_tokens": 3, "seconds": 34.427}
-{"key": "d24f063f9f2c8268b80200a7", "text": "12:55", "calls": [], "prompt_tokens": 1455, "output_tokens": 6, "seconds": 13.675}
-{"key": "33d9c40371239982f5ed4d8b", "text": "1", "calls": [], "prompt_tokens": 1455, "output_tokens": 2, "seconds": 20.537}
-{"key": "39a5cdc9b35c1b27e1169535", "text": "Wrong total when saving a draft", "calls": [], "prompt_tokens": 1103, "output_tokens": 7, "seconds": 2.269}
-{"key": "4b8f191153100412dd5bb37f", "text": "yuki-ortega", "calls": [], "prompt_tokens": 1107, "output_tokens": 6, "seconds": 2.207}
-{"key": "e9cc5a263b585da31007a0a3", "text": "22", "calls": [], "prompt_tokens": 1103, "output_tokens": 3, "seconds": 2.087}
-{"key": "1614b7dccadf90b4688eff80", "text": "577,713", "calls": [], "prompt_tokens": 1101, "output_tokens": 8, "seconds": 2.281}
-{"key": "b9c44334f7fac6945369a325", "text": "Blank page when rotating the phone", "calls": [], "prompt_tokens": 1132, "output_tokens": 7, "seconds": 33.348}
-{"key": "51d1fae0e7c167a58a700480", "text": "ravi-marsh", "calls": [], "prompt_tokens": 1136, "output_tokens": 5, "seconds": 11.909}
-{"key": "d9ea4caa063006185fc9fdc8", "text": "7", "calls": [], "prompt_tokens": 1132, "output_tokens": 2, "seconds": 2.052}
-{"key": "2b6732aca1a004c6ea1a43b4", "text": "260,678", "calls": [], "prompt_tokens": 1130, "output_tokens": 8, "seconds": 2.314}
-{"key": "37fa7e0b116fa909a17b840e", "text": "Typo shown when exporting to CSV", "calls": [], "prompt_tokens": 1131, "output_tokens": 8, "seconds": 2.29}
-{"key": "36bfed63c4a0ce91c2393166", "text": "jonas-okafor", "calls": [], "prompt_tokens": 1135, "output_tokens": 6, "seconds": 2.226}
-{"key": "24ef715f905aeb516b1841dc", "text": "13", "calls": [], "prompt_tokens": 1131, "output_tokens": 3, "seconds": 33.198}
-{"key": "04195ea4cb1af13d63469ea1", "text": "874,271", "calls": [], "prompt_tokens": 1129, "output_tokens": 8, "seconds": 11.979}
-{"key": "ab949246f777bb1504f04f85", "text": "788.90", "calls": [], "prompt_tokens": 1760, "output_tokens": 7, "seconds": 35.591}
-{"key": "4b590e15abf34bbd965ff001", "text": "pending", "calls": [], "prompt_tokens": 1757, "output_tokens": 2, "seconds": 15.905}
-{"key": "7b90edca4ea7cbdec2c5d4a0", "text": "8", "calls": [], "prompt_tokens": 1761, "output_tokens": 2, "seconds": 3.221}
-{"key": "44ee62256e4965cb2c8a09cc", "text": "9450,3844", "calls": [], "prompt_tokens": 1753, "output_tokens": 10, "seconds": 3.523}
-{"key": "b945d2e50d4ccb03bb47da32", "text": "48.90", "calls": [], "prompt_tokens": 1759, "output_tokens": 6, "seconds": 3.39}
-{"key": "e29ee0f738066e4afad5b186", "text": "refunded", "calls": [], "prompt_tokens": 1756, "output_tokens": 3, "seconds": 37.009}
-{"key": "fdb1079297e9d2f3687b3d26", "text": "1", "calls": [], "prompt_tokens": 1760, "output_tokens": 2, "seconds": 14.555}
-{"key": "22e3e48ae0c54f2b092792d7", "text": "6383,4584", "calls": [], "prompt_tokens": 1752, "output_tokens": 10, "seconds": 35.111}
-{"key": "e14117536054a63195e2cf51", "text": "100.20", "calls": [], "prompt_tokens": 1774, "output_tokens": 7, "seconds": 12.695}
-{"key": "b684fa1d01f5349e9029bc51", "text": "refunded", "calls": [], "prompt_tokens": 1771, "output_tokens": 3, "seconds": 39.736}
-{"key": "5f1851bb41c2296f901afbfc", "text": "7", "calls": [], "prompt_tokens": 1775, "output_tokens": 2, "seconds": 54.334}
-{"key": "56ad56df577084a0bb777887", "text": "3872,3525", "calls": [], "prompt_tokens": 1767, "output_tokens": 10, "seconds": 18.906}
-{"key": "14e28a85141508eefdb963b5", "text": "Wrong total when saving a draft", "calls": [], "prompt_tokens": 288, "output_tokens": 7, "seconds": 37.064}
-{"key": "4c3b1b54b54111fcb2494018", "text": "yuki-ortega", "calls": [], "prompt_tokens": 292, "output_tokens": 6, "seconds": 10.532}
-{"key": "c10908a92ce98b7335ad1762", "text": "22", "calls": [], "prompt_tokens": 288, "output_tokens": 3, "seconds": 20.329}
-{"key": "698292298ab1b8bbfad70fda", "text": "577,713", "calls": [], "prompt_tokens": 286, "output_tokens": 8, "seconds": 13.326}
-{"key": "5a99b5533d15ef65eae61758", "text": "Blank page when rotating the phone", "calls": [], "prompt_tokens": 292, "output_tokens": 7, "seconds": 19.405}
-{"key": "8f7b4233075fb8ac4bfa41db", "text": "ravi-marsh", "calls": [], "prompt_tokens": 296, "output_tokens": 5, "seconds": 37.269}
-{"key": "4a513b9fa868075eadb5504c", "text": "7", "calls": [], "prompt_tokens": 292, "output_tokens": 2, "seconds": 11.083}
-{"key": "83519c65f1be2ea72290fe39", "text": "678,260", "calls": [], "prompt_tokens": 290, "output_tokens": 8, "seconds": 13.217}
-{"key": "245a50a0ba8745f79272f252", "text": "Typo shown when exporting to CSV", "calls": [], "prompt_tokens": 292, "output_tokens": 8, "seconds": 8.188}
-{"key": "c849eabe4ff37d47d4debea3", "text": "jonas-okafor", "calls": [], "prompt_tokens": 296, "output_tokens": 6, "seconds": 8.775}
-{"key": "1f399adda8853d54fbc5b17c", "text": "13", "calls": [], "prompt_tokens": 292, "output_tokens": 3, "seconds": 37.344}
-{"key": "44dfd789c3741fcce1d3a1a2", "text": "874,271", "calls": [], "prompt_tokens": 290, "output_tokens": 8, "seconds": 11.917}
-{"key": "8b23167469b65533a4df43f9", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 285, "output_tokens": 3, "seconds": 16.128}
-{"key": "6dab0d6b5bd0c913f701d68a", "text": "pending", "calls": [], "prompt_tokens": 282, "output_tokens": 2, "seconds": 0.45}
-{"key": "dc32f041123df2f5a97c7a61", "text": "8", "calls": [], "prompt_tokens": 286, "output_tokens": 2, "seconds": 0.437}
-{"key": "1c1b61512caf570b11f1c3e6", "text": "9450,3844", "calls": [], "prompt_tokens": 278, "output_tokens": 10, "seconds": 0.783}
-{"key": "897069b46103ed26d8f060bf", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 288, "output_tokens": 3, "seconds": 0.483}
-{"key": "a3aa6ff747774594db5149d0", "text": "refunded", "calls": [], "prompt_tokens": 285, "output_tokens": 3, "seconds": 0.478}
-{"key": "fd76824db1c5176de1a74b95", "text": "1", "calls": [], "prompt_tokens": 289, "output_tokens": 2, "seconds": 0.433}
-{"key": "ffbd526c967ff4edd06adb47", "text": "6383,4584", "calls": [], "prompt_tokens": 281, "output_tokens": 10, "seconds": 0.749}
-{"key": "e750cbe536362995e11f120d", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 288, "output_tokens": 3, "seconds": 0.478}
-{"key": "c72dc8b2b754876d5c2617aa", "text": "refunded", "calls": [], "prompt_tokens": 285, "output_tokens": 3, "seconds": 0.484}
-{"key": "a8dbd2b55df37e2456e19126", "text": "7", "calls": [], "prompt_tokens": 289, "output_tokens": 2, "seconds": 0.435}
-{"key": "c70c11ad00769d8db220f0e0", "text": "3872,3525", "calls": [], "prompt_tokens": 281, "output_tokens": 10, "seconds": 0.754}
-{"key": "664cefd3dd8d2419954b521d", "text": "24", "calls": [], "prompt_tokens": 528, "output_tokens": 3, "seconds": 0.967}
-{"key": "42e06ddb8f72d2deea73bf19", "text": "heavy snow", "calls": [], "prompt_tokens": 526, "output_tokens": 3, "seconds": 0.968}
-{"key": "e7a13a370ff549d1950c30ff", "text": "2026-11-22", "calls": [], "prompt_tokens": 521, "output_tokens": 11, "seconds": 1.315}
-{"key": "2d7a679946440030cda83f74", "text": "13", "calls": [], "prompt_tokens": 528, "output_tokens": 3, "seconds": 0.977}
-{"key": "e52820812348202bfc545302", "text": "7", "calls": [], "prompt_tokens": 523, "output_tokens": 2, "seconds": 0.941}
-{"key": "dface8927b717b9915160aef", "text": "heavy snow", "calls": [], "prompt_tokens": 521, "output_tokens": 3, "seconds": 0.994}
-{"key": "b53166641ecef39e20973b9e", "text": "2026-11-19", "calls": [], "prompt_tokens": 516, "output_tokens": 11, "seconds": 1.384}
-{"key": "977a1dd80395f2342bb320af", "text": "4", "calls": [], "prompt_tokens": 523, "output_tokens": 2, "seconds": 0.931}
-{"key": "0a40d72c08e9e5f0fc7357b6", "text": "7", "calls": [], "prompt_tokens": 530, "output_tokens": 2, "seconds": 0.927}
-{"key": "f57509f3deda4aafd91e9970", "text": "overcast", "calls": [], "prompt_tokens": 528, "output_tokens": 3, "seconds": 0.96}
-{"key": "a9d0e1c5efe809797f699f17", "text": "2026-11-18", "calls": [], "prompt_tokens": 523, "output_tokens": 11, "seconds": 1.302}
-{"key": "71921a72815527452d3a06d6", "text": "-1", "calls": [], "prompt_tokens": 530, "output_tokens": 3, "seconds": 0.96}
-{"key": "363b9cb84c4e0d10ea253a74", "text": "VT778", "calls": [], "prompt_tokens": 342, "output_tokens": 5, "seconds": 0.773}
-{"key": "597c40858b236dd3fc551c1a", "text": "Skylark Air", "calls": [], "prompt_tokens": 347, "output_tokens": 5, "seconds": 0.763}
-{"key": "57d21bbc6d9c2789537fe211", "text": "16:32", "calls": [], "prompt_tokens": 343, "output_tokens": 6, "seconds": 0.823}
-{"key": "c5c4fc4a186395b5947a3924", "text": "0", "calls": [], "prompt_tokens": 343, "output_tokens": 2, "seconds": 0.634}
-{"key": "97ec89b73cf3cccfd15d5134", "text": "SK475", "calls": [], "prompt_tokens": 342, "output_tokens": 5, "seconds": 0.58}
-{"key": "78030df9df72e392fc1ac738", "text": "Orbit Jet", "calls": [], "prompt_tokens": 347, "output_tokens": 4, "seconds": 0.717}
-{"key": "dea37c3739a20c158ec10da5", "text": "19:15", "calls": [], "prompt_tokens": 343, "output_tokens": 6, "seconds": 0.8}
-{"key": "f3da446a527c8eabc9304a3e", "text": "1", "calls": [], "prompt_tokens": 343, "output_tokens": 2, "seconds": 0.643}
-{"key": "46edb34838023f6fe662a09e", "text": "NA608", "calls": [], "prompt_tokens": 342, "output_tokens": 5, "seconds": 0.587}
-{"key": "41bb197a8dd385bd0e4280fb", "text": "Vento", "calls": [], "prompt_tokens": 347, "output_tokens": 3, "seconds": 0.675}
-{"key": "ac1b318bfaedafe65f846b59", "text": "12:55", "calls": [], "prompt_tokens": 343, "output_tokens": 6, "seconds": 0.803}
-{"key": "d73406103cb2516bc824561a", "text": "1", "calls": [], "prompt_tokens": 343, "output_tokens": 2, "seconds": 0.637}
-{"key": "fecd1156b6df1d8b18f5d275", "text": "Wrong total when saving a draft", "calls": [], "prompt_tokens": 257, "output_tokens": 7, "seconds": 0.688}
-{"key": "cd52c347ac8f546cccc08f4c", "text": "yuki-ortega", "calls": [], "prompt_tokens": 261, "output_tokens": 6, "seconds": 0.602}
-{"key": "48a061bec79d18caa598d712", "text": "22", "calls": [], "prompt_tokens": 257, "output_tokens": 3, "seconds": 0.476}
-{"key": "165f46c840f74c6c27201c19", "text": "577,713", "calls": [], "prompt_tokens": 255, "output_tokens": 8, "seconds": 0.681}
-{"key": "da7a6303507a06b959fa331c", "text": "Blank page when rotating the phone", "calls": [], "prompt_tokens": 261, "output_tokens": 7, "seconds": 0.657}
-{"key": "998eda50a4633c533f52817e", "text": "ravi-marsh", "calls": [], "prompt_tokens": 265, "output_tokens": 5, "seconds": 0.586}
-{"key": "4f75a54be747d60b461466cc", "text": "7", "calls": [], "prompt_tokens": 261, "output_tokens": 2, "seconds": 0.434}
-{"key": "7e4c1a367b949870143b2514", "text": "678,260", "calls": [], "prompt_tokens": 259, "output_tokens": 8, "seconds": 0.681}
-{"key": "104629c4d7df9bf13e3e5a87", "text": "Typo shown when exporting to CSV", "calls": [], "prompt_tokens": 261, "output_tokens": 8, "seconds": 0.686}
-{"key": "fd95b3931bff1f335790aebf", "text": "jonas-okafor", "calls": [], "prompt_tokens": 265, "output_tokens": 6, "seconds": 0.613}
-{"key": "24f8cd2afd6a9538aabc94cf", "text": "13", "calls": [], "prompt_tokens": 261, "output_tokens": 3, "seconds": 0.474}
-{"key": "13fcb027146b7a21e05fe6b8", "text": "874,271", "calls": [], "prompt_tokens": 259, "output_tokens": 8, "seconds": 0.686}
-{"key": "c2d44d7f0b5d3bc715965162", "text": "788.90", "calls": [], "prompt_tokens": 325, "output_tokens": 7, "seconds": 0.664}
-{"key": "294b2d82456d7fa27bc5779d", "text": "pending", "calls": [], "prompt_tokens": 322, "output_tokens": 2, "seconds": 0.438}
-{"key": "8e1eca28f05ab6fe85eccd14", "text": "8", "calls": [], "prompt_tokens": 326, "output_tokens": 2, "seconds": 0.433}
-{"key": "1700e019db32305089cca4a4", "text": "9450,3844", "calls": [], "prompt_tokens": 318, "output_tokens": 10, "seconds": 0.864}
-{"key": "a2bebb2a1861fe9379b1c70f", "text": "48.90", "calls": [], "prompt_tokens": 327, "output_tokens": 6, "seconds": 0.659}
-{"key": "7d08e8f675057edd8e0854dc", "text": "refunded", "calls": [], "prompt_tokens": 324, "output_tokens": 3, "seconds": 0.501}
-{"key": "76d3a4e6a159c88b8c75f403", "text": "1", "calls": [], "prompt_tokens": 328, "output_tokens": 2, "seconds": 0.486}
-{"key": "c6db01bcef58b3333576bf08", "text": "6383,4584", "calls": [], "prompt_tokens": 320, "output_tokens": 10, "seconds": 0.774}
-{"key": "8a9a8490fa167dc39dac4638", "text": "100.20", "calls": [], "prompt_tokens": 328, "output_tokens": 7, "seconds": 0.707}
-{"key": "54f2850e255efa4005b28441", "text": "refunded", "calls": [], "prompt_tokens": 325, "output_tokens": 3, "seconds": 0.49}
-{"key": "96bc8065e9dbffe3c9f913bd", "text": "7", "calls": [], "prompt_tokens": 329, "output_tokens": 2, "seconds": 0.494}
-{"key": "ad2aed823422863496362f1b", "text": "3872,3525", "calls": [], "prompt_tokens": 321, "output_tokens": 10, "seconds": 0.771}
-{"key": "9fe8a4a322ad693bc9e116f1", "text": "24", "calls": [], "prompt_tokens": 404, "output_tokens": 3, "seconds": 0.679}
-{"key": "4e645bddaa564f5d8858a2dc", "text": "heavy snow", "calls": [], "prompt_tokens": 402, "output_tokens": 3, "seconds": 0.695}
-{"key": "caccef91e98d065333dc8139", "text": "2026-11-22", "calls": [], "prompt_tokens": 397, "output_tokens": 11, "seconds": 1.023}
-{"key": "6ba59cb3efb09e6bfec76e07", "text": "13", "calls": [], "prompt_tokens": 404, "output_tokens": 3, "seconds": 0.672}
-{"key": "6d88d82bf414eedadb7ad996", "text": "7", "calls": [], "prompt_tokens": 401, "output_tokens": 2, "seconds": 0.651}
-{"key": "91ccd191e0283a255ab274a1", "text": "heavy snow", "calls": [], "prompt_tokens": 399, "output_tokens": 3, "seconds": 0.673}
-{"key": "0e084fd238b6e710b1afd3f6", "text": "2026-11-19", "calls": [], "prompt_tokens": 394, "output_tokens": 11, "seconds": 1.009}
-{"key": "d92f925c73f2694a5cb58683", "text": "4", "calls": [], "prompt_tokens": 401, "output_tokens": 2, "seconds": 0.626}
-{"key": "2608f5cb664b777dacc5f176", "text": "7", "calls": [], "prompt_tokens": 404, "output_tokens": 2, "seconds": 0.636}
-{"key": "311180042551c570e6ab9ec1", "text": "overcast", "calls": [], "prompt_tokens": 402, "output_tokens": 3, "seconds": 0.687}
-{"key": "589b2412e2376f442e12c9d8", "text": "2026-11-18", "calls": [], "prompt_tokens": 397, "output_tokens": 11, "seconds": 1.02}
-{"key": "6d80e342375c3158560e989e", "text": "-1", "calls": [], "prompt_tokens": 404, "output_tokens": 3, "seconds": 0.676}
-{"key": "00d752ddc852658c80c4e40b", "text": "SK626", "calls": [], "prompt_tokens": 306, "output_tokens": 5, "seconds": 0.555}
-{"key": "d651d1689cd59a1fa8649b0d", "text": "Skylark Air", "calls": [], "prompt_tokens": 311, "output_tokens": 5, "seconds": 0.548}
-{"key": "f7b80d14c6a2e084076886bf", "text": "16:32", "calls": [], "prompt_tokens": 307, "output_tokens": 6, "seconds": 0.583}
-{"key": "49c23a5159e830840577e517", "text": "0", "calls": [], "prompt_tokens": 307, "output_tokens": 2, "seconds": 0.418}
-{"key": "96faf38ef7e634a0fdb7bb2a", "text": "OR483", "calls": [], "prompt_tokens": 306, "output_tokens": 5, "seconds": 0.547}
-{"key": "023e62883acc08c545de8031", "text": "Orbit Jet", "calls": [], "prompt_tokens": 311, "output_tokens": 4, "seconds": 0.499}
-{"key": "eedebeda81e2bc5e4f107716", "text": "19:15", "calls": [], "prompt_tokens": 307, "output_tokens": 6, "seconds": 0.584}
-{"key": "870402c06056dc1d2a2190ee", "text": "1", "calls": [], "prompt_tokens": 307, "output_tokens": 2, "seconds": 0.419}
-{"key": "676453b6268a6855f5d0844f", "text": "SK110", "calls": [], "prompt_tokens": 306, "output_tokens": 5, "seconds": 0.546}
-{"key": "55fb522080c3628094b4cbdf", "text": "Vento", "calls": [], "prompt_tokens": 311, "output_tokens": 3, "seconds": 0.456}
-{"key": "4c4334337f105abf914a8739", "text": "12:55", "calls": [], "prompt_tokens": 307, "output_tokens": 6, "seconds": 0.581}
-{"key": "216bac5cd923b006f74d5fe5", "text": "1", "calls": [], "prompt_tokens": 307, "output_tokens": 2, "seconds": 0.419}
-{"key": "f6db6a57ddbc2465b17ba2df", "text": "Wrong total when saving a draft", "calls": [], "prompt_tokens": 576, "output_tokens": 7, "seconds": 1.315}
-{"key": "24899049823ba6cf65bc850e", "text": "yuki-ortega", "calls": [], "prompt_tokens": 580, "output_tokens": 6, "seconds": 0.814}
-{"key": "376e557b8ebf4f73efe3df3a", "text": "22", "calls": [], "prompt_tokens": 576, "output_tokens": 3, "seconds": 0.701}
-{"key": "3eba946d5853f32310d3de86", "text": "577,713", "calls": [], "prompt_tokens": 574, "output_tokens": 8, "seconds": 0.91}
-{"key": "eb6302b32f9a33dd3e2f6d7d", "text": "Blank page when rotating the phone", "calls": [], "prompt_tokens": 580, "output_tokens": 7, "seconds": 0.873}
-{"key": "e690d12a3d80f6e620872ade", "text": "ravi-marsh", "calls": [], "prompt_tokens": 584, "output_tokens": 5, "seconds": 0.772}
-{"key": "131bc91a0da9705ddea43b6b", "text": "7", "calls": [], "prompt_tokens": 580, "output_tokens": 2, "seconds": 0.655}
-{"key": "49133cef1c9a5ce1e94fddf5", "text": "678,260", "calls": [], "prompt_tokens": 578, "output_tokens": 8, "seconds": 0.898}
-{"key": "085d4fa81c55c61052e37388", "text": "Typo shown when exporting to CSV", "calls": [], "prompt_tokens": 580, "output_tokens": 8, "seconds": 0.898}
-{"key": "537b1b805cd50298c961997a", "text": "jonas-okafor", "calls": [], "prompt_tokens": 584, "output_tokens": 6, "seconds": 0.832}
-{"key": "c178fa2524c36993a077cad6", "text": "13", "calls": [], "prompt_tokens": 580, "output_tokens": 3, "seconds": 0.692}
-{"key": "8ef3baf148500fbf971978d3", "text": "874,271", "calls": [], "prompt_tokens": 578, "output_tokens": 8, "seconds": 0.896}
-{"key": "d625550bea53469157fdfb1f", "text": "788.90", "calls": [], "prompt_tokens": 622, "output_tokens": 7, "seconds": 0.866}
-{"key": "190cd0f7f3830c93a0db6f25", "text": "pending", "calls": [], "prompt_tokens": 619, "output_tokens": 2, "seconds": 0.661}
-{"key": "3c268afc0909ebdaf5657324", "text": "8", "calls": [], "prompt_tokens": 623, "output_tokens": 2, "seconds": 0.663}
-{"key": "78ffc640f7921982694da3b1", "text": "9450,3844", "calls": [], "prompt_tokens": 615, "output_tokens": 10, "seconds": 0.991}
-{"key": "013b725b555d725f68048f04", "text": "toolshake_expand", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/admin_graphql_api_id", "/orders/*/browser_ip", "/orders/*/currency", "/orders/*/customer", "/orders/*/discount_codes", "/orders/*/id", "/orders/*/landing_site", "/orders/*/note", "/orders/*/shipping_address", "/orders/*/shipping_price", "/orders/*/source_name", "/orders/*/subtotal_price", "/orders/*/test", "/orders/*/token"]}}], "prompt_tokens": 624, "output_tokens": 112, "seconds": 5.462}
-{"key": "0e8a0d5ce7684aa0bc47d126", "text": "48.90", "calls": [], "prompt_tokens": 1876, "output_tokens": 6, "seconds": 2.53}
-{"key": "c635b5c754e8a61ade71a78b", "text": "refunded", "calls": [], "prompt_tokens": 621, "output_tokens": 3, "seconds": 0.798}
-{"key": "7e81dad0e1f4fc9950ad552f", "text": "1", "calls": [], "prompt_tokens": 625, "output_tokens": 2, "seconds": 0.686}
-{"key": "417c2ce8d8fdc3cb607ee8af", "text": "6383,4584", "calls": [], "prompt_tokens": 617, "output_tokens": 10, "seconds": 1.021}
-{"key": "c7887a96730aa556542ab275", "text": "toolshake_expand", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/admin_graphql_api_id", "/orders/*/browser_ip", "/orders/*/currency", "/orders/*/customer", "/orders/*/discount_codes", "/orders/*/id", "/orders/*/landing_site", "/orders/*/note", "/orders/*/shipping_address", "/orders/*/shipping_price", "/orders/*/source_name", "/orders/*/subtotal_price", "/orders/*/test", "/orders/*/token"]}}], "prompt_tokens": 625, "output_tokens": 112, "seconds": 5.587}
-{"key": "ae26fa75c097e6ce1e1ca29c", "text": "100.20", "calls": [], "prompt_tokens": 1889, "output_tokens": 7, "seconds": 2.513}
-{"key": "db7b9934a3d64564f07c748d", "text": "refunded", "calls": [], "prompt_tokens": 622, "output_tokens": 3, "seconds": 0.744}
-{"key": "e05a0232e11d054fcd0e8c18", "text": "7", "calls": [], "prompt_tokens": 626, "output_tokens": 2, "seconds": 0.682}
-{"key": "a9ceef3903c1c92dfa49e3ef", "text": "3872,3525", "calls": [], "prompt_tokens": 618, "output_tokens": 10, "seconds": 1.034}
-{"key": "fdddbb9a7810d0c82f20f77e", "text": "24", "calls": [], "prompt_tokens": 686, "output_tokens": 3, "seconds": 1.014}
-{"key": "bc485d494a26504d150cbd1f", "text": "heavy snow", "calls": [], "prompt_tokens": 684, "output_tokens": 3, "seconds": 0.989}
-{"key": "e026fe2ff9427abaed72fff3", "text": "2026-11-22", "calls": [], "prompt_tokens": 679, "output_tokens": 11, "seconds": 1.329}
-{"key": "6037245319e583149f33334f", "text": "13", "calls": [], "prompt_tokens": 686, "output_tokens": 3, "seconds": 1.002}
-{"key": "0cb5ba659d09fb70ed43ed74", "text": "7", "calls": [], "prompt_tokens": 683, "output_tokens": 2, "seconds": 0.945}
-{"key": "6abc2d3bb09bb7ecf395864c", "text": "heavy snow", "calls": [], "prompt_tokens": 681, "output_tokens": 3, "seconds": 0.977}
-{"key": "dc11a550e62099a40d93446b", "text": "2026-11-19", "calls": [], "prompt_tokens": 676, "output_tokens": 11, "seconds": 1.048}
-{"key": "531b7533fb458453adeee43b", "text": "4", "calls": [], "prompt_tokens": 683, "output_tokens": 2, "seconds": 0.982}
-{"key": "640b185f080baf4313dd9ea8", "text": "7", "calls": [], "prompt_tokens": 686, "output_tokens": 2, "seconds": 0.943}
-{"key": "521e0fc8048d4c8b28cdf4b6", "text": "overcast", "calls": [], "prompt_tokens": 684, "output_tokens": 3, "seconds": 1.017}
-{"key": "e4716a89d0d14a026b61d7f8", "text": "2026-11-18", "calls": [], "prompt_tokens": 679, "output_tokens": 11, "seconds": 1.06}
-{"key": "51c64bafcf8fb727b171e1ad", "text": "-1", "calls": [], "prompt_tokens": 686, "output_tokens": 3, "seconds": 0.987}
-{"key": "ac0805c7e5248f5d5ae58376", "text": "SK626", "calls": [], "prompt_tokens": 608, "output_tokens": 5, "seconds": 0.788}
-{"key": "56528ac9d032e8ef05072c04", "text": "Skylark Air", "calls": [], "prompt_tokens": 613, "output_tokens": 5, "seconds": 0.801}
-{"key": "b7e8e45e79a6df2b48adbc63", "text": "16:32", "calls": [], "prompt_tokens": 609, "output_tokens": 6, "seconds": 0.831}
-{"key": "6b392af71989d8dfddf0052d", "text": "0", "calls": [], "prompt_tokens": 609, "output_tokens": 2, "seconds": 0.665}
-{"key": "ab0ab1ec1d061f7a124a122a", "text": "OR483", "calls": [], "prompt_tokens": 608, "output_tokens": 5, "seconds": 0.788}
-{"key": "1713c02715d6120a90a2a174", "text": "Orbit Jet", "calls": [], "prompt_tokens": 613, "output_tokens": 4, "seconds": 0.76}
-{"key": "c46c387a345622b913c763b4", "text": "19:15", "calls": [], "prompt_tokens": 609, "output_tokens": 6, "seconds": 0.869}
-{"key": "3d93be073da313b6b038db1a", "text": "1", "calls": [], "prompt_tokens": 609, "output_tokens": 2, "seconds": 0.69}
-{"key": "a63e586b5e11f32ce9d5078d", "text": "SK110", "calls": [], "prompt_tokens": 608, "output_tokens": 5, "seconds": 0.869}
-{"key": "20d1e79a4ad21e201caf6cdf", "text": "Vento", "calls": [], "prompt_tokens": 613, "output_tokens": 3, "seconds": 0.728}
-{"key": "4810c295b8200b07ac43cc3d", "text": "12:55", "calls": [], "prompt_tokens": 609, "output_tokens": 6, "seconds": 0.838}
-{"key": "0f8e3d6c9335684ed09fab06", "text": "1", "calls": [], "prompt_tokens": 609, "output_tokens": 2, "seconds": 0.676}
-{"key": "6faf607b7546984fdbf2bef9", "text": "tomas-marsh", "calls": [], "prompt_tokens": 2358, "output_tokens": 5, "seconds": 4.535}
-{"key": "d2aa5a974baf16a6ea9a3ff5", "text": "Spring cleanup", "calls": [], "prompt_tokens": 2357, "output_tokens": 3, "seconds": 4.242}
-{"key": "f740d501b4e65ed97e556f7d", "text": "29", "calls": [], "prompt_tokens": 2356, "output_tokens": 3, "seconds": 4.169}
-{"key": "990db827244867f722216638", "text": "jonas-falk", "calls": [], "prompt_tokens": 2420, "output_tokens": 5, "seconds": 4.535}
-{"key": "59da40c4279e529bde2573f7", "text": "Autumn polish", "calls": [], "prompt_tokens": 2419, "output_tokens": 4, "seconds": 4.49}
-{"key": "08ae01a7ce25364349538c21", "text": "24", "calls": [], "prompt_tokens": 2418, "output_tokens": 3, "seconds": 4.454}
-{"key": "cf6eb042c5218fa732635928", "text": "odile-brandt", "calls": [], "prompt_tokens": 2418, "output_tokens": 5, "seconds": 4.529}
-{"key": "b1c9b061ab5514256316917f", "text": "Spring cleanup", "calls": [], "prompt_tokens": 2417, "output_tokens": 3, "seconds": 4.432}
-{"key": "b78f338428cf4edb941c67a5", "text": "1", "calls": [], "prompt_tokens": 2416, "output_tokens": 2, "seconds": 4.363}
-{"key": "90d33b94804006ca25d539cc", "text": "Porto", "calls": [], "prompt_tokens": 1784, "output_tokens": 3, "seconds": 3.248}
-{"key": "ea4bb42e73dde307d7ddd317", "text": "FRIEND24", "calls": [], "prompt_tokens": 1785, "output_tokens": 5, "seconds": 3.317}
-{"key": "8a2a3c32732b0132129159eb", "text": "Ravi Winters", "calls": [], "prompt_tokens": 1788, "output_tokens": 5, "seconds": 3.277}
-{"key": "68811ecd1ed1257c07a4a9fd", "text": "Porto", "calls": [], "prompt_tokens": 1783, "output_tokens": 3, "seconds": 3.208}
-{"key": "6037df9b2c0096c9069acf38", "text": "FRIEND12", "calls": [], "prompt_tokens": 1784, "output_tokens": 5, "seconds": 3.317}
-{"key": "ae114adfd03c751583c8172f", "text": "Ines Novak", "calls": [], "prompt_tokens": 1787, "output_tokens": 5, "seconds": 3.302}
-{"key": "bf23bb4e83579cea7e0a32f9", "text": "Lisbon", "calls": [], "prompt_tokens": 1798, "output_tokens": 4, "seconds": 3.277}
-{"key": "db6a01f57946be21eb68bbd4", "text": "SUN10", "calls": [], "prompt_tokens": 1799, "output_tokens": 5, "seconds": 3.31}
-{"key": "32dbfbddcfc7396bf4aa6dc3", "text": "Petra Winters", "calls": [], "prompt_tokens": 1802, "output_tokens": 5, "seconds": 3.336}
-{"key": "3b7def8d6932bdd6bcdd7771", "text": "50", "calls": [], "prompt_tokens": 1459, "output_tokens": 3, "seconds": 2.591}
-{"key": "7f3d9abbb397400f7882f6c3", "text": "07:16", "calls": [], "prompt_tokens": 1453, "output_tokens": 6, "seconds": 2.63}
-{"key": "27e71dcfe0ec4ccf94892e08", "text": "43", "calls": [], "prompt_tokens": 1455, "output_tokens": 3, "seconds": 2.54}
-{"key": "0b3c3e9871b65bbb0ba7e700", "text": "63", "calls": [], "prompt_tokens": 1452, "output_tokens": 3, "seconds": 2.52}
-{"key": "c1843edecf4917586bfdba48", "text": "07:35", "calls": [], "prompt_tokens": 1446, "output_tokens": 6, "seconds": 2.608}
-{"key": "52f2970b8db7680792d276cc", "text": "92", "calls": [], "prompt_tokens": 1448, "output_tokens": 3, "seconds": 2.544}
-{"key": "3f5b877a972d53ce949b4fc0", "text": "77", "calls": [], "prompt_tokens": 1457, "output_tokens": 3, "seconds": 2.549}
-{"key": "abfd613ec583e2c8f55a8d12", "text": "07:46", "calls": [], "prompt_tokens": 1451, "output_tokens": 6, "seconds": 2.609}
-{"key": "6f76ad92cd74f85b995462b7", "text": "48", "calls": [], "prompt_tokens": 1453, "output_tokens": 3, "seconds": 2.53}
-{"key": "ef9868125e751020ca4b425d", "text": "Boeing 737-800", "calls": [], "prompt_tokens": 1446, "output_tokens": 11, "seconds": 2.873}
-{"key": "e87e777e7d8768dccf810538", "text": "23", "calls": [], "prompt_tokens": 1450, "output_tokens": 3, "seconds": 2.511}
-{"key": "3d8e5582e9c889a544e093cf", "text": "142", "calls": [], "prompt_tokens": 1449, "output_tokens": 4, "seconds": 2.543}
-{"key": "712ab0708d05c18c0ee505ac", "text": "Boeing 737-800", "calls": [], "prompt_tokens": 1455, "output_tokens": 11, "seconds": 2.866}
-{"key": "ee3a8e28a41853158fe3071b", "text": "20", "calls": [], "prompt_tokens": 1459, "output_tokens": 3, "seconds": 2.54}
-{"key": "ec664ca1778d085375ad1b46", "text": "262", "calls": [], "prompt_tokens": 1458, "output_tokens": 4, "seconds": 2.547}
-{"key": "facfd7db4fef949c1825cffa", "text": "Airbus A320neo", "calls": [], "prompt_tokens": 1455, "output_tokens": 8, "seconds": 2.723}
-{"key": "aead1c3cf59d6aad3cc19c83", "text": "15", "calls": [], "prompt_tokens": 1459, "output_tokens": 3, "seconds": 2.521}
-{"key": "66baf11fb056c1af9d6ec5ca", "text": "247", "calls": [], "prompt_tokens": 1458, "output_tokens": 4, "seconds": 2.542}
-{"key": "70eaf5d2862edc8854fd9dc9", "text": "tomas-marsh", "calls": [], "prompt_tokens": 1107, "output_tokens": 5, "seconds": 2.207}
-{"key": "eb7cefff84564c04705cf038", "text": "Spring cleanup", "calls": [], "prompt_tokens": 1106, "output_tokens": 3, "seconds": 2.019}
-{"key": "6af181c53477a06d780dd1b9", "text": "29", "calls": [], "prompt_tokens": 1105, "output_tokens": 3, "seconds": 2.051}
-{"key": "fbc2a916590fed4b72c2a492", "text": "jonas-falk", "calls": [], "prompt_tokens": 1136, "output_tokens": 5, "seconds": 2.15}
-{"key": "b3ac2d25517f7aaab8563d31", "text": "Autumn polish", "calls": [], "prompt_tokens": 1135, "output_tokens": 4, "seconds": 2.09}
-{"key": "c39f32c1828141e2212d89bf", "text": "24", "calls": [], "prompt_tokens": 1134, "output_tokens": 3, "seconds": 2.051}
-{"key": "f939afad6b967625c179f18c", "text": "odile-brandt", "calls": [], "prompt_tokens": 1135, "output_tokens": 5, "seconds": 2.13}
-{"key": "f4d0db16bf5afcaf45bcf39a", "text": "Spring cleanup", "calls": [], "prompt_tokens": 1134, "output_tokens": 3, "seconds": 2.044}
-{"key": "2b4b71f443607eebffe691eb", "text": "1", "calls": [], "prompt_tokens": 1133, "output_tokens": 2, "seconds": 2.011}
-{"key": "6fc06c8ac608b02e06f26e4d", "text": "Porto", "calls": [], "prompt_tokens": 1756, "output_tokens": 3, "seconds": 3.175}
-{"key": "7388a06d80a26ecb2803bbc0", "text": "FRIEND24", "calls": [], "prompt_tokens": 1757, "output_tokens": 5, "seconds": 3.269}
-{"key": "d29cfe59133d4035eb889efe", "text": "Ravi Winters", "calls": [], "prompt_tokens": 1760, "output_tokens": 5, "seconds": 3.268}
-{"key": "4b9cd9e1e34b9fd5f21c2948", "text": "Porto", "calls": [], "prompt_tokens": 1755, "output_tokens": 3, "seconds": 3.22}
-{"key": "a58ff4cf0dbfc180ef8b7705", "text": "FRIEND12", "calls": [], "prompt_tokens": 1756, "output_tokens": 5, "seconds": 3.281}
-{"key": "13ef533e0ca4ab8884e04b1b", "text": "Ines Novak", "calls": [], "prompt_tokens": 1759, "output_tokens": 5, "seconds": 3.335}
-{"key": "39bc966b3eea782a97376acc", "text": "Lisbon", "calls": [], "prompt_tokens": 1770, "output_tokens": 4, "seconds": 3.27}
-{"key": "1ed6753783c0a4c687c062c6", "text": "SUN10", "calls": [], "prompt_tokens": 1771, "output_tokens": 5, "seconds": 3.335}
-{"key": "a2b44ab9e1ccd7dec83d21f1", "text": "Petra Winters", "calls": [], "prompt_tokens": 1774, "output_tokens": 5, "seconds": 3.332}
-{"key": "a44fe36a593b63036ae17790", "text": "yuki-ortega", "calls": [], "prompt_tokens": 292, "output_tokens": 6, "seconds": 0.655}
-{"key": "092e1ba6d7b73a2abde54268", "text": "Wrong total when saving a draft", "calls": [], "prompt_tokens": 291, "output_tokens": 7, "seconds": 0.647}
-{"key": "599e39bab8005e13b08ff3a2", "text": "0", "calls": [], "prompt_tokens": 290, "output_tokens": 2, "seconds": 0.436}
-{"key": "d22d3008cbbb37b530ad8b2c", "text": "ravi-marsh", "calls": [], "prompt_tokens": 296, "output_tokens": 5, "seconds": 0.564}
-{"key": "bd8c10e3bf295f88b2368b97", "text": "Blank page when rotating the phone", "calls": [], "prompt_tokens": 295, "output_tokens": 7, "seconds": 0.642}
-{"key": "31e6d19a91769f72ded28646", "text": "7", "calls": [], "prompt_tokens": 294, "output_tokens": 2, "seconds": 0.443}
-{"key": "61d5613851163a737de357d9", "text": "jonas-okafor", "calls": [], "prompt_tokens": 296, "output_tokens": 6, "seconds": 0.61}
-{"key": "b7bfae710b89f0c4b20cf041", "text": "Typo shown when exporting to CSV", "calls": [], "prompt_tokens": 295, "output_tokens": 8, "seconds": 0.689}
-{"key": "0a38ee224a16191b58a51bce", "text": "0", "calls": [], "prompt_tokens": 294, "output_tokens": 2, "seconds": 0.441}
-{"key": "8d0c64ec49d458077597ab00", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 281, "output_tokens": 3, "seconds": 0.482}
-{"key": "a23282b08c1710ca7f1c80ee", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 282, "output_tokens": 3, "seconds": 0.482}
-{"key": "07ca447d143833897286a88e", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 285, "output_tokens": 3, "seconds": 0.478}
-{"key": "c783ea34a6f4c44e15a362f0", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 284, "output_tokens": 3, "seconds": 0.476}
-{"key": "6115cb0dd956ee4d532c00a6", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 285, "output_tokens": 3, "seconds": 0.474}
-{"key": "5f555a29549cc8aff7adec4f", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 288, "output_tokens": 3, "seconds": 0.479}
-{"key": "0303aab49e098cc796d17c9c", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 284, "output_tokens": 3, "seconds": 0.475}
-{"key": "91fb0ef4288bf2af64618730", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 285, "output_tokens": 3, "seconds": 0.477}
-{"key": "b77d4fb444ad833e92cb9330", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 288, "output_tokens": 3, "seconds": 0.476}
-{"key": "be7b855c25e838d7fc2176cb", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 532, "output_tokens": 3, "seconds": 0.969}
-{"key": "d313462680b64e53bafe2522", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 526, "output_tokens": 3, "seconds": 0.982}
-{"key": "18b66384d5ab6ac86540e36b", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 528, "output_tokens": 3, "seconds": 0.969}
-{"key": "82b269c6cdb21953bb145e75", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 527, "output_tokens": 3, "seconds": 0.979}
-{"key": "1b85e4f4be0b2f969e346b97", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 521, "output_tokens": 3, "seconds": 0.966}
-{"key": "3dd46bb89a2f122f2e162792", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 523, "output_tokens": 3, "seconds": 0.975}
-{"key": "1746219bc3b506775d618774", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 534, "output_tokens": 3, "seconds": 0.948}
-{"key": "795c7b47242875f64059c0cf", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 528, "output_tokens": 3, "seconds": 0.96}
-{"key": "bbc71b551bc28808b81449ea", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 530, "output_tokens": 3, "seconds": 0.965}
-{"key": "57fab2ed0349e20382d15a09", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 343, "output_tokens": 3, "seconds": 0.679}
-{"key": "a5af690a571f57ea4c96ffe2", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 347, "output_tokens": 3, "seconds": 0.689}
-{"key": "666af16da41d6ecf67483b48", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 346, "output_tokens": 3, "seconds": 0.669}
-{"key": "82d2cd552d934c59cef8f62c", "text": "Orbit Jet", "calls": [], "prompt_tokens": 343, "output_tokens": 4, "seconds": 0.706}
-{"key": "fe29c392b61453c21743b30b", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 347, "output_tokens": 3, "seconds": 0.669}
-{"key": "1633288a61ee3d688b4fb2b3", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 346, "output_tokens": 3, "seconds": 0.681}
-{"key": "4e1cc1bb9ee76c422d44aab5", "text": "Vento", "calls": [], "prompt_tokens": 343, "output_tokens": 3, "seconds": 0.676}
-{"key": "9c982794ba5e1f699afd2667", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 347, "output_tokens": 3, "seconds": 0.678}
-{"key": "13212468edb63a5e64332062", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 346, "output_tokens": 3, "seconds": 0.671}
-{"key": "8a69ce60923a6c2a82db4ada", "text": "yuki-ortega", "calls": [], "prompt_tokens": 261, "output_tokens": 6, "seconds": 0.418}
-{"key": "86f3fcfef2f198a4d51e5c6d", "text": "Wrong total when saving a draft", "calls": [], "prompt_tokens": 260, "output_tokens": 7, "seconds": 0.462}
-{"key": "316ad48537780b577c7b7960", "text": "22", "calls": [], "prompt_tokens": 259, "output_tokens": 3, "seconds": 0.293}
-{"key": "d021eaf2fc97605d596e571f", "text": "ravi-marsh", "calls": [], "prompt_tokens": 265, "output_tokens": 5, "seconds": 0.384}
-{"key": "d0e001b5015d2df2f525e23a", "text": "Blank page when rotating the phone", "calls": [], "prompt_tokens": 264, "output_tokens": 7, "seconds": 0.47}
-{"key": "660aa7fc5f358f71449e5002", "text": "7", "calls": [], "prompt_tokens": 263, "output_tokens": 2, "seconds": 0.261}
-{"key": "dda66aacbb297b697cd7df89", "text": "jonas-okafor", "calls": [], "prompt_tokens": 265, "output_tokens": 6, "seconds": 0.425}
-{"key": "1ad5d8e802a6c1d4d7946264", "text": "Typo shown when exporting to CSV", "calls": [], "prompt_tokens": 264, "output_tokens": 8, "seconds": 0.507}
-{"key": "e40cb28ac26beff9cf8ac9c8", "text": "13", "calls": [], "prompt_tokens": 263, "output_tokens": 3, "seconds": 0.296}
-{"key": "0304c474a624ff66f2047f20", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 321, "output_tokens": 3, "seconds": 0.463}
-{"key": "0904339f841b717b78e48ad2", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 322, "output_tokens": 3, "seconds": 0.465}
-{"key": "e668c7197faefa1d610bc155", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 325, "output_tokens": 3, "seconds": 0.464}
-{"key": "626f39e2761e15f8a284ab7e", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 323, "output_tokens": 3, "seconds": 0.47}
-{"key": "61b674f98758feb3ded4d94a", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 324, "output_tokens": 3, "seconds": 0.486}
-{"key": "def2c6b9e3dcaf038337ae09", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 327, "output_tokens": 3, "seconds": 0.469}
-{"key": "304e5edb3734b1ae361166e9", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 324, "output_tokens": 3, "seconds": 0.468}
-{"key": "9f3799721eb5ce77c11ecc50", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 325, "output_tokens": 3, "seconds": 0.472}
-{"key": "ebfc112a613694c267e563f0", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 328, "output_tokens": 3, "seconds": 0.478}
-{"key": "580ec2c1671a51f80fd2b2e0", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 408, "output_tokens": 3, "seconds": 0.663}
-{"key": "f925027123cc04e92777b98b", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 402, "output_tokens": 3, "seconds": 0.684}
-{"key": "1d0855d0b72fde4eb26a4d89", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 404, "output_tokens": 3, "seconds": 0.688}
-{"key": "f7f62a387be6edf18fd04729", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 405, "output_tokens": 3, "seconds": 0.686}
-{"key": "90ceec09b3914b27df3b15ab", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 399, "output_tokens": 3, "seconds": 0.672}
-{"key": "cc01fef2b7d22cbd3b68008c", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 401, "output_tokens": 3, "seconds": 0.678}
-{"key": "df5604d5eef9aea588b40bfb", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 408, "output_tokens": 3, "seconds": 0.667}
-{"key": "7f413ba091e11d47b20268ea", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 402, "output_tokens": 3, "seconds": 0.677}
-{"key": "b6e5c5b8d84ad7d5d48604a8", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 404, "output_tokens": 3, "seconds": 0.68}
-{"key": "72c290160835f56e22407903", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 307, "output_tokens": 3, "seconds": 0.472}
-{"key": "5f092f98dffdcca3aefcc3dd", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 311, "output_tokens": 3, "seconds": 0.464}
-{"key": "1d15ebffea7608b17b792919", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 310, "output_tokens": 3, "seconds": 0.463}
-{"key": "daf447e7dd4ba041f011a2ea", "text": "Orbit Jet", "calls": [], "prompt_tokens": 307, "output_tokens": 4, "seconds": 0.504}
-{"key": "a83df0f6de1b9ba4c8c58b3b", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 311, "output_tokens": 3, "seconds": 0.461}
-{"key": "8dfed15bbe67f4c3d11c9e5f", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 310, "output_tokens": 3, "seconds": 0.462}
-{"key": "b90d9f411969ebbc3461cb3a", "text": "Vento", "calls": [], "prompt_tokens": 307, "output_tokens": 3, "seconds": 0.472}
-{"key": "65f6668d263f807f756012b1", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 311, "output_tokens": 3, "seconds": 0.461}
-{"key": "1ad03331a5caffdafd063991", "text": "1.5, 2.0, 2.5, 3.0, 3.5", "calls": [], "prompt_tokens": 310, "output_tokens": 24, "seconds": 1.333}
-{"key": "4c19edf4d6a949118323e334", "text": "yuki-ortega", "calls": [], "prompt_tokens": 580, "output_tokens": 6, "seconds": 1.021}
-{"key": "fc48444998a43cf1c38b6014", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/milestone"]}}], "prompt_tokens": 579, "output_tokens": 33, "seconds": 1.961}
-{"key": "be169d51117698764dfb3043", "text": "Spring cleanup", "calls": [], "prompt_tokens": 935, "output_tokens": 3, "seconds": 0.704}
-{"key": "92fbb5b92e90e7fedf87e66b", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/reactions"]}}], "prompt_tokens": 578, "output_tokens": 33, "seconds": 2.139}
-{"key": "24db27c8765e4b33bd2ba7f6", "text": "29", "calls": [], "prompt_tokens": 928, "output_tokens": 3, "seconds": 0.7}
-{"key": "349916f76cf13fc1c28f3a60", "text": "ravi-marsh", "calls": [], "prompt_tokens": 584, "output_tokens": 5, "seconds": 0.814}
-{"key": "5023d9ab0cdd800910850502", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/milestone"]}}], "prompt_tokens": 583, "output_tokens": 33, "seconds": 1.975}
-{"key": "87d9279cc7a1cfc0d24a71b6", "text": "Autumn polish", "calls": [], "prompt_tokens": 943, "output_tokens": 4, "seconds": 0.738}
-{"key": "d46c56272a76290393557282", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/reactions"]}}], "prompt_tokens": 582, "output_tokens": 33, "seconds": 2.096}
-{"key": "f7965224778007199e97deb1", "text": "24", "calls": [], "prompt_tokens": 937, "output_tokens": 3, "seconds": 0.699}
-{"key": "0c59d3973eced9f3d9deef38", "text": "jonas-okafor", "calls": [], "prompt_tokens": 584, "output_tokens": 6, "seconds": 0.821}
-{"key": "6ef7cac97dfa0cc2f9f72507", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/milestone"]}}], "prompt_tokens": 583, "output_tokens": 33, "seconds": 1.933}
-{"key": "ec88c8ed5cef06987391ac4c", "text": "Spring cleanup", "calls": [], "prompt_tokens": 944, "output_tokens": 3, "seconds": 0.696}
-{"key": "64d8a183407d0a5f27a5c792", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/reactions"]}}], "prompt_tokens": 582, "output_tokens": 33, "seconds": 1.952}
-{"key": "963e5036afd122eb18e0cb6e", "text": "1", "calls": [], "prompt_tokens": 935, "output_tokens": 2, "seconds": 0.651}
-{"key": "cf078b6063f7d8e007c2dfc8", "text": "toolshake_expand", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/shipping_address"]}}], "prompt_tokens": 618, "output_tokens": 37, "seconds": 2.1}
-{"key": "9cac6f612ea7b0f285b3edbb", "text": "Porto", "calls": [], "prompt_tokens": 1060, "output_tokens": 3, "seconds": 0.976}
-{"key": "c89a8cb00708ed2eb82e327a", "text": "toolshake_expand", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/discount_codes"]}}], "prompt_tokens": 619, "output_tokens": 37, "seconds": 2.157}
-{"key": "c82bc9e12ef2365ae40c4ebd", "text": "FRIEND24", "calls": [], "prompt_tokens": 946, "output_tokens": 5, "seconds": 0.784}
-{"key": "812537ed20daa3664d2d35f1", "text": "toolshake_expand with ref \"r1\" and fields including \"customer\"", "calls": [], "prompt_tokens": 622, "output_tokens": 16, "seconds": 1.275}
-{"key": "998195e205dccce2828b0ddf", "text": "toolshake_expand", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/shipping_address"]}}], "prompt_tokens": 620, "output_tokens": 37, "seconds": 2.116}
-{"key": "778a686ab35977441e001434", "text": "Porto", "calls": [], "prompt_tokens": 1064, "output_tokens": 3, "seconds": 0.978}
-{"key": "5de603db955e8035cfb2b0d7", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/discount_codes"]}}], "prompt_tokens": 621, "output_tokens": 33, "seconds": 1.983}
-{"key": "c12f2d6b78af54bfdca27cc2", "text": "FRIEND12", "calls": [], "prompt_tokens": 951, "output_tokens": 5, "seconds": 0.772}
-{"key": "797a260176469f4ff3ad6c91", "text": "toolshake_expand", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/customer"]}}], "prompt_tokens": 624, "output_tokens": 36, "seconds": 2.092}
-{"key": "8cb22b24d86d997370456a7f", "text": "Ines Novak", "calls": [], "prompt_tokens": 1034, "output_tokens": 5, "seconds": 1.057}
-{"key": "802098c0251b452e724acf26", "text": "toolshake_expand", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/shipping_address"]}}], "prompt_tokens": 621, "output_tokens": 37, "seconds": 2.135}
-{"key": "665bc3ed06d357ada220a4a0", "text": "Lisbon", "calls": [], "prompt_tokens": 1069, "output_tokens": 4, "seconds": 1.027}
-{"key": "7fd8691f94b27d14f412c83b", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/discount_codes"]}}], "prompt_tokens": 622, "output_tokens": 33, "seconds": 1.974}
-{"key": "521f58b37a14868acc6e1115", "text": "SUN10", "calls": [], "prompt_tokens": 953, "output_tokens": 5, "seconds": 0.781}
-{"key": "37d4373579aa482c8d369e69", "text": "toolshake_expand", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/customer"]}}], "prompt_tokens": 625, "output_tokens": 36, "seconds": 2.1}
-{"key": "4316667297165f70b4b550e7", "text": "Petra Winters", "calls": [], "prompt_tokens": 1038, "output_tokens": 5, "seconds": 1.06}
-{"key": "283b0cdc9f40e25f02d21f96", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/wind_gust_kph"]}}], "prompt_tokens": 690, "output_tokens": 36, "seconds": 2.362}
-{"key": "3c39553ca0f31fd6e891fa75", "text": "50", "calls": [], "prompt_tokens": 1095, "output_tokens": 3, "seconds": 0.702}
-{"key": "f38a6fd5266a0ad92128b930", "text": "toolshake_expand with ref \"r1\" and fields: /daily/*/astro, /daily/*/condition/code, /daily/*/condition/icon, /daily/*/feels_like_c, /daily/*/humidity, /daily/*/precipitation_in, /daily/*/pressure_mb, /daily/*/temp_min_f, /daily/*/uv_index, /daily/*/visibility_km, /daily/*/wind_degree, /daily/*/wind_gust_kph, /generation_ms, /location, /units", "calls": [], "prompt_tokens": 684, "output_tokens": 100, "seconds": 5.133}
-{"key": "92353973c1952bf13ca77132", "text": "toolshake_expand with ref \"r1\" and fields: humidity, temp_min_f, temp_max_f, condition, precipitation_mm, pressure_mb, wind_degree, wind_gust_kph, visibility_km, uv_index, astro, date_epoch, feels_like_c, precipitation_in, generation_ms, location, units.", "calls": [], "prompt_tokens": 686, "output_tokens": 65, "seconds": 3.608}
-{"key": "a6a7c9f0f5eda82d695c71ec", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/wind_gust_kph"]}}], "prompt_tokens": 687, "output_tokens": 36, "seconds": 2.351}
-{"key": "c52a3d08fb5e926ab5327689", "text": "63", "calls": [], "prompt_tokens": 1089, "output_tokens": 3, "seconds": 0.71}
-{"key": "e4baa28e4bfe89d201c7bdc2", "text": "toolshake_expand with ref \"r1\" and fields: /daily/*/astro, /daily/*/condition/code, /daily/*/condition/icon, /daily/*/feels_like_c, /daily/*/humidity, /daily/*/precipitation_in, /daily/*/pressure_mb, /daily/*/temp_min_f, /daily/*/uv_index, /daily/*/visibility_km, /daily/*/wind_degree, /daily/*/wind_gust_kph, /generation_ms, /location, /units", "calls": [], "prompt_tokens": 681, "output_tokens": 100, "seconds": 5.081}
-{"key": "4b7e489b2215b9d8e5793aba", "text": "toolshake_expand with ref \"r1\" and fields: humidity, temp_min_f, temp_max_f, condition, precipitation_mm, pressure_mb, wind_degree, wind_gust_kph, visibility_km, uv_index, astro, date_epoch, feels_like_c, precipitation_in, generation_ms, location, units", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["humidity", "temp_min_f", "temp_max_f", "condition", "precipitation_mm", "pressure_mb", "wind_degree", "wind_gust_kph", "visibility_km", "uv_index", "astro", "date_epoch", "feels_like_c", "precipitation_in", "generation_ms", "location", "units"]}}], "prompt_tokens": 683, "output_tokens": 164, "seconds": 7.618}
-{"key": "e1cc55a014b4e906e148fe7f", "text": "92", "calls": [], "prompt_tokens": 2133, "output_tokens": 3, "seconds": 2.857}
-{"key": "185dd96ae6056667d74afd59", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/wind_gust_kph"]}}], "prompt_tokens": 690, "output_tokens": 36, "seconds": 2.121}
-{"key": "b7b4a9907cafa83383ca98b4", "text": "77", "calls": [], "prompt_tokens": 1095, "output_tokens": 3, "seconds": 0.692}
-{"key": "862f5da49b214e8d63f94fca", "text": "toolshake_expand with ref \"r1\" and fields: /daily/*/astro, /daily/*/condition/code, /daily/*/condition/icon, /daily/*/feels_like_c, /daily/*/humidity, /daily/*/precipitation_in, /daily/*/pressure_mb, /daily/*/temp_min_f, /daily/*/uv_index, /daily/*/visibility_km, /daily/*/wind_degree, /daily/*/wind_gust_kph, /generation_ms, /location, /units", "calls": [], "prompt_tokens": 684, "output_tokens": 100, "seconds": 5.023}
-{"key": "9b84d3ece8f0546ae98c75de", "text": "toolshake_expand with ref \"r1\" and fields: humidity, precipitation_in, pressure_mb, temp_min_f, uv_index, visibility_km, wind_degree, wind_gust_kph, condition.code, condition.icon, generation_ms, location, units.", "calls": [], "prompt_tokens": 686, "output_tokens": 53, "seconds": 3.042}
-{"key": "e109f488a91c8461499a0d30", "text": "toolshake_expand with ref \"r1\" and fields: aircraft, arrival, baggage, booking_token, co2_kg, duration, id, instant_ticketing_required, last_ticketing_date, seats_left, source, type", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["aircraft", "arrival", "baggage", "booking_token", "co2_kg", "duration", "id", "instant_ticketing_required", "last_ticketing_date", "seats_left", "source", "type"]}}], "prompt_tokens": 609, "output_tokens": 123, "seconds": 5.695}
-{"key": "7ac8fb7345a4ff00d854b783", "text": "Boeing 737-800", "calls": [], "prompt_tokens": 1720, "output_tokens": 11, "seconds": 2.448}
-{"key": "ec686ac04c039cbd0930041f", "text": "toolshake_expand(ref=\"r1\", fields=[\"baggage\"])", "calls": [], "prompt_tokens": 613, "output_tokens": 14, "seconds": 1.231}
-{"key": "9f0e0df92db8fdd188fbe50e", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/offers/*/co2_kg"]}}], "prompt_tokens": 612, "output_tokens": 35, "seconds": 2.017}
-{"key": "b91b1ff353dc29cd47626858", "text": "142", "calls": [], "prompt_tokens": 898, "output_tokens": 4, "seconds": 0.534}
-{"key": "4fe85bd893e771b19c220bb1", "text": "Orbit Jet", "calls": [], "prompt_tokens": 609, "output_tokens": 4, "seconds": 0.768}
-{"key": "38544a7fb674a1d4b6f32760", "text": "toolshake_expand(ref=\"r1\", fields=[\"baggage\"])", "calls": [], "prompt_tokens": 613, "output_tokens": 14, "seconds": 1.148}
-{"key": "33da578b884216b68e02d35e", "text": "toolshake_expand(ref=\"r1\", fields=[\"co2_kg\"])", "calls": [], "prompt_tokens": 612, "output_tokens": 16, "seconds": 1.262}
-{"key": "be00c9e8a28c50059dbf0ee4", "text": "toolshake_expand with ref \"r1\" and fields \"/offers/*/aircraft\"", "calls": [], "prompt_tokens": 609, "output_tokens": 18, "seconds": 1.323}
-{"key": "badfe6a847cc568268eae897", "text": "toolshake_expand(ref=\"r1\", fields=[\"baggage\"])", "calls": [], "prompt_tokens": 613, "output_tokens": 14, "seconds": 1.157}
-{"key": "87667ff1b4cd55ef0df96305", "text": "toolshake_expand(ref=\"r1\", fields=[\"co2_kg\"])", "calls": [], "prompt_tokens": 612, "output_tokens": 16, "seconds": 1.23}
+{"key": "bebc2b6be1589a7bf7698dfa", "text": "Wrong total when pasting an image", "calls": [], "prompt_tokens": 2333, "output_tokens": 8, "seconds": 4.488}
+{"key": "84189be549ff550c2427c696", "text": "petra-ueda", "calls": [], "prompt_tokens": 2337, "output_tokens": 6, "seconds": 4.349}
+{"key": "731bf664b6061431659ce2f0", "text": "17", "calls": [], "prompt_tokens": 2333, "output_tokens": 3, "seconds": 4.194}
+{"key": "7c91d127ceb38dee993b251d", "text": "441", "calls": [], "prompt_tokens": 2331, "output_tokens": 4, "seconds": 4.271}
+{"key": "3d155a64cf01d12413f1fd41", "text": "Slow response when logging in twice", "calls": [], "prompt_tokens": 2417, "output_tokens": 7, "seconds": 4.621}
+{"key": "b2b56dc8cd006d925266cc0c", "text": "odile-marsh", "calls": [], "prompt_tokens": 2421, "output_tokens": 5, "seconds": 4.595}
+{"key": "cfb4fe4fb17870e26de9cad2", "text": "2", "calls": [], "prompt_tokens": 2417, "output_tokens": 2, "seconds": 4.455}
+{"key": "126ebb9c3c236f22c061523b", "text": "215,180", "calls": [], "prompt_tokens": 2415, "output_tokens": 8, "seconds": 4.734}
+{"key": "778e6e98d5191fa8e74424a8", "text": "Slow response when searching with umlauts", "calls": [], "prompt_tokens": 2408, "output_tokens": 10, "seconds": 4.793}
+{"key": "a35b4788a1027a2edae29b73", "text": "ravi-ortega", "calls": [], "prompt_tokens": 2412, "output_tokens": 6, "seconds": 4.599}
+{"key": "359f431c49d59deed9204845", "text": "17", "calls": [], "prompt_tokens": 2408, "output_tokens": 3, "seconds": 4.397}
+{"key": "060ef0b18dccb9c4c5d5db13", "text": "973,711", "calls": [], "prompt_tokens": 2406, "output_tokens": 8, "seconds": 4.698}
+{"key": "e9af182b1e90a0717dc84064", "text": "685.00", "calls": [], "prompt_tokens": 1800, "output_tokens": 7, "seconds": 3.451}
+{"key": "1c13e15e6717f7e96cb31c1e", "text": "refunded", "calls": [], "prompt_tokens": 1797, "output_tokens": 3, "seconds": 3.205}
+{"key": "3ee1dfcc5abedd6dff0dabd5", "text": "6", "calls": [], "prompt_tokens": 1802, "output_tokens": 2, "seconds": 3.206}
+{"key": "ce70a8024b29e9a3e9528082", "text": "6241,5898", "calls": [], "prompt_tokens": 1793, "output_tokens": 10, "seconds": 3.514}
+{"key": "56ea238b813963eb037a5c06", "text": "1489.90", "calls": [], "prompt_tokens": 1787, "output_tokens": 8, "seconds": 3.434}
+{"key": "332d40b14f2f56f5d7b72c1b", "text": "refunded", "calls": [], "prompt_tokens": 1784, "output_tokens": 3, "seconds": 3.247}
+{"key": "20abdf556c312f2640d85632", "text": "9", "calls": [], "prompt_tokens": 1788, "output_tokens": 2, "seconds": 3.183}
+{"key": "8877949f22e128010c919389", "text": "5293,8045,4618", "calls": [], "prompt_tokens": 1780, "output_tokens": 15, "seconds": 3.737}
+{"key": "594f024087d8eea27f6d9c11", "text": "342.20", "calls": [], "prompt_tokens": 1786, "output_tokens": 7, "seconds": 3.443}
+{"key": "ce434d0f7f5a8b910b98ec55", "text": "pending", "calls": [], "prompt_tokens": 1783, "output_tokens": 2, "seconds": 3.17}
+{"key": "ce9d532564c5b14b8bf5e0ad", "text": "7", "calls": [], "prompt_tokens": 1788, "output_tokens": 2, "seconds": 3.195}
+{"key": "0b289c81842bd31bfe38cfcf", "text": "9774", "calls": [], "prompt_tokens": 1779, "output_tokens": 5, "seconds": 3.299}
+{"key": "63a80aba1c9c7a50480cb210", "text": "5", "calls": [], "prompt_tokens": 1453, "output_tokens": 2, "seconds": 2.487}
+{"key": "acc3387af467c4faae677ec2", "text": "thick fog", "calls": [], "prompt_tokens": 1451, "output_tokens": 4, "seconds": 2.537}
+{"key": "9dd700116f45621c63c55912", "text": "2026-11-17", "calls": [], "prompt_tokens": 1446, "output_tokens": 11, "seconds": 2.854}
+{"key": "9308331e70fd39ec20c39340", "text": "0", "calls": [], "prompt_tokens": 1453, "output_tokens": 2, "seconds": 2.467}
+{"key": "a7fdf75c1ebbc9bd24073ca4", "text": "11", "calls": [], "prompt_tokens": 1448, "output_tokens": 3, "seconds": 2.508}
+{"key": "92f986deccfaf19b6152b2ba", "text": "drizzle", "calls": [], "prompt_tokens": 1446, "output_tokens": 3, "seconds": 2.495}
+{"key": "627317c5aae6f12c9c4d40d3", "text": "2026-11-20", "calls": [], "prompt_tokens": 1441, "output_tokens": 11, "seconds": 2.861}
+{"key": "0a841831e90795997bb03f37", "text": "4", "calls": [], "prompt_tokens": 1448, "output_tokens": 2, "seconds": 2.441}
+{"key": "dfba92a66d0607fd363997db", "text": "19", "calls": [], "prompt_tokens": 1452, "output_tokens": 3, "seconds": 2.468}
+{"key": "cd15169f73c35e92aa1b879d", "text": "thunderstorm", "calls": [], "prompt_tokens": 1450, "output_tokens": 4, "seconds": 2.584}
+{"key": "8bd9d37532629c4fd241367a", "text": "2026-11-25", "calls": [], "prompt_tokens": 1445, "output_tokens": 11, "seconds": 2.852}
+{"key": "601aa76cf8f4c3643ede04c5", "text": "14", "calls": [], "prompt_tokens": 1452, "output_tokens": 3, "seconds": 2.513}
+{"key": "27ee5564aa942007332aee9d", "text": "VT325", "calls": [], "prompt_tokens": 1464, "output_tokens": 5, "seconds": 2.842}
+{"key": "b4bc07601e82b5f002980065", "text": "Vento", "calls": [], "prompt_tokens": 1469, "output_tokens": 3, "seconds": 2.751}
+{"key": "8e6d8313c4b2f3ab13dda80f", "text": "10:55", "calls": [], "prompt_tokens": 1465, "output_tokens": 6, "seconds": 2.885}
+{"key": "29029d65f945f08b3ae26b29", "text": "0", "calls": [], "prompt_tokens": 1465, "output_tokens": 2, "seconds": 2.679}
+{"key": "ea5c12599193e09dae25cfab", "text": "NA676", "calls": [], "prompt_tokens": 1448, "output_tokens": 5, "seconds": 2.565}
+{"key": "19da0eec4e24a94a1c603580", "text": "Vento", "calls": [], "prompt_tokens": 1453, "output_tokens": 3, "seconds": 2.513}
+{"key": "f243b2efb389f5ffd3967dc5", "text": "05:54", "calls": [], "prompt_tokens": 1449, "output_tokens": 6, "seconds": 2.631}
+{"key": "5093d7ac01b90bbd8d9e65e3", "text": "1", "calls": [], "prompt_tokens": 1449, "output_tokens": 2, "seconds": 2.473}
+{"key": "c45bf1b248e58e97bdeb886c", "text": "NA287", "calls": [], "prompt_tokens": 1462, "output_tokens": 5, "seconds": 2.828}
+{"key": "24441f78931b5d3f0803e112", "text": "Blue Lantern", "calls": [], "prompt_tokens": 1467, "output_tokens": 3, "seconds": 2.768}
+{"key": "0da805fc1580f92909fbedd9", "text": "09:47", "calls": [], "prompt_tokens": 1463, "output_tokens": 6, "seconds": 2.878}
+{"key": "4bb5d5143b31ae4bab0d4125", "text": "0", "calls": [], "prompt_tokens": 1463, "output_tokens": 2, "seconds": 2.737}
+{"key": "44f148581ecf7319fcaa18bf", "text": "Wrong total when pasting an image", "calls": [], "prompt_tokens": 1082, "output_tokens": 8, "seconds": 2.166}
+{"key": "a320fc6eeb9b500886daad2e", "text": "petra-ueda", "calls": [], "prompt_tokens": 1086, "output_tokens": 6, "seconds": 2.065}
+{"key": "36aad0e92556edd456300746", "text": "17", "calls": [], "prompt_tokens": 1082, "output_tokens": 3, "seconds": 1.896}
+{"key": "ba603af9628428f1e5c86e12", "text": "441", "calls": [], "prompt_tokens": 1080, "output_tokens": 4, "seconds": 1.963}
+{"key": "bc26e091fa1b35ed10aeee44", "text": "Slow response when logging in twice", "calls": [], "prompt_tokens": 1135, "output_tokens": 7, "seconds": 2.234}
+{"key": "b399c562c76941d9c71292c8", "text": "odile-marsh", "calls": [], "prompt_tokens": 1139, "output_tokens": 5, "seconds": 2.147}
+{"key": "3ce2b45fd04627561d6318b9", "text": "2", "calls": [], "prompt_tokens": 1135, "output_tokens": 2, "seconds": 2.004}
+{"key": "1d8e0062a0fdce84d16a7b7f", "text": "215,180", "calls": [], "prompt_tokens": 1133, "output_tokens": 8, "seconds": 2.222}
+{"key": "36012b1d89e318ee0ae7892f", "text": "Slow response when searching with umlauts", "calls": [], "prompt_tokens": 1132, "output_tokens": 10, "seconds": 2.345}
+{"key": "3e6428bd1759f21419cfdeed", "text": "ravi-ortega", "calls": [], "prompt_tokens": 1136, "output_tokens": 6, "seconds": 2.175}
+{"key": "e4f4cac4fe50ab2b25ba974b", "text": "17", "calls": [], "prompt_tokens": 1132, "output_tokens": 3, "seconds": 2.057}
+{"key": "3816eb996829b5c2134bb706", "text": "973,711", "calls": [], "prompt_tokens": 1130, "output_tokens": 8, "seconds": 2.247}
+{"key": "1580a6cbd36591256316bc88", "text": "685.00", "calls": [], "prompt_tokens": 1772, "output_tokens": 7, "seconds": 3.393}
+{"key": "b2ff8f677cd305633b8679bd", "text": "refunded", "calls": [], "prompt_tokens": 1769, "output_tokens": 3, "seconds": 3.141}
+{"key": "d3f4f0839ecb5b101232354f", "text": "6", "calls": [], "prompt_tokens": 1774, "output_tokens": 2, "seconds": 3.155}
+{"key": "74c67689b887000ea799b206", "text": "6241,5898", "calls": [], "prompt_tokens": 1765, "output_tokens": 10, "seconds": 3.488}
+{"key": "e64c5c6dbb06865e8c91b0b0", "text": "1489.90", "calls": [], "prompt_tokens": 1759, "output_tokens": 8, "seconds": 3.381}
+{"key": "556f5f9ca695ea1a76b5a421", "text": "refunded", "calls": [], "prompt_tokens": 1756, "output_tokens": 3, "seconds": 3.197}
+{"key": "90eb6e80d77a09b43d72d3b4", "text": "9", "calls": [], "prompt_tokens": 1760, "output_tokens": 2, "seconds": 3.19}
+{"key": "97482f37d3aa918edd48c29c", "text": "5293,8045,4618", "calls": [], "prompt_tokens": 1752, "output_tokens": 15, "seconds": 3.709}
+{"key": "2a462102902b0664ad0c343a", "text": "342.20", "calls": [], "prompt_tokens": 1758, "output_tokens": 7, "seconds": 3.382}
+{"key": "3a22d00d4499b66b4b6f180e", "text": "pending", "calls": [], "prompt_tokens": 1755, "output_tokens": 2, "seconds": 3.164}
+{"key": "fa8393c370b5f0f4a5049b33", "text": "7", "calls": [], "prompt_tokens": 1760, "output_tokens": 2, "seconds": 3.168}
+{"key": "2eb12a1011c41b6a4b72f3d0", "text": "9774", "calls": [], "prompt_tokens": 1751, "output_tokens": 5, "seconds": 3.284}
+{"key": "b16a7cf6c7001438b07f33b5", "text": "Wrong total when pasting an image", "calls": [], "prompt_tokens": 285, "output_tokens": 8, "seconds": 0.72}
+{"key": "e17485ecfc12ac06df8e9e00", "text": "petra-ueda", "calls": [], "prompt_tokens": 289, "output_tokens": 6, "seconds": 0.607}
+{"key": "10f4d981c82cfcd36bf85791", "text": "17", "calls": [], "prompt_tokens": 285, "output_tokens": 3, "seconds": 0.473}
+{"key": "d26024f9c8b4d27d73b37a3f", "text": "441", "calls": [], "prompt_tokens": 283, "output_tokens": 4, "seconds": 0.514}
+{"key": "314dba6251ed9e4a4d4069f9", "text": "Slow response when logging in twice", "calls": [], "prompt_tokens": 292, "output_tokens": 7, "seconds": 0.639}
+{"key": "bfd4fd81cf9dff6ccad6fda1", "text": "odile-marsh", "calls": [], "prompt_tokens": 296, "output_tokens": 5, "seconds": 0.558}
+{"key": "e215002e247bcebf304ee2d1", "text": "2", "calls": [], "prompt_tokens": 292, "output_tokens": 2, "seconds": 0.432}
+{"key": "aa86809d8849416962156268", "text": "215,180", "calls": [], "prompt_tokens": 290, "output_tokens": 8, "seconds": 0.685}
+{"key": "df5bfd8a9298d2b158714543", "text": "Slow response when searching with umlauts", "calls": [], "prompt_tokens": 293, "output_tokens": 10, "seconds": 0.758}
+{"key": "74e60a7692cdd6c34596972f", "text": "ravi-ortega", "calls": [], "prompt_tokens": 297, "output_tokens": 6, "seconds": 0.597}
+{"key": "7108759861dd7fe1591b2ba4", "text": "17", "calls": [], "prompt_tokens": 293, "output_tokens": 3, "seconds": 0.473}
+{"key": "bd94609b08ed004059b751fd", "text": "973,711", "calls": [], "prompt_tokens": 291, "output_tokens": 8, "seconds": 0.676}
+{"key": "93f76a69a2d5b4efb6a4b3f5", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 288, "output_tokens": 3, "seconds": 0.477}
+{"key": "10d33679d9f4317f2ae1a078", "text": "refunded", "calls": [], "prompt_tokens": 285, "output_tokens": 3, "seconds": 0.472}
+{"key": "e34e0e26d97d81fc4d78eda1", "text": "6", "calls": [], "prompt_tokens": 290, "output_tokens": 2, "seconds": 0.431}
+{"key": "6d997423771da0aa4acf4efa", "text": "6241,5898", "calls": [], "prompt_tokens": 281, "output_tokens": 10, "seconds": 0.767}
+{"key": "21af9e4f22dcb3aab8beb8a9", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 288, "output_tokens": 3, "seconds": 0.473}
+{"key": "740811864ab482950167908c", "text": "refunded", "calls": [], "prompt_tokens": 285, "output_tokens": 3, "seconds": 0.474}
+{"key": "f5364d224a5fa92c05f0c11e", "text": "9", "calls": [], "prompt_tokens": 289, "output_tokens": 2, "seconds": 0.433}
+{"key": "31405ffd2e2c7ff3d21fa1d2", "text": "5293,8045,4618", "calls": [], "prompt_tokens": 281, "output_tokens": 15, "seconds": 0.94}
+{"key": "55e07d4ced38da7c8c126556", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 285, "output_tokens": 3, "seconds": 0.476}
+{"key": "39f0746d74a68978b80e2b1e", "text": "pending", "calls": [], "prompt_tokens": 282, "output_tokens": 2, "seconds": 0.43}
+{"key": "2da0052bd7b4b07fa6d9d2da", "text": "7", "calls": [], "prompt_tokens": 287, "output_tokens": 2, "seconds": 0.43}
+{"key": "eaec00561306e46a9988304d", "text": "9774", "calls": [], "prompt_tokens": 278, "output_tokens": 5, "seconds": 0.541}
+{"key": "b8e1e6a452648c284736371f", "text": "5", "calls": [], "prompt_tokens": 524, "output_tokens": 2, "seconds": 0.916}
+{"key": "6ff1ff6e0a41440c06a08171", "text": "thick fog", "calls": [], "prompt_tokens": 522, "output_tokens": 4, "seconds": 1.006}
+{"key": "55bc6e63056d030cb6484787", "text": "2026-11-17", "calls": [], "prompt_tokens": 517, "output_tokens": 11, "seconds": 1.303}
+{"key": "913e0d2b34c1d2e882eb81b0", "text": "0", "calls": [], "prompt_tokens": 524, "output_tokens": 2, "seconds": 0.906}
+{"key": "8b4ab547d91dae00fe0714c6", "text": "11", "calls": [], "prompt_tokens": 521, "output_tokens": 3, "seconds": 0.956}
+{"key": "0176fbe144cc4e880b23f9b3", "text": "drizzle", "calls": [], "prompt_tokens": 519, "output_tokens": 3, "seconds": 0.954}
+{"key": "0d7d3ede847fc456cf0a4323", "text": "2026-11-20", "calls": [], "prompt_tokens": 514, "output_tokens": 11, "seconds": 1.284}
+{"key": "d25b93a4fcee871834f06f9f", "text": "4", "calls": [], "prompt_tokens": 521, "output_tokens": 2, "seconds": 0.916}
+{"key": "cd269702d40a43201294c5cb", "text": "19", "calls": [], "prompt_tokens": 528, "output_tokens": 3, "seconds": 0.954}
+{"key": "0d4ab992f3a2b6e3dbdfa775", "text": "thunderstorm", "calls": [], "prompt_tokens": 526, "output_tokens": 4, "seconds": 0.991}
+{"key": "f8d02e650d75a1b3614d9119", "text": "2026-11-25", "calls": [], "prompt_tokens": 521, "output_tokens": 11, "seconds": 1.293}
+{"key": "5f24e6bc972c9ce42b5801cc", "text": "14", "calls": [], "prompt_tokens": 528, "output_tokens": 3, "seconds": 0.952}
+{"key": "0d05361ddbb1349fffd2f44f", "text": "SK722", "calls": [], "prompt_tokens": 342, "output_tokens": 5, "seconds": 0.749}
+{"key": "0a6d9a89539aeb781b8a27f5", "text": "Vento", "calls": [], "prompt_tokens": 347, "output_tokens": 3, "seconds": 0.669}
+{"key": "39e40b0884fbca8458208fdb", "text": "10:55", "calls": [], "prompt_tokens": 343, "output_tokens": 6, "seconds": 0.788}
+{"key": "9f375dd779318be8cbc13d56", "text": "0", "calls": [], "prompt_tokens": 343, "output_tokens": 2, "seconds": 0.627}
+{"key": "a9d6a7ce6ccfef3b0fc5b591", "text": "NA676", "calls": [], "prompt_tokens": 342, "output_tokens": 5, "seconds": 0.558}
+{"key": "141d6577d102d50419a4bf18", "text": "Vento", "calls": [], "prompt_tokens": 347, "output_tokens": 3, "seconds": 0.677}
+{"key": "341bc4f48c9671f0f78a10c2", "text": "05:54", "calls": [], "prompt_tokens": 343, "output_tokens": 6, "seconds": 0.792}
+{"key": "334158ae32cf2b77c8de660c", "text": "1", "calls": [], "prompt_tokens": 343, "output_tokens": 2, "seconds": 0.632}
+{"key": "0f13675a5005b3d6118eb702", "text": "NA287", "calls": [], "prompt_tokens": 342, "output_tokens": 5, "seconds": 0.577}
+{"key": "1a35aaa35368f540ac788309", "text": "Blue Lantern", "calls": [], "prompt_tokens": 347, "output_tokens": 3, "seconds": 0.677}
+{"key": "2e854964b366da6ccc349822", "text": "09:47", "calls": [], "prompt_tokens": 343, "output_tokens": 6, "seconds": 0.835}
+{"key": "c03792159a3e1e5c1144725e", "text": "0", "calls": [], "prompt_tokens": 343, "output_tokens": 2, "seconds": 0.625}
+{"key": "a15207b7d1cb354192986999", "text": "Wrong total when pasting an image", "calls": [], "prompt_tokens": 254, "output_tokens": 8, "seconds": 0.503}
+{"key": "cfb916ae9c9f7c11d1c07c51", "text": "petra-ueda", "calls": [], "prompt_tokens": 258, "output_tokens": 6, "seconds": 0.412}
+{"key": "28b4adba91352ade3d97c638", "text": "17", "calls": [], "prompt_tokens": 254, "output_tokens": 3, "seconds": 0.29}
+{"key": "8f1ae3922d5288acd08fae80", "text": "441", "calls": [], "prompt_tokens": 252, "output_tokens": 4, "seconds": 0.331}
+{"key": "62daaff1a663f4a239beb3e7", "text": "Slow response when logging in twice", "calls": [], "prompt_tokens": 261, "output_tokens": 7, "seconds": 0.455}
+{"key": "e7dd905986e9f491fa0b7833", "text": "odile-marsh", "calls": [], "prompt_tokens": 265, "output_tokens": 5, "seconds": 0.375}
+{"key": "905a2596e4eff6cb5e16b9e5", "text": "2", "calls": [], "prompt_tokens": 261, "output_tokens": 2, "seconds": 0.252}
+{"key": "35053c843bb4c4d4176f90c6", "text": "215,180", "calls": [], "prompt_tokens": 259, "output_tokens": 8, "seconds": 0.493}
+{"key": "5827244dceb8e1197c69baa8", "text": "Slow response when searching with umlauts", "calls": [], "prompt_tokens": 262, "output_tokens": 10, "seconds": 0.576}
+{"key": "2965db97990baf6da5f1f462", "text": "ravi-ortega", "calls": [], "prompt_tokens": 266, "output_tokens": 6, "seconds": 0.418}
+{"key": "bfcb92338575663c3f7a520c", "text": "17", "calls": [], "prompt_tokens": 262, "output_tokens": 3, "seconds": 0.294}
+{"key": "5bc1a471311b5ba1d8dc1602", "text": "973,711", "calls": [], "prompt_tokens": 260, "output_tokens": 8, "seconds": 0.495}
+{"key": "f3cc10f61927ab4946d7a811", "text": "685.00", "calls": [], "prompt_tokens": 328, "output_tokens": 7, "seconds": 0.63}
+{"key": "b772f7933511080efeb389cc", "text": "refunded", "calls": [], "prompt_tokens": 325, "output_tokens": 3, "seconds": 0.467}
+{"key": "5336c882670fd3053a3f3d60", "text": "6", "calls": [], "prompt_tokens": 330, "output_tokens": 2, "seconds": 0.424}
+{"key": "c05a767d367392e86efdf2d3", "text": "6241,5898", "calls": [], "prompt_tokens": 321, "output_tokens": 10, "seconds": 0.762}
+{"key": "af5e5387aeaa7db8d6d2ccb8", "text": "1489.90", "calls": [], "prompt_tokens": 329, "output_tokens": 8, "seconds": 0.676}
+{"key": "3dbe481301b97ac4ac9f4590", "text": "refunded", "calls": [], "prompt_tokens": 326, "output_tokens": 3, "seconds": 0.479}
+{"key": "ef54fa8131c93132b590b643", "text": "9", "calls": [], "prompt_tokens": 330, "output_tokens": 2, "seconds": 0.465}
+{"key": "518f4f5e88952bcba6db03af", "text": "5293,8045,4618", "calls": [], "prompt_tokens": 322, "output_tokens": 15, "seconds": 0.969}
+{"key": "9c4c27bbf5468bab31b695f5", "text": "342.20", "calls": [], "prompt_tokens": 325, "output_tokens": 7, "seconds": 0.622}
+{"key": "bfc05b61df280b4fe844a10e", "text": "pending", "calls": [], "prompt_tokens": 322, "output_tokens": 2, "seconds": 0.421}
+{"key": "c1dfee79a0a6f5e114fcdf3c", "text": "7", "calls": [], "prompt_tokens": 327, "output_tokens": 2, "seconds": 0.419}
+{"key": "e5fd9c734c467dd4275c5f46", "text": "9774", "calls": [], "prompt_tokens": 318, "output_tokens": 5, "seconds": 0.553}
+{"key": "97bd35f4f3fa2d748bec8dae", "text": "5", "calls": [], "prompt_tokens": 400, "output_tokens": 2, "seconds": 0.624}
+{"key": "a3654b8e1d8b5ea5da708892", "text": "thick fog", "calls": [], "prompt_tokens": 398, "output_tokens": 4, "seconds": 0.721}
+{"key": "f879c343a8576a1461518dae", "text": "2026-11-17", "calls": [], "prompt_tokens": 393, "output_tokens": 11, "seconds": 1.003}
+{"key": "7332d00dab317ee6bf0d8d6a", "text": "0", "calls": [], "prompt_tokens": 400, "output_tokens": 2, "seconds": 0.623}
+{"key": "b428aabb45a36b66f270b132", "text": "11", "calls": [], "prompt_tokens": 397, "output_tokens": 3, "seconds": 0.653}
+{"key": "2250eaec8771c3da826cedaa", "text": "drizzle", "calls": [], "prompt_tokens": 395, "output_tokens": 3, "seconds": 0.652}
+{"key": "cf1e39c81a6dab9ddb023957", "text": "2026-11-20", "calls": [], "prompt_tokens": 390, "output_tokens": 11, "seconds": 0.984}
+{"key": "d6dc0799f3c3502292784f91", "text": "4", "calls": [], "prompt_tokens": 397, "output_tokens": 2, "seconds": 0.613}
+{"key": "d21a9e3270facad34b504618", "text": "19", "calls": [], "prompt_tokens": 401, "output_tokens": 3, "seconds": 0.68}
+{"key": "e8d754ec60a6a571a0eea8e2", "text": "thunderstorm", "calls": [], "prompt_tokens": 399, "output_tokens": 4, "seconds": 0.725}
+{"key": "51d9bfc59c02683f6ff91b6b", "text": "2026-11-25", "calls": [], "prompt_tokens": 394, "output_tokens": 11, "seconds": 0.989}
+{"key": "fac4f1cbcf7135e1bbf53cf6", "text": "14", "calls": [], "prompt_tokens": 401, "output_tokens": 3, "seconds": 0.684}
+{"key": "e0084b675e52c3b79a71ed01", "text": "OR867", "calls": [], "prompt_tokens": 305, "output_tokens": 5, "seconds": 0.547}
+{"key": "417278d0648a871896090fd2", "text": "Vento", "calls": [], "prompt_tokens": 310, "output_tokens": 3, "seconds": 0.46}
+{"key": "88cbd8ae9d25ac993be8c6ab", "text": "10:55", "calls": [], "prompt_tokens": 306, "output_tokens": 6, "seconds": 0.579}
+{"key": "167b6aebd3400ea9198cff48", "text": "0", "calls": [], "prompt_tokens": 306, "output_tokens": 2, "seconds": 0.42}
+{"key": "add1e107ab96c0162b76a029", "text": "NA676", "calls": [], "prompt_tokens": 305, "output_tokens": 5, "seconds": 0.549}
+{"key": "e404f7dc419085766da2d125", "text": "Vento", "calls": [], "prompt_tokens": 310, "output_tokens": 3, "seconds": 0.457}
+{"key": "8422a8d7efdc30c46d485bb3", "text": "05:54", "calls": [], "prompt_tokens": 306, "output_tokens": 6, "seconds": 0.58}
+{"key": "5c00dc9a2e6d352fc2cb6d6e", "text": "1", "calls": [], "prompt_tokens": 306, "output_tokens": 2, "seconds": 0.434}
+{"key": "13214150de224c68b15ec8b3", "text": "NA287", "calls": [], "prompt_tokens": 305, "output_tokens": 5, "seconds": 0.548}
+{"key": "daaa09c4b1b790e3b1517ad8", "text": "Blue Lantern", "calls": [], "prompt_tokens": 310, "output_tokens": 3, "seconds": 0.461}
+{"key": "0d81ea05d3fb53651299bb04", "text": "09:47", "calls": [], "prompt_tokens": 306, "output_tokens": 6, "seconds": 0.585}
+{"key": "823c32108d241df5b3fb101b", "text": "0", "calls": [], "prompt_tokens": 306, "output_tokens": 2, "seconds": 0.416}
+{"key": "1d20332b0bc91bf81ee0c619", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/title"]}}], "prompt_tokens": 569, "output_tokens": 32, "seconds": 2.259}
+{"key": "f32346dd5e11deadbbe4a8a8", "text": "Wrong total when pasting an image", "calls": [], "prompt_tokens": 627, "output_tokens": 8, "seconds": 0.464}
+{"key": "8359a7ab07268ff8c250ff32", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/user/login"]}}], "prompt_tokens": 573, "output_tokens": 33, "seconds": 1.946}
+{"key": "4caaecf39873357b8ad777f1", "text": "petra-ueda", "calls": [], "prompt_tokens": 633, "output_tokens": 6, "seconds": 0.383}
+{"key": "17152b615277d24666b2a78b", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/comments"]}}], "prompt_tokens": 569, "output_tokens": 32, "seconds": 1.934}
+{"key": "aa268b297c6654d33a9799c6", "text": "17", "calls": [], "prompt_tokens": 627, "output_tokens": 3, "seconds": 0.257}
+{"key": "944db253b394fbc22c3efc86", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/labels/*/{color, default, id, node_id}", "/items/*/user/{avatar_url, followers_url, id, node_id, repos_url, site_admin, type, url}"]}}], "prompt_tokens": 567, "output_tokens": 69, "seconds": 3.651}
+{"key": "86f4053a573b64dcbdb2bcae", "text": "441", "calls": [], "prompt_tokens": 699, "output_tokens": 4, "seconds": 0.32}
+{"key": "9392162e30465a3402572f17", "text": "Slow response when logging in twice", "calls": [], "prompt_tokens": 576, "output_tokens": 7, "seconds": 0.901}
+{"key": "04f1f1e6b6e131bf22698468", "text": "odile-marsh", "calls": [], "prompt_tokens": 580, "output_tokens": 5, "seconds": 0.791}
+{"key": "dda9607c511a79bb02710839", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/comments"]}}], "prompt_tokens": 576, "output_tokens": 32, "seconds": 1.93}
+{"key": "598c76a5e5137102af5b4de8", "text": "2", "calls": [], "prompt_tokens": 634, "output_tokens": 2, "seconds": 0.215}
+{"key": "eedb2b351a3dcccf1e97212e", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/labels/*/{color, default, id, node_id}", "/items/*/user/{avatar_url, followers_url, id, node_id, repos_url, site_admin, type, url}"]}}], "prompt_tokens": 574, "output_tokens": 69, "seconds": 3.453}
+{"key": "484ce728f3b51b71908cd77f", "text": "215,180", "calls": [], "prompt_tokens": 706, "output_tokens": 8, "seconds": 0.475}
+{"key": "1ab860ecf23e36e8eac4db40", "text": "Slow response when searching with umlauts", "calls": [], "prompt_tokens": 577, "output_tokens": 10, "seconds": 1.003}
+{"key": "de37860346ac4f27275214e5", "text": "ravi-ortega", "calls": [], "prompt_tokens": 581, "output_tokens": 6, "seconds": 0.824}
+{"key": "b7b69ce4cccdbbfad1015ba1", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/comments"]}}], "prompt_tokens": 577, "output_tokens": 32, "seconds": 1.895}
+{"key": "18d32bb83e1a12ce71a3549e", "text": "17", "calls": [], "prompt_tokens": 635, "output_tokens": 3, "seconds": 0.254}
+{"key": "c105fa273ce648e205888dff", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/labels/*/{color, default, id, node_id}", "/items/*/user/{avatar_url, followers_url, id, node_id, repos_url, site_admin, type, url}"]}}], "prompt_tokens": 575, "output_tokens": 69, "seconds": 3.423}
+{"key": "b29c4b10604756f9f0665ed0", "text": "973,711", "calls": [], "prompt_tokens": 707, "output_tokens": 8, "seconds": 0.475}
+{"key": "91d89d5ac4982046bdf9eeec", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/shipping_price"]}}], "prompt_tokens": 621, "output_tokens": 33, "seconds": 2.007}
+{"key": "32078be4a0f9554a6e1b0138", "text": "690.00", "calls": [], "prompt_tokens": 921, "output_tokens": 7, "seconds": 0.834}
+{"key": "18f7b931e75fb2d7f10d6e78", "text": "refunded", "calls": [], "prompt_tokens": 618, "output_tokens": 3, "seconds": 0.707}
+{"key": "5d0a946b2f2e7a73c21b46ff", "text": "6", "calls": [], "prompt_tokens": 623, "output_tokens": 2, "seconds": 0.692}
+{"key": "689d17e183af93da63a8615f", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/admin_graphql_api_id", "/orders/*/browser_ip", "/orders/*/currency", "/orders/*/customer", "/orders/*/discount_codes", "/orders/*/id", "/orders/*/landing_site", "/orders/*/note", "/orders/*/shipping_address", "/orders/*/shipping_price", "/orders/*/source_name", "/orders/*/subtotal_price", "/orders/*/test", "/orders/*/token", "/orders/*/line_items/*/gift_card", "/orders/*/line_items/*/grams", "/orders/*/line_items/*/id", "/orders/*/line_items/*/price", "/orders/*/line_items/*/sku", "/orders/*/line_items/*/taxable", "/orders/*/line_items/*/variant_id", "/orders/*/line_items/*/vendor", "/{page_info}"]}}], "prompt_tokens": 614, "output_tokens": 181, "seconds": 8.135}
+{"key": "4f71001291bb6986d9c0fc9e", "text": "6241,5898", "calls": [], "prompt_tokens": 2502, "output_tokens": 10, "seconds": 3.6}
+{"key": "09a58a8c5d42036cd7d54ec7", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/shipping_price"]}}], "prompt_tokens": 622, "output_tokens": 33, "seconds": 2.042}
+{"key": "7e5506f926c466b768eb085f", "text": "1494.80", "calls": [], "prompt_tokens": 923, "output_tokens": 8, "seconds": 0.875}
+{"key": "3b9ef094df8737078c604449", "text": "refunded", "calls": [], "prompt_tokens": 619, "output_tokens": 3, "seconds": 0.742}
+{"key": "e1a48d9c2892f7c66f5dc568", "text": "9", "calls": [], "prompt_tokens": 623, "output_tokens": 2, "seconds": 0.675}
+{"key": "5a1cd0ff054d7bc790247c22", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/admin_graphql_api_id", "/orders/*/browser_ip", "/orders/*/currency", "/orders/*/customer", "/orders/*/discount_codes", "/orders/*/id", "/orders/*/landing_site", "/orders/*/note", "/orders/*/shipping_address", "/orders/*/shipping_price", "/orders/*/source_name", "/orders/*/subtotal_price", "/orders/*/test", "/orders/*/token", "/orders/*/line_items/*/gift_card", "/orders/*/line_items/*/grams", "/orders/*/line_items/*/id", "/orders/*/line_items/*/price", "/orders/*/line_items/*/sku", "/orders/*/line_items/*/taxable", "/orders/*/line_items/*/variant_id", "/orders/*/line_items/*/vendor", "/{page_info}"]}}], "prompt_tokens": 615, "output_tokens": 181, "seconds": 8.243}
+{"key": "010a698eb5c0100c0aa338ed", "text": "5293,8045,4618", "calls": [], "prompt_tokens": 2490, "output_tokens": 15, "seconds": 3.779}
+{"key": "90bce71f64a5d87132ad6733", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/shipping_price"]}}], "prompt_tokens": 618, "output_tokens": 33, "seconds": 2.006}
+{"key": "fa004e4f22b80e2214c20422", "text": "347.10", "calls": [], "prompt_tokens": 915, "output_tokens": 7, "seconds": 0.831}
+{"key": "2da20933be70affc0d034655", "text": "pending", "calls": [], "prompt_tokens": 615, "output_tokens": 2, "seconds": 0.687}
+{"key": "56076f1c474d5b59e0b2d8f0", "text": "7", "calls": [], "prompt_tokens": 620, "output_tokens": 2, "seconds": 0.657}
+{"key": "4e5c94aa776304efbc956060", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/fulfillment_status", "/orders/*/financial_status"]}}], "prompt_tokens": 611, "output_tokens": 41, "seconds": 2.257}
+{"key": "3ffe28caee3a9557b23d0d0a", "text": "9774", "calls": [], "prompt_tokens": 687, "output_tokens": 5, "seconds": 0.34}
+{"key": "94cec0e80f5ac2fa9da951d7", "text": "5", "calls": [], "prompt_tokens": 678, "output_tokens": 2, "seconds": 0.964}
+{"key": "8fd5fdea4438eb2e69069134", "text": "thick fog", "calls": [], "prompt_tokens": 676, "output_tokens": 4, "seconds": 0.998}
+{"key": "7c4b93c6b04493daebe8bcfa", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/astro", "/daily/*/date_epoch", "/daily/*/feels_like_c", "/daily/*/humidity", "/daily/*/precipitation_in", "/daily/*/pressure_mb", "/daily/*/temp_min_f", "/daily/*/uv_index", "/daily/*/visibility_km", "/daily/*/wind_degree", "/daily/*/wind_gust_kph", "/daily/*/condition/code", "/daily/*/condition/icon", "/generation_ms", "/location", "/units"]}}], "prompt_tokens": 671, "output_tokens": 121, "seconds": 5.884}
+{"key": "82f8607e1f6c07f171d86109", "text": "2026-11-17", "calls": [], "prompt_tokens": 2147, "output_tokens": 11, "seconds": 2.935}
+{"key": "f558d25c668b2064ace8466f", "text": "0", "calls": [], "prompt_tokens": 678, "output_tokens": 2, "seconds": 0.995}
+{"key": "4d93be5b304a0e0017db256e", "text": "11", "calls": [], "prompt_tokens": 675, "output_tokens": 3, "seconds": 0.716}
+{"key": "6386a2639ac17b5c6cb02f69", "text": "drizzle", "calls": [], "prompt_tokens": 673, "output_tokens": 3, "seconds": 0.717}
+{"key": "65909ab441ed347579d9a9b7", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/astro", "/daily/*/date_epoch", "/daily/*/feels_like_c", "/daily/*/humidity", "/daily/*/precipitation_in", "/daily/*/pressure_mb", "/daily/*/temp_min_f", "/daily/*/uv_index", "/daily/*/visibility_km", "/daily/*/wind_degree", "/daily/*/wind_gust_kph", "/daily/*/condition/code", "/daily/*/condition/icon", "/generation_ms", "/location", "/units"]}}], "prompt_tokens": 668, "output_tokens": 121, "seconds": 5.922}
+{"key": "5a1d59c6bdca2e1463b0b5ab", "text": "2026-11-20", "calls": [], "prompt_tokens": 2139, "output_tokens": 11, "seconds": 2.974}
+{"key": "c89f7cadd8f167386a60f481", "text": "4", "calls": [], "prompt_tokens": 675, "output_tokens": 2, "seconds": 0.728}
+{"key": "b76b0bed3b97b579e3536533", "text": "19", "calls": [], "prompt_tokens": 679, "output_tokens": 3, "seconds": 0.974}
+{"key": "43a899a512110da695fcac49", "text": "thunderstorm", "calls": [], "prompt_tokens": 677, "output_tokens": 4, "seconds": 1.012}
+{"key": "438bebaab168d181d2f19daa", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/astro", "/daily/*/date_epoch", "/daily/*/feels_like_c", "/daily/*/humidity", "/daily/*/precipitation_in", "/daily/*/pressure_mb", "/daily/*/temp_min_f", "/daily/*/uv_index", "/daily/*/visibility_km", "/daily/*/wind_degree", "/daily/*/wind_gust_kph", "/daily/*/condition/code", "/daily/*/condition/icon", "/generation_ms", "/location", "/units"]}}], "prompt_tokens": 672, "output_tokens": 121, "seconds": 5.883}
+{"key": "dc13b7f9790ee28464ef9fc5", "text": "2026-11-25", "calls": [], "prompt_tokens": 2147, "output_tokens": 11, "seconds": 2.952}
+{"key": "34b7161983ceee1454d4c84c", "text": "14", "calls": [], "prompt_tokens": 679, "output_tokens": 3, "seconds": 1.024}
+{"key": "831af75c2624f95a503863c5", "text": "OR867", "calls": [], "prompt_tokens": 603, "output_tokens": 5, "seconds": 0.782}
+{"key": "2e64fe1c6bd0ab6f96c3345d", "text": "Vento", "calls": [], "prompt_tokens": 608, "output_tokens": 3, "seconds": 0.697}
+{"key": "fa398142abc37a780b713512", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/{meta}", "/offers/*/aircraft", "/offers/*/arrival", "/offers/*/baggage", "/offers/*/booking_token", "/offers/*/co2_kg", "/offers/*/duration", "/offers/*/id", "/offers/*/instant_ticketing_required", "/offers/*/last_ticketing_date", "/offers/*/seats_left", "/offers/*/source", "/offers/*/type", "/offers/*/carrier/iata", "/offers/*/carrier/logo", "/offers/*/departure/iata", "/offers/*/departure/terminal", "/offers/*/price/amount", "/offers/*/price/currency", "/offers/*/price/fare_basis", "/offers/*/price/taxes"]}}], "prompt_tokens": 604, "output_tokens": 161, "seconds": 7.311}
+{"key": "035a4662cd9bae387f96546a", "text": "10:55", "calls": [], "prompt_tokens": 2133, "output_tokens": 6, "seconds": 2.737}
+{"key": "5badfa92d283a4dca7116e6e", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/{meta}", "/offers/*/aircraft", "/offers/*/arrival", "/offers/*/baggage", "/offers/*/booking_token", "/offers/*/co2_kg", "/offers/*/duration", "/offers/*/id", "/offers/*/instant_ticketing_required", "/offers/*/last_ticketing_date", "/offers/*/seats_left", "/offers/*/source", "/offers/*/type", "/offers/*/carrier/iata", "/offers/*/carrier/logo", "/offers/*/departure/iata", "/offers/*/departure/terminal", "/offers/*/price/amount", "/offers/*/price/currency", "/offers/*/price/fare_basis", "/offers/*/price/taxes"]}}], "prompt_tokens": 604, "output_tokens": 161, "seconds": 7.318}
+{"key": "4af62b3543aa5b93302b8acf", "text": "0", "calls": [], "prompt_tokens": 2133, "output_tokens": 2, "seconds": 2.553}
+{"key": "5eb721181f840614f63ff5e2", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/offers/*/price/amount", "/offers/*/price/currency", "/offers/*/price/fare_basis", "/offers/*/price/taxes"]}}], "prompt_tokens": 603, "output_tokens": 56, "seconds": 2.931}
+{"key": "e889cd11a33cf4a9ba541bdd", "text": "NA676", "calls": [], "prompt_tokens": 1004, "output_tokens": 5, "seconds": 0.787}
+{"key": "86e0f6dc1f22f01db8ba4d91", "text": "Vento", "calls": [], "prompt_tokens": 608, "output_tokens": 3, "seconds": 0.737}
+{"key": "460ebe028686e95cb6ca4eea", "text": "05:54", "calls": [], "prompt_tokens": 604, "output_tokens": 6, "seconds": 0.814}
+{"key": "52c840685a76d1d8d95312e3", "text": "1", "calls": [], "prompt_tokens": 604, "output_tokens": 2, "seconds": 0.677}
+{"key": "aa9d31284904fa2fb4f00644", "text": "NA287", "calls": [], "prompt_tokens": 603, "output_tokens": 5, "seconds": 0.79}
+{"key": "ff203a8525d8d1639852ac05", "text": "Blue Lantern", "calls": [], "prompt_tokens": 608, "output_tokens": 3, "seconds": 0.691}
+{"key": "ea7f8f59e26ea9f0e103203f", "text": "09:47", "calls": [], "prompt_tokens": 604, "output_tokens": 6, "seconds": 0.821}
+{"key": "f67f71b063eceda27b0e3b34", "text": "0", "calls": [], "prompt_tokens": 604, "output_tokens": 2, "seconds": 0.658}
+{"key": "ec8ed637f3b1f9c533e956de", "text": "ines-ueda", "calls": [], "prompt_tokens": 2337, "output_tokens": 5, "seconds": 4.283}
+{"key": "631122cd42da4efe43e011d9", "text": "Spring cleanup", "calls": [], "prompt_tokens": 2336, "output_tokens": 3, "seconds": 4.212}
+{"key": "3e1da533e228cb14fa95d253", "text": "14", "calls": [], "prompt_tokens": 2335, "output_tokens": 3, "seconds": 4.218}
+{"key": "7664256ae51b0b2033110a9d", "text": "petra-falk", "calls": [], "prompt_tokens": 2421, "output_tokens": 5, "seconds": 4.547}
+{"key": "dfe079a53424fb11cd3dd7b6", "text": "Mobile beta", "calls": [], "prompt_tokens": 2420, "output_tokens": 3, "seconds": 4.442}
+{"key": "59b553d5a0b8a8d8cf3fd855", "text": "11", "calls": [], "prompt_tokens": 2419, "output_tokens": 3, "seconds": 4.385}
+{"key": "fc48f9b3e78ae562fcad66e0", "text": "ravi-marsh", "calls": [], "prompt_tokens": 2412, "output_tokens": 5, "seconds": 4.577}
+{"key": "1af8af45f8dbd8ef604ceb04", "text": "Public launch", "calls": [], "prompt_tokens": 2411, "output_tokens": 3, "seconds": 4.437}
+{"key": "7c27ebfe1fd61ac0123f0ef7", "text": "9", "calls": [], "prompt_tokens": 2410, "output_tokens": 2, "seconds": 4.397}
+{"key": "0291ce35f6f32584e95170ea", "text": "Lisbon", "calls": [], "prompt_tokens": 1796, "output_tokens": 4, "seconds": 3.301}
+{"key": "867661ab16e33d017770c0a3", "text": "SUN18", "calls": [], "prompt_tokens": 1797, "output_tokens": 5, "seconds": 3.285}
+{"key": "c9263d849739f287758b0e88", "text": "Sanna Lindt", "calls": [], "prompt_tokens": 1800, "output_tokens": 5, "seconds": 3.299}
+{"key": "416ba4c6d493e3035b6d119b", "text": "Ghent", "calls": [], "prompt_tokens": 1783, "output_tokens": 4, "seconds": 3.237}
+{"key": "434948d05ef4a7fd7f962c08", "text": "HELLO12", "calls": [], "prompt_tokens": 1784, "output_tokens": 5, "seconds": 3.273}
+{"key": "87c26c75c83463b5869de901", "text": "Ines Ortega", "calls": [], "prompt_tokens": 1787, "output_tokens": 5, "seconds": 3.321}
+{"key": "81b5075465ec2e42e3aad6b8", "text": "Turin", "calls": [], "prompt_tokens": 1782, "output_tokens": 3, "seconds": 3.234}
+{"key": "3a898d65a3f0dcc893fc5c84", "text": "SUN11", "calls": [], "prompt_tokens": 1783, "output_tokens": 5, "seconds": 3.297}
+{"key": "4b1e2d7877a544b543f3ccdb", "text": "Odile Lindt", "calls": [], "prompt_tokens": 1786, "output_tokens": 5, "seconds": 3.309}
+{"key": "2d0f3d5f763fd413ab87da2f", "text": "61", "calls": [], "prompt_tokens": 1457, "output_tokens": 3, "seconds": 2.55}
+{"key": "7262d9514ec503b96fd9c256", "text": "07:12", "calls": [], "prompt_tokens": 1451, "output_tokens": 6, "seconds": 2.614}
+{"key": "5c8349622c8b194ea4a0e5df", "text": "78", "calls": [], "prompt_tokens": 1453, "output_tokens": 3, "seconds": 2.5}
+{"key": "6047b28c9aae39d7b1dadfee", "text": "71", "calls": [], "prompt_tokens": 1452, "output_tokens": 3, "seconds": 2.527}
+{"key": "44efbb78c5b33545a3266453", "text": "07:22", "calls": [], "prompt_tokens": 1446, "output_tokens": 6, "seconds": 2.593}
+{"key": "f6396df5be076e8afdf4899d", "text": "61", "calls": [], "prompt_tokens": 1448, "output_tokens": 3, "seconds": 2.47}
+{"key": "6eba679604162b334e001c85", "text": "83", "calls": [], "prompt_tokens": 1456, "output_tokens": 3, "seconds": 2.538}
+{"key": "c706ebe351a30a7f777635e1", "text": "07:37", "calls": [], "prompt_tokens": 1450, "output_tokens": 6, "seconds": 2.648}
+{"key": "2a39e27fc20afc647e7c88ec", "text": "49", "calls": [], "prompt_tokens": 1452, "output_tokens": 3, "seconds": 2.494}
+{"key": "2bab47e99d77005c81a646d2", "text": "Boeing 737-800", "calls": [], "prompt_tokens": 1465, "output_tokens": 11, "seconds": 3.136}
+{"key": "ba1a43a4b213f489147af758", "text": "20", "calls": [], "prompt_tokens": 1469, "output_tokens": 3, "seconds": 2.777}
+{"key": "c745418851451f3d6d67d60b", "text": "149", "calls": [], "prompt_tokens": 1468, "output_tokens": 4, "seconds": 2.81}
+{"key": "0527402f76a7946c185dbcc5", "text": "Airbus A220-300", "calls": [], "prompt_tokens": 1449, "output_tokens": 11, "seconds": 2.859}
+{"key": "93237ccb790f6259d2d265af", "text": "0", "calls": [], "prompt_tokens": 1453, "output_tokens": 2, "seconds": 2.497}
+{"key": "3376711a58d6b89867042536", "text": "189", "calls": [], "prompt_tokens": 1452, "output_tokens": 4, "seconds": 2.55}
+{"key": "87f7321cd2b48739a059c6b3", "text": "Boeing 737-800", "calls": [], "prompt_tokens": 1463, "output_tokens": 11, "seconds": 3.106}
+{"key": "5f5f2677dd1f87551010c54a", "text": "15", "calls": [], "prompt_tokens": 1467, "output_tokens": 3, "seconds": 2.774}
+{"key": "921552d287b16a7fb8d726bc", "text": "117", "calls": [], "prompt_tokens": 1466, "output_tokens": 4, "seconds": 2.807}
+{"key": "a506e7060e646780825fb2e8", "text": "ines-ueda", "calls": [], "prompt_tokens": 1086, "output_tokens": 5, "seconds": 2.062}
+{"key": "7cab07190225b10c41e7e8f0", "text": "Spring cleanup", "calls": [], "prompt_tokens": 1085, "output_tokens": 3, "seconds": 1.892}
+{"key": "dbc125d8e1aaa1fec0a5694a", "text": "14", "calls": [], "prompt_tokens": 1084, "output_tokens": 3, "seconds": 1.901}
+{"key": "31af2878c79ee42a9fd44e2e", "text": "petra-falk", "calls": [], "prompt_tokens": 1139, "output_tokens": 5, "seconds": 2.171}
+{"key": "ed33ad5d70a33957d8e51f34", "text": "Mobile beta", "calls": [], "prompt_tokens": 1138, "output_tokens": 3, "seconds": 2.06}
+{"key": "defbf3068dd630a046209e87", "text": "11", "calls": [], "prompt_tokens": 1137, "output_tokens": 3, "seconds": 2.047}
+{"key": "e63019e1a8492d3f4116da48", "text": "ravi-marsh", "calls": [], "prompt_tokens": 1136, "output_tokens": 5, "seconds": 2.148}
+{"key": "3b83b91da72ca6b6bc933d5f", "text": "Public launch", "calls": [], "prompt_tokens": 1135, "output_tokens": 3, "seconds": 2.057}
+{"key": "844dbfccf1fd03853119d5b0", "text": "9", "calls": [], "prompt_tokens": 1134, "output_tokens": 2, "seconds": 1.98}
+{"key": "742a536a0aa1788fa517c49d", "text": "Lisbon", "calls": [], "prompt_tokens": 1768, "output_tokens": 4, "seconds": 3.266}
+{"key": "6ed9846810afdb60171d0040", "text": "SUN18", "calls": [], "prompt_tokens": 1769, "output_tokens": 5, "seconds": 3.314}
+{"key": "cf1211ec8e0ae21391c80def", "text": "Sanna Lindt", "calls": [], "prompt_tokens": 1772, "output_tokens": 5, "seconds": 3.263}
+{"key": "1eb7d7318bc64bf831fbe44b", "text": "Ghent", "calls": [], "prompt_tokens": 1755, "output_tokens": 4, "seconds": 3.194}
+{"key": "3c66291c2104f8b5912c750b", "text": "HELLO12", "calls": [], "prompt_tokens": 1756, "output_tokens": 5, "seconds": 3.283}
+{"key": "5d158f19a31ca6495262ccfc", "text": "Ines Ortega", "calls": [], "prompt_tokens": 1759, "output_tokens": 5, "seconds": 3.283}
+{"key": "6963fed974042e7f4bac97e0", "text": "Turin", "calls": [], "prompt_tokens": 1754, "output_tokens": 3, "seconds": 3.222}
+{"key": "215329feab957520ff70f419", "text": "SUN11", "calls": [], "prompt_tokens": 1755, "output_tokens": 5, "seconds": 3.316}
+{"key": "987262d9480b463246e75b18", "text": "Odile Lindt", "calls": [], "prompt_tokens": 1758, "output_tokens": 5, "seconds": 3.267}
+{"key": "7da2beab0621b55b4a7999fd", "text": "petra-ueda", "calls": [], "prompt_tokens": 289, "output_tokens": 6, "seconds": 0.636}
+{"key": "57789001f30c0840862ee518", "text": "Wrong total when pasting an image", "calls": [], "prompt_tokens": 288, "output_tokens": 8, "seconds": 0.677}
+{"key": "a395d1a5f3ba371ab7af79c9", "text": "3", "calls": [], "prompt_tokens": 287, "output_tokens": 2, "seconds": 0.432}
+{"key": "144325cd4dba19573ab14e86", "text": "odile-marsh", "calls": [], "prompt_tokens": 296, "output_tokens": 5, "seconds": 0.558}
+{"key": "255be20e17f379e7497e31ed", "text": "Slow response when logging in twice", "calls": [], "prompt_tokens": 295, "output_tokens": 7, "seconds": 0.637}
+{"key": "43464696d1b1ced42bd7736d", "text": "0", "calls": [], "prompt_tokens": 294, "output_tokens": 2, "seconds": 0.434}
+{"key": "0dcc8612689e9775e3953a04", "text": "ravi-ortega", "calls": [], "prompt_tokens": 297, "output_tokens": 6, "seconds": 0.596}
+{"key": "dc3e8154e813a2008b7f2219", "text": "Slow response when searching with umlauts", "calls": [], "prompt_tokens": 296, "output_tokens": 10, "seconds": 0.755}
+{"key": "64642b98b87eb41890fa7138", "text": "6", "calls": [], "prompt_tokens": 295, "output_tokens": 2, "seconds": 0.438}
+{"key": "b8157799061f1d64db962099", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 284, "output_tokens": 3, "seconds": 0.476}
+{"key": "94b3edc61dccc554e6c30aa1", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 285, "output_tokens": 3, "seconds": 0.47}
+{"key": "6fdb449e7efabf4c2f1e2097", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 288, "output_tokens": 3, "seconds": 0.474}
+{"key": "fdcb6b8c0f7c394fd728d306", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 284, "output_tokens": 3, "seconds": 0.47}
+{"key": "e551e57ba4eb463a5deabde6", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 285, "output_tokens": 3, "seconds": 0.472}
+{"key": "4102c0f6afbc1f1129c098f1", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 288, "output_tokens": 3, "seconds": 0.472}
+{"key": "0979b4caa6d718860dd853fe", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 281, "output_tokens": 3, "seconds": 0.473}
+{"key": "3bd77aa2cebc95b1ccebb348", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 282, "output_tokens": 3, "seconds": 0.476}
+{"key": "724d658e57f3a506a4485898", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 285, "output_tokens": 3, "seconds": 0.475}
+{"key": "9e694cd741b77103e897b0bd", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 528, "output_tokens": 3, "seconds": 0.964}
+{"key": "0965761d936c600818c755f6", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 522, "output_tokens": 3, "seconds": 0.973}
+{"key": "2592c412629892327be31807", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 524, "output_tokens": 3, "seconds": 0.955}
+{"key": "87f3b1d433882fc021185027", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 525, "output_tokens": 3, "seconds": 0.976}
+{"key": "7bbd312e4a059123676468a7", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 519, "output_tokens": 3, "seconds": 0.971}
+{"key": "622cba4c8b963ce8a7947776", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 521, "output_tokens": 3, "seconds": 0.955}
+{"key": "8e931ffc46e58c060b77fdf5", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 532, "output_tokens": 3, "seconds": 0.947}
+{"key": "12fa1c3e86fed368d39e78f1", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 526, "output_tokens": 3, "seconds": 0.955}
+{"key": "0f895dc8f91b914a2b9e4724", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 528, "output_tokens": 3, "seconds": 0.956}
+{"key": "14a78ec8c25190717a0fddc3", "text": "Vento", "calls": [], "prompt_tokens": 343, "output_tokens": 3, "seconds": 0.679}
+{"key": "355f170e1ff33814f7e42c42", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 347, "output_tokens": 3, "seconds": 0.666}
+{"key": "2bd973b82a206fabdd6e0bb7", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 346, "output_tokens": 3, "seconds": 0.667}
+{"key": "a0ecc6789bef1c76de1ae108", "text": "Vento", "calls": [], "prompt_tokens": 343, "output_tokens": 3, "seconds": 0.664}
+{"key": "38d9d8f55e6ed39d881067b7", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 347, "output_tokens": 3, "seconds": 0.667}
+{"key": "82242e409cf635cffc7f4a6e", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 346, "output_tokens": 3, "seconds": 0.666}
+{"key": "994227ef84bd89e4472673dc", "text": "Blue Lantern", "calls": [], "prompt_tokens": 343, "output_tokens": 3, "seconds": 0.665}
+{"key": "289434f6fc5a0cc05df10b9f", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 347, "output_tokens": 3, "seconds": 0.668}
+{"key": "cd28a91a93b72e0a1b08d842", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 346, "output_tokens": 3, "seconds": 0.672}
+{"key": "3cb88b2f2e73510c2060e2ba", "text": "petra-ueda", "calls": [], "prompt_tokens": 258, "output_tokens": 6, "seconds": 0.417}
+{"key": "24671cdace05375a0356e275", "text": "Wrong total when pasting an image", "calls": [], "prompt_tokens": 257, "output_tokens": 8, "seconds": 0.496}
+{"key": "62c5ae7046ff82fde2e99a53", "text": "17", "calls": [], "prompt_tokens": 256, "output_tokens": 3, "seconds": 0.288}
+{"key": "4267deefdd2f94ed2bee9739", "text": "odile-marsh", "calls": [], "prompt_tokens": 265, "output_tokens": 5, "seconds": 0.378}
+{"key": "8fa9df0d9a34f4a5681fc6f8", "text": "Slow response when logging in twice", "calls": [], "prompt_tokens": 264, "output_tokens": 7, "seconds": 0.455}
+{"key": "0ff69ab714fe81ee1f175da9", "text": "2", "calls": [], "prompt_tokens": 263, "output_tokens": 2, "seconds": 0.253}
+{"key": "db928a8f17e7e47432cf80a9", "text": "ravi-ortega", "calls": [], "prompt_tokens": 266, "output_tokens": 6, "seconds": 0.417}
+{"key": "72d5b9aaf812caafdf1cfcb0", "text": "Slow response when searching with umlauts", "calls": [], "prompt_tokens": 265, "output_tokens": 10, "seconds": 0.577}
+{"key": "7a0986791142a35871fbf506", "text": "17", "calls": [], "prompt_tokens": 264, "output_tokens": 3, "seconds": 0.299}
+{"key": "3b73bd50feb6e8f597abfa43", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 324, "output_tokens": 3, "seconds": 0.462}
+{"key": "56d1db212750272941fceba6", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 325, "output_tokens": 3, "seconds": 0.463}
+{"key": "43b6a3b578153ccd8821b6f5", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 328, "output_tokens": 3, "seconds": 0.463}
+{"key": "5afe85db78a2f22658d3554b", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 325, "output_tokens": 3, "seconds": 0.465}
+{"key": "c52a46da67f4f1835c0fadfd", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 326, "output_tokens": 3, "seconds": 0.465}
+{"key": "1eb9bb29d267256896e48be4", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 329, "output_tokens": 3, "seconds": 0.464}
+{"key": "96cb5059fb4e2e99907027ab", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 321, "output_tokens": 3, "seconds": 0.46}
+{"key": "6515828dec7619d4ea4b39b9", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 322, "output_tokens": 3, "seconds": 0.463}
+{"key": "f9a6fe20383e596eeae7c416", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 325, "output_tokens": 3, "seconds": 0.466}
+{"key": "ba388f30c3115868955c67be", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 404, "output_tokens": 3, "seconds": 0.66}
+{"key": "82f2f116b312df09280165dd", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 398, "output_tokens": 3, "seconds": 0.676}
+{"key": "e174295d904f9aad9b32887e", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 400, "output_tokens": 3, "seconds": 0.693}
+{"key": "301f54a52c9c4c2e60d03586", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 401, "output_tokens": 3, "seconds": 0.653}
+{"key": "6fc4e76b15e80868015d1745", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 395, "output_tokens": 3, "seconds": 0.654}
+{"key": "6c77f20be28263fedf890462", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 397, "output_tokens": 3, "seconds": 0.655}
+{"key": "18c6405c01a3697f7212da07", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 405, "output_tokens": 3, "seconds": 0.657}
+{"key": "34812b2632700e08c794c659", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 399, "output_tokens": 3, "seconds": 0.688}
+{"key": "e81c7270e5836fb02e116656", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 401, "output_tokens": 3, "seconds": 0.683}
+{"key": "a0d308226a94401e12e8aa98", "text": "Vento", "calls": [], "prompt_tokens": 306, "output_tokens": 3, "seconds": 0.459}
+{"key": "16e4c9df07354615bdb6ea08", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 310, "output_tokens": 3, "seconds": 0.456}
+{"key": "19fdc05e883f0bfcbeef300e", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 309, "output_tokens": 3, "seconds": 0.461}
+{"key": "088841766ef9f36776aaab76", "text": "Vento", "calls": [], "prompt_tokens": 306, "output_tokens": 3, "seconds": 0.462}
+{"key": "856f363e53d184254d2bbba2", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 310, "output_tokens": 3, "seconds": 0.462}
+{"key": "cfe0a7606922bc9a51a796b8", "text": "", "calls": [], "prompt_tokens": 309, "output_tokens": 58, "seconds": 2.73}
+{"key": "6fe4f30496ae7293b10dfce5", "text": "Blue Lantern", "calls": [], "prompt_tokens": 306, "output_tokens": 3, "seconds": 0.49}
+{"key": "ae13052087848f4a99c6c938", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 310, "output_tokens": 3, "seconds": 0.463}
+{"key": "60533101d892f26061410d9c", "text": "NOT AVAILABLE", "calls": [], "prompt_tokens": 309, "output_tokens": 3, "seconds": 0.465}
+{"key": "3328271833c4f005d5379f3a", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/0/assignee", "/items/0/user"]}}], "prompt_tokens": 573, "output_tokens": 41, "seconds": 2.565}
+{"key": "096929b23759808ceb91753c", "text": "ines-ueda", "calls": [], "prompt_tokens": 1679, "output_tokens": 5, "seconds": 2.198}
+{"key": "cb71c2cfe91a5179e0fea892", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/milestone"]}}], "prompt_tokens": 572, "output_tokens": 33, "seconds": 1.979}
+{"key": "42427be5be12b909b14c736d", "text": "Spring cleanup", "calls": [], "prompt_tokens": 925, "output_tokens": 3, "seconds": 0.697}
+{"key": "afff5aba85b3e1f1b47c65e6", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/0/reactions"]}}], "prompt_tokens": 571, "output_tokens": 34, "seconds": 2.185}
+{"key": "cd40741183ea59f9fa237ea7", "text": "14", "calls": [], "prompt_tokens": 919, "output_tokens": 3, "seconds": 0.692}
+{"key": "40305082431dbd87fab36a69", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/assignee", "/items/*/user"]}}], "prompt_tokens": 580, "output_tokens": 38, "seconds": 2.315}
+{"key": "e076df221a81d5d33a947dc2", "text": "petra-falk", "calls": [], "prompt_tokens": 1683, "output_tokens": 5, "seconds": 2.2}
+{"key": "9bd842ed935e461adf3c1a92", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/milestone"]}}], "prompt_tokens": 579, "output_tokens": 33, "seconds": 2.036}
+{"key": "796d447088838645d5e17d67", "text": "Mobile beta", "calls": [], "prompt_tokens": 939, "output_tokens": 3, "seconds": 0.701}
+{"key": "be2797cbaf3c8d318e39971f", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/reactions"]}}], "prompt_tokens": 578, "output_tokens": 33, "seconds": 1.978}
+{"key": "e3648607968cc5668cd81bf3", "text": "11", "calls": [], "prompt_tokens": 933, "output_tokens": 3, "seconds": 0.7}
+{"key": "cf1de85d30176ac7e6fa9bca", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/assignee", "/items/*/user"]}}], "prompt_tokens": 581, "output_tokens": 38, "seconds": 2.186}
+{"key": "973a0b7c5096e7ea0bbcb8a2", "text": "ravi-marsh", "calls": [], "prompt_tokens": 1686, "output_tokens": 5, "seconds": 2.175}
+{"key": "4eb52333119104264d894a7e", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/milestone"]}}], "prompt_tokens": 580, "output_tokens": 33, "seconds": 1.98}
+{"key": "b1c23a73ecff24da2b487b24", "text": "Public launch", "calls": [], "prompt_tokens": 942, "output_tokens": 3, "seconds": 0.696}
+{"key": "f58d94b5a15d0524f34d768c", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/items/*/reactions"]}}], "prompt_tokens": 579, "output_tokens": 33, "seconds": 1.948}
+{"key": "7a550beb2b8297115dcefa88", "text": "9", "calls": [], "prompt_tokens": 933, "output_tokens": 2, "seconds": 0.651}
+{"key": "49ed77625bed5be4544ce3c9", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/shipping_address"]}}], "prompt_tokens": 617, "output_tokens": 33, "seconds": 1.961}
+{"key": "c32bb3f3ad73fbd067c1d665", "text": "Lisbon", "calls": [], "prompt_tokens": 1062, "output_tokens": 4, "seconds": 1.006}
+{"key": "e85d3eda89fa6099aa3914a5", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/discount_codes"]}}], "prompt_tokens": 618, "output_tokens": 33, "seconds": 1.965}
+{"key": "6effdd8b3c30a78c68c07fd6", "text": "SUN18", "calls": [], "prompt_tokens": 949, "output_tokens": 5, "seconds": 0.781}
+{"key": "0374d9072a2889354faf6580", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/customer"]}}], "prompt_tokens": 621, "output_tokens": 32, "seconds": 1.942}
+{"key": "87260d640d119ea50ba408e8", "text": "Sanna Lindt", "calls": [], "prompt_tokens": 1034, "output_tokens": 5, "seconds": 0.788}
+{"key": "1e6efa6af78593b9ea0a7547", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/shipping_address"]}}], "prompt_tokens": 618, "output_tokens": 33, "seconds": 1.958}
+{"key": "784784354d19a3785a8a5496", "text": "Ghent", "calls": [], "prompt_tokens": 1061, "output_tokens": 4, "seconds": 1.01}
+{"key": "a4f4e2a1294eff1d984b57c3", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/discount_codes"]}}], "prompt_tokens": 619, "output_tokens": 33, "seconds": 1.972}
+{"key": "2054f5d66a7e25c228a70800", "text": "HELLO12", "calls": [], "prompt_tokens": 951, "output_tokens": 5, "seconds": 0.773}
+{"key": "76a8051ce2e9df13097255f4", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/customer"]}}], "prompt_tokens": 622, "output_tokens": 32, "seconds": 1.905}
+{"key": "36cdb39abdf27f965bd0a09f", "text": "Ines Ortega", "calls": [], "prompt_tokens": 1033, "output_tokens": 5, "seconds": 0.787}
+{"key": "e90b150a617d99b47b3f407b", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/shipping_address"]}}], "prompt_tokens": 614, "output_tokens": 33, "seconds": 1.962}
+{"key": "dab0e75a50651fbe6aa39cda", "text": "Turin", "calls": [], "prompt_tokens": 1055, "output_tokens": 3, "seconds": 0.965}
+{"key": "b0677277826ec762a0baef33", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/discount_codes"]}}], "prompt_tokens": 615, "output_tokens": 33, "seconds": 1.989}
+{"key": "faa0090d237bb7a57bb04aae", "text": "SUN11", "calls": [], "prompt_tokens": 943, "output_tokens": 5, "seconds": 0.771}
+{"key": "962b53c201de53c357d9be60", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/orders/*/customer"]}}], "prompt_tokens": 618, "output_tokens": 32, "seconds": 1.889}
+{"key": "b25372be12bde3a6679f850a", "text": "Odile Lindt", "calls": [], "prompt_tokens": 1029, "output_tokens": 5, "seconds": 0.786}
+{"key": "a671c0c4c31f399f93511bf3", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/wind_gust_kph"]}}], "prompt_tokens": 682, "output_tokens": 36, "seconds": 2.382}
+{"key": "ba462ebdcada6374003ea0eb", "text": "61", "calls": [], "prompt_tokens": 1083, "output_tokens": 3, "seconds": 0.702}
+{"key": "d91a186336540908818da6d0", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/astro", "/daily/*/condition/code", "/daily/*/condition/icon", "/{generation_ms, location, units}"]}}], "prompt_tokens": 676, "output_tokens": 54, "seconds": 3.095}
+{"key": "a2f22c8a460c6e5edcffd3dc", "text": "07:12", "calls": [], "prompt_tokens": 1469, "output_tokens": 6, "seconds": 1.544}
+{"key": "5c86bc873f1c5864426a598d", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/humidity"]}}], "prompt_tokens": 678, "output_tokens": 32, "seconds": 2.211}
+{"key": "33f13d5a15c74c73f2e60070", "text": "78", "calls": [], "prompt_tokens": 1047, "output_tokens": 3, "seconds": 0.711}
+{"key": "cde3259164c306dddceef8f5", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/wind_gust_kph"]}}], "prompt_tokens": 679, "output_tokens": 36, "seconds": 2.114}
+{"key": "ddc1c998284ed0aa2cf464e3", "text": "71", "calls": [], "prompt_tokens": 1077, "output_tokens": 3, "seconds": 0.736}
+{"key": "f264b38d6a4aba4bf200645b", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/astro", "/daily/*/condition/code", "/daily/*/condition/icon", "/{generation_ms, location, units}"]}}], "prompt_tokens": 673, "output_tokens": 54, "seconds": 3.136}
+{"key": "5b7f4fdfb7ddff337733a238", "text": "07:22", "calls": [], "prompt_tokens": 1466, "output_tokens": 6, "seconds": 1.551}
+{"key": "9dbe8c648015629e4716aa43", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/humidity"]}}], "prompt_tokens": 675, "output_tokens": 32, "seconds": 1.973}
+{"key": "ba87dac4251dc96b21ecd68f", "text": "61", "calls": [], "prompt_tokens": 1041, "output_tokens": 3, "seconds": 0.715}
+{"key": "40377aa88665254abdd80200", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/wind_gust_kph"]}}], "prompt_tokens": 683, "output_tokens": 36, "seconds": 2.399}
+{"key": "752d9b4aeb0ffdd96a1cd305", "text": "83", "calls": [], "prompt_tokens": 1085, "output_tokens": 3, "seconds": 0.74}
+{"key": "8847648ab2ea68c48779affa", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/astro", "/daily/*/condition/code", "/daily/*/condition/icon", "/{generation_ms, location, units}"]}}], "prompt_tokens": 677, "output_tokens": 54, "seconds": 3.147}
+{"key": "4a73303a3618c7aa6378d0e6", "text": "07:37", "calls": [], "prompt_tokens": 1473, "output_tokens": 6, "seconds": 1.574}
+{"key": "8450d7f350ea72017fc39d4f", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/daily/*/humidity"]}}], "prompt_tokens": 679, "output_tokens": 32, "seconds": 2.197}
+{"key": "88da4a41aa9a312feb856fb6", "text": "49", "calls": [], "prompt_tokens": 1049, "output_tokens": 3, "seconds": 0.707}
+{"key": "6253a87791ded3aadd488e42", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/offers/*/aircraft", "/offers/*/arrival", "/offers/*/baggage", "/offers/*/booking_token", "/offers/*/co2_kg", "/offers/*/duration", "/offers/*/id", "/offers/*/instant_ticketing_required", "/offers/*/last_ticketing_date", "/offers/*/seats_left", "/offers/*/source", "/offers/*/type", "/offers/*/carrier/iata", "/offers/*/carrier/logo", "/offers/*/departure/iata", "/offers/*/departure/terminal", "/offers/*/price/amount", "/offers/*/price/currency", "/offers/*/price/fare_basis", "/offers/*/price/taxes"]}}], "prompt_tokens": 604, "output_tokens": 157, "seconds": 7.483}
+{"key": "fbee83c92b8423f01559a1af", "text": "Boeing 737-800", "calls": [], "prompt_tokens": 2088, "output_tokens": 11, "seconds": 2.958}
+{"key": "c3bf86b3d94380b6a03ec172", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/offers/*/baggage"]}}], "prompt_tokens": 608, "output_tokens": 33, "seconds": 2.058}
+{"key": "8e6b46ef842e5ccaf5dfcda5", "text": "20", "calls": [], "prompt_tokens": 935, "output_tokens": 3, "seconds": 0.698}
+{"key": "bc330d103f63588ea7e90f85", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/offers/*/co2_kg"]}}], "prompt_tokens": 607, "output_tokens": 35, "seconds": 2.057}
+{"key": "a0a041b5d511251bf6b074ad", "text": "149", "calls": [], "prompt_tokens": 892, "output_tokens": 4, "seconds": 0.539}
+{"key": "b5a611dccc88971f6fe394fd", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/offers/*/aircraft", "/offers/*/arrival", "/offers/*/baggage", "/offers/*/booking_token", "/offers/*/co2_kg", "/offers/*/duration", "/offers/*/id", "/offers/*/instant_ticketing_required", "/offers/*/last_ticketing_date", "/offers/*/seats_left", "/offers/*/source", "/offers/*/type", "/offers/*/carrier/iata", "/offers/*/carrier/logo", "/offers/*/departure/iata", "/offers/*/departure/terminal", "/offers/*/price/amount", "/offers/*/price/currency", "/offers/*/price/fare_basis", "/offers/*/price/taxes"]}}], "prompt_tokens": 604, "output_tokens": 157, "seconds": 7.181}
+{"key": "e12e1e7b37c88814616dcedf", "text": "Airbus A220-300", "calls": [], "prompt_tokens": 2070, "output_tokens": 11, "seconds": 2.909}
+{"key": "a1a7f79bb84d12bc178932cf", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/offers/*/baggage"]}}], "prompt_tokens": 608, "output_tokens": 33, "seconds": 1.972}
+{"key": "b5c7323ba7aa44eed08945b1", "text": "0", "calls": [], "prompt_tokens": 934, "output_tokens": 2, "seconds": 0.646}
+{"key": "4d99a0e3bf539feee350aece", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/offers/*/co2_kg"]}}], "prompt_tokens": 607, "output_tokens": 35, "seconds": 2.058}
+{"key": "0e71e9b4f7ad3cdb12a97ffe", "text": "189", "calls": [], "prompt_tokens": 892, "output_tokens": 4, "seconds": 0.536}
+{"key": "b43e862fb7a190e11d645668", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/offers/*/aircraft", "/offers/*/arrival", "/offers/*/baggage", "/offers/*/booking_token", "/offers/*/co2_kg", "/offers/*/duration", "/offers/*/id", "/offers/*/instant_ticketing_required", "/offers/*/last_ticketing_date", "/offers/*/seats_left", "/offers/*/source", "/offers/*/type", "/offers/*/carrier/iata", "/offers/*/carrier/logo", "/offers/*/departure/iata", "/offers/*/departure/terminal", "/offers/*/price/amount", "/offers/*/price/currency", "/offers/*/price/fare_basis", "/offers/*/price/taxes"]}}], "prompt_tokens": 604, "output_tokens": 157, "seconds": 7.124}
+{"key": "c4b24900e3f62e477e12320f", "text": "Boeing 737-800", "calls": [], "prompt_tokens": 2083, "output_tokens": 11, "seconds": 2.919}
+{"key": "7df6b17b63cb5eae16538308", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/offers/*/baggage"]}}], "prompt_tokens": 608, "output_tokens": 33, "seconds": 2.03}
+{"key": "37e60d39ca6cbc3d67623958", "text": "15", "calls": [], "prompt_tokens": 934, "output_tokens": 3, "seconds": 0.69}
+{"key": "8e9cd25abcf7a70922c04cda", "text": "", "calls": [{"index": 0, "name": "toolshake_expand", "arguments": {"ref": "r1", "fields": ["/offers/*/co2_kg"]}}], "prompt_tokens": 607, "output_tokens": 35, "seconds": 2.081}
+{"key": "1a513ddaef50fde7c627cf1a", "text": "117", "calls": [], "prompt_tokens": 892, "output_tokens": 4, "seconds": 0.541}
